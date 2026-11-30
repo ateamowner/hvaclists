@@ -4064,5 +4064,186 @@
     "tier": "standard",
     "profile_url": "https://thomasgalbraith.com/location/trotwood-ohio/",
     "bbb_profile": "https://www.bbb.org/us/oh/fairfield/profile/heating-and-air-conditioning/thomas-galbraith-heating-cooling-plumbing-0292-90013473"
+  },
+
+  {
+    "name": "McAfee Heating & Air",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 438-1976",
+    "license_id": "City of Dayton Heating Reg. 1552",
+    "tier": "standard",
+    "profile_url": "https://www.mcair.com/service-areas/germantown-oh/",
+    "bbb_profile": "https://www.bbb.org/us/oh/kettering/profile/heating-and-air-conditioning/mcafee-heating-air-conditioning-0322-6001510",
+    "city_slug": "germantown-oh",
+    "service_slug": "ac-repair",
+    "blurb": "Has a dedicated Germantown HVAC and plumbing page covering furnace repair and replacement, heat pumps, AC repair and installation, and after-hours emergency calls. Active on the City of Dayton Registered Heating Contractors list (Lic No 1552, as of 6/4/2026). Phone from the Germantown page is (937) 438-1976. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://www.mcair.com/service-areas/germantown-oh/"
+  },
+  {
+    "name": "Korrect Plumbing, Heating & Air Conditioning, Inc.",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 837-2333",
+    "license_id": "City of Dayton Heating Reg. 902",
+    "tier": "standard",
+    "profile_url": "https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh",
+    "bbb_profile": "https://www.bbb.org/us/oh/dayton/profile/plumber/korrect-plumbing-heating-air-conditioning-inc-0322-3822",
+    "city_slug": "germantown-oh",
+    "service_slug": "ac-repair",
+    "blurb": "Has a dedicated Germantown HVAC page covering furnace, boiler, heat pump, and AC repair and installation, plus 24-hour emergency HVAC service. Family-owned West Third Street company; the page says it has served the Miami Valley since 1950. Active on the City of Dayton Registered Heating Contractors list (Lic No 902, as of 6/4/2026). Phone from the Germantown page is (937) 837-2333. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh"
+  },
+  {
+    "name": "Summers Plumbing Heating & Cooling",
+    "areas_served": [
+      "Germantown",
+      "Miamisburg",
+      "Farmersville",
+      "Dayton"
+    ],
+    "phone": "(937) 400-3920",
+    "license_id": "City of Dayton Heating Reg. 1994 (Summers of Dayton)",
+    "tier": "standard",
+    "profile_url": "https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/",
+    "bbb_profile": "https://www.bbb.org/us/oh/centerville/profile/heating-and-air-conditioning/summers-plumbing-heating-cooling-of-dayton-0322-29535",
+    "city_slug": "germantown-oh",
+    "service_slug": "ac-repair",
+    "blurb": "Has a Germantown city page covering furnace, boiler, and heat pump repair and installation plus AC service, with 24/7 emergency repair. On the City of Dayton Registered Heating Contractors list as Summers of Dayton (Lic No 1994, active as of 6/4/2026). Phone from the Germantown city page is (937) 400-3920. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/"
+  },
+  {
+    "name": "McAfee Heating & Air",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 438-1976",
+    "license_id": "City of Dayton Heating Reg. 1552",
+    "tier": "standard",
+    "profile_url": "https://www.mcair.com/service-areas/germantown-oh/",
+    "bbb_profile": "https://www.bbb.org/us/oh/kettering/profile/heating-and-air-conditioning/mcafee-heating-air-conditioning-0322-6001510",
+    "city_slug": "germantown-oh",
+    "service_slug": "furnace",
+    "blurb": "Has a dedicated Germantown HVAC and plumbing page covering furnace repair and replacement, heat pumps, AC repair and installation, and after-hours emergency calls. Active on the City of Dayton Registered Heating Contractors list (Lic No 1552, as of 6/4/2026). Phone from the Germantown page is (937) 438-1976. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://www.mcair.com/service-areas/germantown-oh/"
+  },
+  {
+    "name": "Korrect Plumbing, Heating & Air Conditioning, Inc.",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 837-2333",
+    "license_id": "City of Dayton Heating Reg. 902",
+    "tier": "standard",
+    "profile_url": "https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh",
+    "bbb_profile": "https://www.bbb.org/us/oh/dayton/profile/plumber/korrect-plumbing-heating-air-conditioning-inc-0322-3822",
+    "city_slug": "germantown-oh",
+    "service_slug": "furnace",
+    "blurb": "Has a dedicated Germantown HVAC page covering furnace, boiler, heat pump, and AC repair and installation, plus 24-hour emergency HVAC service. Family-owned West Third Street company; the page says it has served the Miami Valley since 1950. Active on the City of Dayton Registered Heating Contractors list (Lic No 902, as of 6/4/2026). Phone from the Germantown page is (937) 837-2333. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh"
+  },
+  {
+    "name": "Summers Plumbing Heating & Cooling",
+    "areas_served": [
+      "Germantown",
+      "Miamisburg",
+      "Farmersville",
+      "Dayton"
+    ],
+    "phone": "(937) 400-3920",
+    "license_id": "City of Dayton Heating Reg. 1994 (Summers of Dayton)",
+    "tier": "standard",
+    "profile_url": "https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/",
+    "bbb_profile": "https://www.bbb.org/us/oh/centerville/profile/heating-and-air-conditioning/summers-plumbing-heating-cooling-of-dayton-0322-29535",
+    "city_slug": "germantown-oh",
+    "service_slug": "furnace",
+    "blurb": "Has a Germantown city page covering furnace, boiler, and heat pump repair and installation plus AC service, with 24/7 emergency repair. On the City of Dayton Registered Heating Contractors list as Summers of Dayton (Lic No 1994, active as of 6/4/2026). Phone from the Germantown city page is (937) 400-3920. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/"
+  },
+  {
+    "name": "McAfee Heating & Air",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 438-1976",
+    "license_id": "City of Dayton Heating Reg. 1552",
+    "tier": "standard",
+    "profile_url": "https://www.mcair.com/service-areas/germantown-oh/",
+    "bbb_profile": "https://www.bbb.org/us/oh/kettering/profile/heating-and-air-conditioning/mcafee-heating-air-conditioning-0322-6001510",
+    "city_slug": "germantown-oh",
+    "service_slug": "hvac-installation",
+    "blurb": "Has a dedicated Germantown HVAC and plumbing page covering furnace repair and replacement, heat pumps, AC repair and installation, and after-hours emergency calls. Active on the City of Dayton Registered Heating Contractors list (Lic No 1552, as of 6/4/2026). Phone from the Germantown page is (937) 438-1976. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://www.mcair.com/service-areas/germantown-oh/"
+  },
+  {
+    "name": "Korrect Plumbing, Heating & Air Conditioning, Inc.",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 837-2333",
+    "license_id": "City of Dayton Heating Reg. 902",
+    "tier": "standard",
+    "profile_url": "https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh",
+    "bbb_profile": "https://www.bbb.org/us/oh/dayton/profile/plumber/korrect-plumbing-heating-air-conditioning-inc-0322-3822",
+    "city_slug": "germantown-oh",
+    "service_slug": "hvac-installation",
+    "blurb": "Has a dedicated Germantown HVAC page covering furnace, boiler, heat pump, and AC repair and installation, plus 24-hour emergency HVAC service. Family-owned West Third Street company; the page says it has served the Miami Valley since 1950. Active on the City of Dayton Registered Heating Contractors list (Lic No 902, as of 6/4/2026). Phone from the Germantown page is (937) 837-2333. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh"
+  },
+  {
+    "name": "Summers Plumbing Heating & Cooling",
+    "areas_served": [
+      "Germantown",
+      "Miamisburg",
+      "Farmersville",
+      "Dayton"
+    ],
+    "phone": "(937) 400-3920",
+    "license_id": "City of Dayton Heating Reg. 1994 (Summers of Dayton)",
+    "tier": "standard",
+    "profile_url": "https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/",
+    "bbb_profile": "https://www.bbb.org/us/oh/centerville/profile/heating-and-air-conditioning/summers-plumbing-heating-cooling-of-dayton-0322-29535",
+    "city_slug": "germantown-oh",
+    "service_slug": "hvac-installation",
+    "blurb": "Has a Germantown city page covering furnace, boiler, and heat pump repair and installation plus AC service, with 24/7 emergency repair. On the City of Dayton Registered Heating Contractors list as Summers of Dayton (Lic No 1994, active as of 6/4/2026). Phone from the Germantown city page is (937) 400-3920. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/"
+  },
+  {
+    "name": "McAfee Heating & Air",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 438-1976",
+    "license_id": "City of Dayton Heating Reg. 1552",
+    "tier": "standard",
+    "profile_url": "https://www.mcair.com/service-areas/germantown-oh/",
+    "bbb_profile": "https://www.bbb.org/us/oh/kettering/profile/heating-and-air-conditioning/mcafee-heating-air-conditioning-0322-6001510",
+    "city_slug": "germantown-oh",
+    "service_slug": "emergency-hvac",
+    "blurb": "Has a dedicated Germantown HVAC and plumbing page covering furnace repair and replacement, heat pumps, AC repair and installation, and after-hours emergency calls. Active on the City of Dayton Registered Heating Contractors list (Lic No 1552, as of 6/4/2026). Phone from the Germantown page is (937) 438-1976. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://www.mcair.com/service-areas/germantown-oh/"
+  },
+  {
+    "name": "Korrect Plumbing, Heating & Air Conditioning, Inc.",
+    "areas_served": [
+      "Germantown"
+    ],
+    "phone": "(937) 837-2333",
+    "license_id": "City of Dayton Heating Reg. 902",
+    "tier": "standard",
+    "profile_url": "https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh",
+    "bbb_profile": "https://www.bbb.org/us/oh/dayton/profile/plumber/korrect-plumbing-heating-air-conditioning-inc-0322-3822",
+    "city_slug": "germantown-oh",
+    "service_slug": "emergency-hvac",
+    "blurb": "Has a dedicated Germantown HVAC page covering furnace, boiler, heat pump, and AC repair and installation, plus 24-hour emergency HVAC service. Family-owned West Third Street company; the page says it has served the Miami Valley since 1950. Active on the City of Dayton Registered Heating Contractors list (Lic No 902, as of 6/4/2026). Phone from the Germantown page is (937) 837-2333. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://korrectplumbing.com/areas-we-serve/hvac-contractors-germantown-oh"
+  },
+  {
+    "name": "Summers Plumbing Heating & Cooling",
+    "areas_served": [
+      "Germantown",
+      "Miamisburg",
+      "Farmersville",
+      "Dayton"
+    ],
+    "phone": "(937) 400-3920",
+    "license_id": "City of Dayton Heating Reg. 1994 (Summers of Dayton)",
+    "tier": "standard",
+    "profile_url": "https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/",
+    "bbb_profile": "https://www.bbb.org/us/oh/centerville/profile/heating-and-air-conditioning/summers-plumbing-heating-cooling-of-dayton-0322-29535",
+    "city_slug": "germantown-oh",
+    "service_slug": "emergency-hvac",
+    "blurb": "Has a Germantown city page covering furnace, boiler, and heat pump repair and installation plus AC service, with 24/7 emergency repair. On the City of Dayton Registered Heating Contractors list as Summers of Dayton (Lic No 1994, active as of 6/4/2026). Phone from the Germantown city page is (937) 400-3920. Sources: https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF and https://summersphc.com/dayton/city/germantown-oh-plumbing-heating-cooling/"
   }
 ]
