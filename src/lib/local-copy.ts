@@ -229,6 +229,16 @@ const copy: Record<string, string> = {
   "syracuse-ny:emergency-hvac":
     "Use this Syracuse page when there is no heat after a lake-effect band or no cooling in a humid Central New York heat wave. Say so on the form. Emergency work is a different queue than a planned visit on a suburban-edge street.",
 
+
+  "germantown-oh:ac-repair":
+    "Germantown AC repair usually starts on an older downtown two-story along Twin Creek, a German Township farmhouse on a larger parcel, or a later subdivision house on the edge of town, west of Miamisburg and I-75. Ice on the coil in July is a diagnosis. AES Ohio peak bills do not create a Germantown-only repair price.",
+  "germantown-oh:furnace":
+    "Germantown furnaces sit in unfinished basements and crawlspaces on older downtown streets, or in garage utility walls on later lots, and some rural-edge farmhouses run propane. Ice-season no-heat on older downtown stock is a heat-exchanger and condensate question; later slabs fail at hose bibs and unheated garage walls. AES Ohio is the usual bill. We do not invent a Germantown-only dollar figure.",
+  "germantown-oh:hvac-installation":
+    "A Germantown install has to name load and duct on an older downtown two-story or German Township farmhouse versus a later subdivision slab on the edge of town. Tight older mechanical closets and well or septic lots are a different job than a later pad. We will not invent a southwest Montgomery County surcharge.",
+  "germantown-oh:emergency-hvac":
+    "No heat in an older downtown basement or a long rural-edge run after a Miami Valley ice event, or no cooling on a later subdivision lot in a heat wave, is emergency routing. Say whether the house sits downtown, on a German Township farm lot, or in a later subdivision so the company that calls you can plan SR 4 / SR 725 access. HVACLists does not send a truck.",
+
   "toledo-oh:ac-repair":
     "Toledo AC repair often starts on an Old West End or downtown house whose evaporator has run through humid Maumee summers, or on a west Toledo subdivision condenser that short-cycles in July. Ice on the coil is a diagnosis. Toledo Edison on the bill is not a Toledo repair price we invented.",
   "toledo-oh:furnace":

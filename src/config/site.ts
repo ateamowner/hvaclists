@@ -285,6 +285,7 @@ export const cities: City[] = [
       "centerville-oh",
       "moraine-oh",
       "springboro-oh",
+      "germantown-oh",
     ],
     setting:
       "Miamisburg follows the Great Miami River south of Dayton, with hillside lots and a historic downtown. AES Ohio is the typical utility.",
@@ -435,6 +436,7 @@ export const cities: City[] = [
       "kettering-oh",
       "moraine-oh",
       "springboro-oh",
+      "germantown-oh",
     ],
     setting:
       "West Carrollton sits on the Great Miami River immediately south of Dayton and north of Miamisburg, along the I-75 / Dixie Drive corridor. AES Ohio is the usual electric utility.",
@@ -585,6 +587,7 @@ export const cities: City[] = [
       "dayton-oh",
       "kettering-oh",
       "west-carrollton-oh",
+      "germantown-oh",
     ],
     setting:
       "Springboro is a southern Warren County suburb between Centerville/Miamisburg and Franklin on the I-75 / OH-73 corridor, on the Clearcreek Township side. AES Ohio is the usual electric utility. Historic downtown houses along Main Street / OH-73 sit next to later subdivision streets toward Centerville and the Austin Road / I-75 interchange, not Bellbrook's Franklin Street / Little Sugar Creek Greene County village, not a Dixie Drive / I-75 industrial flat like Moraine, and not a West Carrollton river-valley ranch suburb. Winter freeze hits unfinished basements on the older village stock first, then hose bibs and unheated garage walls on later lots.",
@@ -673,6 +676,31 @@ export const cities: City[] = [
     localNote:
       "Need HVAC repair in Brookville? Tell us if the house is an older downtown or Perry Township farmhouse near Market Street, or a later subdivision house near the I-70 / SR 49 interchange, what fuel heats it, and about how old the furnace and AC are. That tells the company that calls you what access, ductwork, and parts to plan for. Both kinds of house are usually on AES Ohio, and we do not invent a Brookville-only dollar figure.",
   },
+  {
+    slug: "germantown-oh",
+    name: "Germantown",
+    state: "Ohio",
+    stateAbbr: "OH",
+    status: "live",
+    nearbySlugs: [
+      "miamisburg-oh",
+      "springboro-oh",
+      "west-carrollton-oh",
+      "dayton-oh",
+    ],
+    setting:
+      "Germantown is a small southwest Montgomery County city on Twin Creek along SR 4 and SR 725, west of Miamisburg and the I-75 corridor in the old German Township farm belt. AES Ohio is typical. A compact historic downtown sits next to later subdivision streets and rural-edge lots on well and septic out toward Farmersville and the Butler and Preble county lines, not Miamisburg's Great Miami River hillsides, not Springboro's OH-73 Warren County village, and not West Carrollton's Dixie Drive river-valley ranches. For heating and cooling, that means two common jobs: older downtown and farmhouse systems with crawlspaces or unfinished basements, and later subdivision houses on the edges of town.",
+    utility: "AES Ohio",
+    housing:
+      "Older downtown two-stories and cottages with unfinished basements or crawlspaces, German Township farmhouses on larger parcels (some on private wells and septic, and some on propane), and later subdivision ranches and two-stories on the edges of town, tight older access and add-on ducts versus slabs and garage utility walls on newer streets.",
+    winter:
+      "Older downtown crawlspaces and long duct runs on rural-edge farmhouses chill first after a Miami Valley ice storm; later subdivision lots more often lose heat to a frozen condensate line or a cold garage furnace closet, rather than a Miamisburg hillside, Springboro OH-73 village, or West Carrollton river-valley pattern.",
+    summer:
+      "In August, unshaded farmhouses and tall older downtown houses run warm upstairs, and later pads on the edges of town take full sun on the condenser. That is a coil and capacity question, not a Germantown price.",
+    localNote:
+      "Need HVAC repair in Germantown? Tell us if the house is an older downtown house, a German Township farmhouse toward Farmersville, or a later subdivision house on the edge of town, what fuel heats it (including propane on some rural lots), and about how old the furnace and AC are. That tells the company that calls you what access, ductwork, and parts to plan for. Both kinds of house are usually on AES Ohio, and we do not invent a Germantown-only dollar figure.",
+  },
+
 ];
 
 export const liveCitySlugs = cities
