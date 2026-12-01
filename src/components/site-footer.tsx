@@ -1,15 +1,19 @@
 import Link from "next/link";
 import { cities, liveCitySlugs, servicePath, site } from "@/config/site";
 import { Disclosure } from "@/components/disclosure";
+import { LogoIcon, Wordmark } from "@/theme/logo-mark";
 
 export function SiteFooter() {
   const live = cities.filter((city) => liveCitySlugs.includes(city.slug));
 
   return (
-    <footer className="mt-auto border-t border-border bg-card">
+    <footer className="mt-auto border-t border-border bg-card/50">
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
         <div>
-          <p className="font-heading text-lg font-semibold">{site.name}</p>
+          <p className="flex items-center gap-2.5 text-[22px]">
+            <LogoIcon size={28} />
+            <Wordmark />
+          </p>
           <p className="mt-2 max-w-sm text-sm text-muted-foreground">
             {site.tagline} Featured spots are paid and labeled. We do not invent
             companies or city-specific prices.
@@ -17,7 +21,7 @@ export function SiteFooter() {
           <Disclosure className="mt-3" />
         </div>
         <div>
-          <p className="text-sm font-semibold">Live cities</p>
+          <p className="type-eyebrow">Live cities</p>
           <ul className="mt-2 space-y-1 text-sm">
             {live.map((city) => (
               <li key={city.slug}>
@@ -32,7 +36,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <p className="text-sm font-semibold">Site</p>
+          <p className="type-eyebrow">Site</p>
           <ul className="mt-2 space-y-1 text-sm">
             <li>
               <Link href="/for-pros/" className="hover:underline">
