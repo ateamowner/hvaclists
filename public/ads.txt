@@ -1,4 +1,2 @@
-# Placeholder only. Replace PUB_ID_PENDING with the real Google AdSense
-# publisher ID (pub-xxxxxxxxxxxxxxxx) before this branch is merged.
-# Do not invent a publisher ID.
-google.com, PUB_ID_PENDING, DIRECT, f08c47fec0942fa0
+# Google AdSense publisher ID for this site.
+google.com, pub-7811442895908053, DIRECT, f08c47fec0942fa0
