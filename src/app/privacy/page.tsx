@@ -50,6 +50,19 @@ export default function PrivacyPage() {
         submitting the form.
       </p>
 
+
+      <h2 className="mt-8 font-heading text-2xl font-semibold">Cookies and analytics</h2>
+      <p className="mt-3 leading-7">
+        When a Google Analytics measurement ID is configured for this site, we
+        use Google Analytics 4 to count page views and directory lead events
+        (call taps, website clicks, profile clicks, and form submissions).
+        Google may set cookies such as _ga and _ga_* to tell visits apart. We
+        use this so we can show a listed company a monthly count of leads from
+        this directory. We do not use these events to invent or estimate
+        numbers. If no measurement ID is configured, this site does not load
+        Google Analytics.
+      </p>
+
       <h2 className="mt-8 font-heading text-2xl font-semibold">What we do not do</h2>
       <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
         <li>We do not take card numbers on this site.</li>
