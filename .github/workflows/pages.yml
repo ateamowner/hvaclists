@@ -28,6 +28,8 @@ jobs:
         env:
           NEXT_PUBLIC_SITE_URL: https://hvaclists.com
           NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID }}
+          NEXT_PUBLIC_ADSENSE_CLIENT: ${{ vars.NEXT_PUBLIC_ADSENSE_CLIENT }}
+          NEXT_PUBLIC_ADSENSE_SLOT: ${{ vars.NEXT_PUBLIC_ADSENSE_SLOT }}
       - name: Confirm static files
         run: |
           test -f out/CNAME
