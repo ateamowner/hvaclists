@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Disclosure } from "@/components/disclosure";
 import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
@@ -58,9 +59,44 @@ export default function PrivacyPage() {
         <li>We do not perform HVAC work ourselves.</li>
       </ul>
 
+      <h2 className="mt-8 font-heading text-2xl font-semibold">Cookies and ads</h2>
+      <p className="mt-3 leading-7">
+        This site may use cookies and similar storage for basic functions, such
+        as the quote form. When ads are shown, third-party vendors, including
+        Google, use cookies to serve ads based on a user&apos;s prior visits to
+        this website or other websites.
+      </p>
+      <p className="mt-3 leading-7">
+        Google uses the DoubleClick DART cookie to serve ads to you based on
+        your visit to this site and other sites on the Internet. You can opt
+        out of personalized advertising, including the use of the DART cookie,
+        at{" "}
+        <a
+          href="https://adssettings.google.com"
+          className="underline underline-offset-2"
+          rel="noopener noreferrer"
+        >
+          adssettings.google.com
+        </a>
+        . You can also opt out of some third-party vendors&apos; use of cookies
+        for personalized advertising at{" "}
+        <a
+          href="https://www.aboutads.info/choices/"
+          className="underline underline-offset-2"
+          rel="noopener noreferrer"
+        >
+          aboutads.info/choices
+        </a>
+        .
+      </p>
+
       <h2 className="mt-8 font-heading text-2xl font-semibold">Contact</h2>
       <p className="mt-3 leading-7">
-        Questions: use the quote form on this site.
+        Questions: use the{" "}
+        <Link href="/contact/" className="underline underline-offset-2">
+          contact form
+        </Link>
+        . We do not publish a public email address on this site.
       </p>
     </article>
   );

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AdSlot } from "@/components/ad-slot";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -135,7 +136,8 @@ export default async function CityHubPage({
       </ul>
 
       <FaqList faqs={questions} />
-      <NearbyCityLinks city={city} />
+      <AdSlot />
+          <NearbyCityLinks city={city} />
     </article>
   );
 }

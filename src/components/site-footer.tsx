@@ -45,8 +45,23 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/about/" className="hover:underline">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact/" className="hover:underline">
+                Contact
+              </Link>
+            </li>
+            <li>
               <Link href="/privacy/" className="hover:underline">
                 Privacy
+              </Link>
+            </li>
+            <li>
+              <Link href="/terms/" className="hover:underline">
+                Terms
               </Link>
             </li>
           </ul>
