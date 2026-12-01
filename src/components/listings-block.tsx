@@ -1,5 +1,13 @@
 import Link from "next/link";
 import { site } from "@/config/site";
+import {
+  companyLeadParams,
+  companySlug,
+  isCompanyWebsite,
+  isDirectoryProfile,
+  leadAttrs,
+  withDirectoryUtm,
+} from "@/lib/tracking";
 import type { Listing } from "@/types/listing";
 
 const TIER_LABEL: Record<Listing["tier"], string> = {
@@ -72,6 +80,7 @@ export function ListingsBlock({ listings }: { listings: Listing[] }) {
                     className="hover:underline"
                     rel="nofollow noopener"
                     target="_blank"
+                    {...leadAttrs("lead_profile", companyLeadParams(listing.name, listing.city_slug))}
                   >
                     {listing.name}
                   </a>
@@ -93,7 +102,11 @@ export function ListingsBlock({ listings }: { listings: Listing[] }) {
                   <div>
                     <dt className="inline font-medium">Phone: </dt>
                     <dd className="inline">
-                      <a href={`tel:${listing.phone.replace(/\D/g, "")}`} className="underline">
+                      <a
+                        href={`tel:${listing.phone.replace(/\D/g, "")}`}
+                        className="underline"
+                        {...leadAttrs("lead_call", companyLeadParams(listing.name, listing.city_slug))}
+                      >
                         {listing.phone}
                       </a>
                     </dd>
@@ -113,14 +126,50 @@ export function ListingsBlock({ listings }: { listings: Listing[] }) {
                     <span key={url}>
                       {i > 0 ? " · " : null}
                       <a
-                        href={url}
+                        href={
+                          isCompanyWebsite(url)
+                            ? withDirectoryUtm(url, {
+                                domain: site.domain,
+                                citySlug: listing.city_slug,
+                                companySlug: companySlug(listing.name),
+                              })
+                            : url
+                        }
                         rel="nofollow noopener"
                         className="underline underline-offset-2"
+                        {...(isCompanyWebsite(url)
+                          ? leadAttrs(
+                              "lead_website",
+                              companyLeadParams(listing.name, listing.city_slug),
+                            )
+                          : isDirectoryProfile(url)
+                            ? leadAttrs(
+                                "lead_profile",
+                                companyLeadParams(listing.name, listing.city_slug),
+                              )
+                            : {})}
                       >
                         {new URL(url).hostname.replace(/^www\./, "")}
                       </a>
                     </span>
                   ))}
+                </p>
+              ) : null}
+              {isCompanyWebsite(listing.profile_url) ? (
+                <p className="mt-3">
+                  <a
+                    href={withDirectoryUtm(listing.profile_url, {
+                      domain: site.domain,
+                      citySlug: listing.city_slug,
+                      companySlug: companySlug(listing.name),
+                    })}
+                    className="text-sm font-medium underline underline-offset-2"
+                    rel="nofollow noopener"
+                    target="_blank"
+                    {...leadAttrs("lead_website", companyLeadParams(listing.name, listing.city_slug))}
+                  >
+                    Visit website
+                  </a>
                 </p>
               ) : null}
               {profile ? (
@@ -130,6 +179,7 @@ export function ListingsBlock({ listings }: { listings: Listing[] }) {
                     className="text-sm font-medium underline underline-offset-2"
                     rel="nofollow noopener"
                     target="_blank"
+                    {...leadAttrs("lead_profile", companyLeadParams(listing.name, listing.city_slug))}
                   >
                     {profile.label}
                   </a>

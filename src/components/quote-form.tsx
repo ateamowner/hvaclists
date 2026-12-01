@@ -10,6 +10,10 @@ import {
   type City,
   type Service,
 } from "@/config/site";
+import {
+  formLeadAttrs,
+  genericLeadParams,
+} from "@/lib/tracking";
 
 const fieldClassName =
   "h-11 w-full rounded-lg border border-input bg-card px-2.5 text-[16px] leading-[26px] outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
@@ -120,6 +124,7 @@ export function QuoteForm({ city, service, listingId, compact }: QuoteFormProps)
       method="POST"
       acceptCharset="UTF-8"
       autoComplete="off"
+      {...formLeadAttrs(genericLeadParams(city?.slug ?? "none"))}
       onKeyDown={(event) => {
         lastKeyRef.current = event.key;
         if (event.key !== "Escape") return;

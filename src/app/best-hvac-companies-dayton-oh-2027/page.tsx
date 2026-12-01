@@ -6,6 +6,13 @@ import { JsonLd } from "@/components/json-ld";
 import { getCity, servicePath, services, site } from "@/config/site";
 import { getListings } from "@/lib/listings";
 import { shareMeta } from "@/lib/share-meta";
+import {
+  companyLeadParams,
+  companySlug,
+  isCompanyWebsite,
+  leadAttrs,
+  withDirectoryUtm,
+} from "@/lib/tracking";
 import type { Listing } from "@/types/listing";
 
 /**
@@ -184,7 +191,22 @@ export default function BestHvacDayton2027() {
               </span>
             ) : null}
             <h3 className="mt-1 font-heading text-lg font-semibold">
-              <a href={c.url} className="hover:underline" rel="nofollow">
+              <a
+                href={
+                  isCompanyWebsite(c.url)
+                    ? withDirectoryUtm(c.url, {
+                        domain: site.domain,
+                        citySlug: CITY_SLUG,
+                        companySlug: companySlug(c.name),
+                      })
+                    : c.url
+                }
+                className="hover:underline"
+                rel="nofollow"
+                {...(isCompanyWebsite(c.url)
+                  ? leadAttrs("lead_website", companyLeadParams(c.name, CITY_SLUG))
+                  : leadAttrs("lead_profile", companyLeadParams(c.name, CITY_SLUG)))}
+              >
                 {c.name}
               </a>
             </h3>
@@ -211,6 +233,7 @@ export default function BestHvacDayton2027() {
                   <a
                     href={`tel:${c.phone.replace(/\D/g, "")}`}
                     className="underline"
+                    {...leadAttrs("lead_call", companyLeadParams(c.name, CITY_SLUG))}
                   >
                     {c.phone}
                   </a>
