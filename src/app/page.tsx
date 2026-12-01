@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AdSlot } from "@/components/ad-slot";
 import { CitySearchGrid } from "@/components/city-search-grid";
 import { Disclosure } from "@/components/disclosure";
 import { FaqList } from "@/components/faq-list";
@@ -113,6 +114,7 @@ export default function HomePage() {
           ))}
         </ul>
       </section>
+      <AdSlot />
     </div>
   );
 }
