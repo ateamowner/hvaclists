@@ -1,0 +1,90 @@
+/*
+ * *lists theme layer (shared). Unlayered on purpose: these rules sit above
+ * Tailwind's utility layer so the older per-component heading/button classes
+ * pick up the shared style without touching every component.
+ * Colors come from src/theme/tokens.ts (CSS variables set in layout.tsx).
+ */
+
+/* Display headings: Anton, uppercase, condensed. */
+h1,
+h2.font-heading,
+h2.type-h2,
+h3.font-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(32px, 9.2vw, 50px);
+  line-height: 0.96;
+}
+@media (min-width: 640px) {
+  h1 {
+    font-size: clamp(50px, 5.6vw, 76px);
+    line-height: 0.94;
+  }
+}
+h2.font-heading,
+h2.type-h2 {
+  font-size: clamp(28px, 6vw, 38px);
+  line-height: 1.02;
+}
+h3.font-heading {
+  font-size: 22px;
+  line-height: 1.08;
+  letter-spacing: 0.02em;
+}
+/* Headings inside form cards stay compact. */
+form h2.font-heading,
+form h3.font-heading,
+[id="quote"] h2.font-heading,
+aside h2.font-heading {
+  font-size: 26px;
+  line-height: 1.05;
+}
+
+/* Pill buttons: mono, uppercase, tracked. */
+a.bg-primary,
+button.bg-primary,
+summary.bg-primary,
+button[type="submit"],
+.type-button {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+a.bg-primary:hover,
+button.bg-primary:hover,
+summary.bg-primary:hover,
+button[type="submit"]:hover {
+  background-color: var(--accent-soft);
+  color: var(--primary-foreground);
+}
+
+/* Cards: tighter radius, hairline border. */
+[class*="rounded-[14px]"],
+[class*="rounded-[16px]"],
+[class*="rounded-[18px]"],
+[class*="rounded-[20px]"],
+.rounded-xl,
+.rounded-2xl {
+  border-radius: var(--radius-token, 6px);
+}
+
+/* Form fields sit darker than the card they are on. */
+input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+select,
+textarea {
+  background-color: var(--background);
+}
+
+/* Links in body copy pick up the accent underline. */
+main a.underline,
+main a[class*="underline-offset"] {
+  text-decoration-color: color-mix(in srgb, var(--primary) 70%, transparent);
+}

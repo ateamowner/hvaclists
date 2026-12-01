@@ -22,6 +22,7 @@ import {
   websiteSchema,
 } from "@/lib/schema";
 import { shareMeta } from "@/lib/share-meta";
+import { HeroArt } from "@/theme/hero-art";
 
 const title = `Best HVAC Companies in Dayton & Miami Valley | ${site.name}`;
 const description =
@@ -39,7 +40,7 @@ export default function HomePage() {
   const questions = homeFaqs();
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
+    <div className="w-full">
       <JsonLd
         data={[
           websiteSchema(),
@@ -47,16 +48,22 @@ export default function HomePage() {
           faqPageSchema(questions),
         ]}
       />
-      <HeroSplit form={<QuoteFormLoader />}>
-        <h1 className="font-heading tracking-tight text-balance">
-          AC out? Start with a real local request.
-        </h1>
-        <p className="mt-4 max-w-2xl text-muted-foreground">
-          {site.name} is a directory, not a contractor. Paid spots are labeled.
-        </p>
-        <Disclosure className="mt-3 max-w-2xl" />
-      </HeroSplit>
+      <div className="relative isolate overflow-hidden">
+        <HeroArt />
+        <div className="relative mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+        <HeroSplit form={<QuoteFormLoader />}>
+          <h1 className="font-heading tracking-tight text-balance">
+            AC out? Start with a real local request.
+          </h1>
+          <p className="type-serif mt-5 max-w-xl text-[22px] leading-[1.25] text-foreground/90 sm:text-[26px]">
+            {site.name} is a directory, not a contractor. Paid spots are labeled.
+          </p>
+          <Disclosure className="mt-3 max-w-2xl" />
+        </HeroSplit>
+        </div>
+      </div>
 
+      <div className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6">
       <TrustStrip className="mt-10" />
 
       <section id="cities" className="mt-14">
@@ -115,6 +122,7 @@ export default function HomePage() {
         </ul>
       </section>
       <AdSlot />
+      </div>
     </div>
   );
 }

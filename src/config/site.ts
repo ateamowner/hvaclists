@@ -3,6 +3,8 @@
  * Theme tokens live here so a rebrand is one file.
  */
 
+import { siteTheme } from "@/theme/tokens";
+
 export const site = {
   name: "HVACLists",
   legalName: "HVACLists",
@@ -22,20 +24,8 @@ export const site = {
   disclosure:
     "HVACLists is a directory of HVAC companies. Paid spots are labeled. We are not an HVAC contractor.",
   /** HVAC niche palette, consumer shell v3. Keep these tokens on a shell copy. */
-  theme: {
-    background: "#F3F6F8",
-    foreground: "#15202b",
-    card: "#FBFCFE",
-    primary: "#0F4C81",
-    primaryForeground: "#f4f8fc",
-    muted: "#dce3eb",
-    mutedForeground: "#3d4a57",
-    accent: "#C4A46A",
-    accentForeground: "#15202b",
-    border: "#C9D3DC",
-    featured: "#b45309",
-    ring: "#0F4C81",
-  },
+  /** Theme tokens live in src/theme/tokens.ts (accent, logo, hero). */
+  theme: siteTheme,
 } as const;
 
 export type ListingTier = "standard" | "featured" | "exclusive";

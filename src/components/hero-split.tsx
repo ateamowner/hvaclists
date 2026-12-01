@@ -13,7 +13,7 @@ export function HeroSplit({
   return (
     <section
       id="hero"
-      className="grid items-start gap-8 md:grid-cols-[minmax(0,1fr)_minmax(20rem,24rem)]"
+      className="grid grid-cols-[minmax(0,1fr)] items-start gap-8 md:grid-cols-[minmax(0,1fr)_minmax(20rem,24rem)]"
     >
       <div>{children}</div>
       <div className="md:sticky md:top-24 md:self-start">{form}</div>
