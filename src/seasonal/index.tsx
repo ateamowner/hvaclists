@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { City, Service } from "@/config/site";
 import type { costGuideCopy, Faq } from "@/lib/content";
 import * as noHeat202611 from "./no-heat-2026-11";
+import * as furnace202611 from "./furnace-2026-11";
 import { seasonalRegistry } from "./registry";
 
 export type CostGuideContent = ReturnType<typeof costGuideCopy>;
@@ -15,6 +16,7 @@ export type SeasonalBlock = {
 
 const blocks: Record<string, SeasonalBlock> = {
   "no-heat-2026-11": noHeat202611,
+  "furnace-2026-11": furnace202611,
 };
 
 function blockFor(city: City, service: Service): SeasonalBlock | undefined {

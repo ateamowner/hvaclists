@@ -45,6 +45,24 @@ const sources = [
     href: "https://www.angi.com/articles/how-much-does-common-furnace-repair-cost.htm",
     usedFor: "National furnace repair range already cited in the cost guide.",
   },
+  {
+    name: "CenterPoint Energy, sale completed Oct 1, 2026",
+    href: "https://investors.centerpointenergy.com/news-releases/news-release-details/centerpoint-energy-completes-sale-its-ohio-natural-gas-business",
+    usedFor:
+      "The October 1, 2026 close of CenterPoint's Ohio natural gas sale to National Fuel, cited on furnace pages in the National Fuel service area.",
+  },
+  {
+    name: "National Fuel, Ohio transition",
+    href: "https://www.nationalfuel.com/corporate/ohio-transition/",
+    usedFor:
+      "Automatic account transfer, PUCO-regulated rates, and the 1-800-838-0933 service, billing, and gas-emergency number cited on those furnace pages.",
+  },
+  {
+    name: "CenterPoint Energy Ohio gas tariff, P.U.C.O. No. 5",
+    href: "https://assets.centerpointenergy.com/api/public/content/ohio-gas-tariff-2028-ohio-gas-tariff-2028?v=cfadbee2",
+    usedFor:
+      "The pre-sale “Locations served” list used to decide which furnace pages show the National Fuel utility note. The tariff file still resolves.",
+  },
 ];
 
 export default function SourcesPage() {
