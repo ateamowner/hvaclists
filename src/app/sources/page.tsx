@@ -5,7 +5,7 @@ import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
 
 const PATH = "/sources/";
-const title = `Sources, ${site.name}`;
+const title = `Sources for HVAC Costs and Energy Assistance | ${site.name}`;
 const description =
   "Named sources HVACLists cites for national cost ranges, safety guidance, and energy-assistance facts. We do not invent city-specific prices.";
 

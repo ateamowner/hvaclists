@@ -4,7 +4,7 @@ import { Disclosure } from "@/components/disclosure";
 import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
 
-const title = `Terms of Use, ${site.name}`;
+const title = `Terms of Use: Using the ${site.name} HVAC Company Directory`;
 const description = `Terms for using ${site.name}, a directory of HVAC companies. Quote requests are not a contract for work.`;
 
 export const metadata: Metadata = {

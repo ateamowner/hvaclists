@@ -15,13 +15,15 @@ import type { Listing } from "@/types/listing";
 
 const PATH = "/how-we-list/";
 const title = `How We List HVAC Contractors, ${site.name}`;
+/** Title tag only (50-60 chars); JSON-LD keeps the short name above. */
+const metaTitle = `How We List HVAC Contractors: Checks, Sources, Paid Spots`;
 const description = `How ${site.name} picks the HVAC contractors on each Dayton-area page: public registration checks, cited sources, labeled paid spots, and no invented ratings.`;
 
 export const metadata: Metadata = {
-  title,
+  title: metaTitle,
   description,
   alternates: { canonical: PATH },
-  ...shareMeta(title, description, PATH),
+  ...shareMeta(metaTitle, description, PATH),
 };
 
 const rows = listingsFile as unknown as Listing[];

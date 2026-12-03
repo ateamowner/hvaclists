@@ -787,7 +787,12 @@ export function pageTitle(service: Service, city: City): string {
     `Best ${service.name} in ${city.name}, ${city.stateAbbr} (${site.year})`,
     `Best ${service.name} in ${city.name}, ${city.stateAbbr}`,
   ];
-  return options.find((title) => title.length <= 60) ?? `Best ${service.name} in ${city.name}`;
+  const base = options.find((title) => title.length <= 60) ?? `Best ${service.name} in ${city.name}`;
+  if (base.length >= 50) return base;
+  // Bing flags titles under 50 characters: add the site name, dropping the year if that is what keeps it in range.
+  const withoutYear = base.replace(` (${site.year})`, "");
+  const candidates = [`${base} | ${site.name}`, `${withoutYear} | ${site.name}`];
+  return candidates.find((t) => t.length >= 50 && t.length <= 60) ?? base;
 }
 
 export const costGuide = {
