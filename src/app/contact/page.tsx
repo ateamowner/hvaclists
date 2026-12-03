@@ -5,7 +5,7 @@ import { QuoteFormLoader } from "@/components/quote-form-loader";
 import { site } from "@/config/site";
 import { shareMeta } from "@/lib/share-meta";
 
-const title = `Contact ${site.name}`;
+const title = `Contact ${site.name}: Reach Us Through the Quote Form`;
 const description = `Reach ${site.name} through the quote form on this page. We review every submission.`;
 
 export const metadata: Metadata = {

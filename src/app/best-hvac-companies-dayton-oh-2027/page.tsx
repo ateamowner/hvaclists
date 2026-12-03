@@ -76,7 +76,7 @@ const paidCount = companies.filter((c) =>
   c.tiers.some((t) => t !== "standard")
 ).length;
 
-const title = `Best HVAC Companies in Dayton, OH (2027)`;
+const title = `Best HVAC Companies in Dayton, OH (2027) | ${site.name}`;
 const description = `Dayton HVAC companies checked against the City of Dayton heating contractor registry. Listed A to Z, not ranked, paid spots labeled.`;
 
 export const metadata: Metadata = {
