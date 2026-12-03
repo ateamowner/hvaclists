@@ -5788,5 +5788,296 @@
       }
     ],
     "checked": "2026-12-01"
+  },
+  {
+    "slug": "ac-service-company-yellow-springs-oh",
+    "name": "AC Service Company",
+    "legal_name": "A C Service Company Inc",
+    "also_known_as": [
+      "A C Service Company",
+      "AC Service Company Inc",
+      "AC Services",
+      "A C Service Yellow Springs",
+      "AC Service Yellow Springs"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "AC Service Company, Yellow Springs OH: License & Plans",
+    "meta_description": "AC Service Company, Yellow Springs: Bryant dealer, Ohio HVAC and plumbing license 27702, 24/7 emergency line, maintenance plans from $35/mo, GoodLeap financing.",
+    "headline": "AC Service Company: long-running Yellow Springs heating, cooling and plumbing shop and Bryant dealer",
+    "base_location": "Yellow Springs, OH",
+    "summary": [
+      "AC Service Company is a locally owned heating, air conditioning and plumbing company at 116 Dayton St in Yellow Springs, in northern Greene County. Its website says it has served the Yellow Springs area for about 100 years and became a Bryant dealer in 2011. It repairs, installs and maintains furnaces, heat pumps, boilers, air conditioners and ductless systems, offers zoning, air filtration and duct cleaning, and does commercial HVAC. On the plumbing side it lists emergency plumbing, frozen pipes, drain cleaning, sump pumps, sewer lines, leak detection, toilets, tubs and showers, water heaters and water treatment. The office takes bill payments and has fixtures and faucets to choose from in person.",
+      "The Ohio OCILB roster we downloaded on December 3, 2026 lists two active licenses for A C Service Company Inc at 116 Dayton St, both held by Mark Allen Partee and active through June 30, 2027: HVAC contractor license HV.27702 and plumbing contractor license PL.27702. That matches the \"Ohio State Plumbing and HVAC License: #27702\" in the site footer. We did not find the company on the City of Dayton registered heating contractor list (active as of June 4, 2026), which matters only for work inside Dayton city limits."
+    ],
+    "address": {
+      "street": "116 Dayton St",
+      "locality": "Yellow Springs",
+      "region": "OH",
+      "postal_code": "45387",
+      "source": "https://www.acserviceyso.com/contact"
+    },
+    "phone": {
+      "number": "(937) 767-7406",
+      "source": "https://www.acserviceyso.com/contact"
+    },
+    "website": "https://www.acserviceyso.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The site gives two sets of office hours. The footer on every page says Monday to Friday, 8:30 am to 3:30 pm. The contact and service area pages say Monday to Friday, 8:00 am to 6:00 pm. Both say weekends are closed with 24/7 emergency service. Call to confirm office hours.",
+        "source": "https://www.acserviceyso.com/contact"
+      },
+      {
+        "label": "Emergency line",
+        "value": "(937) 971-0979 for after-hours and emergency calls or texts, per the website. The office line is (937) 767-7406.",
+        "source": "https://www.acserviceyso.com/about"
+      },
+      {
+        "label": "Email",
+        "value": "acservicecomp@gmail.com (website).",
+        "source": "https://www.acserviceyso.com/contact"
+      },
+      {
+        "label": "History",
+        "value": "About 100 years serving the Yellow Springs area, per the about page. Bryant dealer since 2011. The company's Facebook page describes it as a four-generation business.",
+        "source": "https://www.acserviceyso.com/about"
+      },
+      {
+        "label": "Memberships",
+        "value": "Bryant dealer and member of the National Federation of Independent Business (NFIB), per the website.",
+        "source": "https://www.acserviceyso.com/"
+      },
+      {
+        "label": "Maintenance plans",
+        "value": "Tier 1, $35 a month: free spring AC and fall furnace, heat pump or boiler tune-ups, no service call fee for tune-ups, 10% off filters, materials and new installs, guaranteed next-day service. Tier 2, $45 a month: the same tune-ups, 15% off materials and installs, 15% off priority after-hours repairs and first-call next-business-day service. Both are one-year, transferable contracts; additional units $20.",
+        "source": "https://www.acserviceyso.com/maintenance-plans"
+      },
+      {
+        "label": "Financing",
+        "value": "GoodLeap (soft credit check until funding) and US Bank financing, per the financing page.",
+        "source": "https://www.acserviceyso.com/financing"
+      },
+      {
+        "label": "Coupons",
+        "value": "The special offers page lists coupons (10% off heating repair materials up to $15, $10 off a new water heater install, $10 off a main sewer line cleaning, 15% off for new customers) marked as expiring 08/31/2025. Ask whether any current offers apply.",
+        "source": "https://www.acserviceyso.com/special-offers"
+      },
+      {
+        "label": "Licenses vs. Dayton list",
+        "value": "State HVAC and plumbing licenses are active, but the company is not on the City of Dayton registered heating contractor list. Its service area is mainly Greene and Clark counties.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "BBB",
+        "value": "AC Service Company, Inc. has a BBB business profile in Yellow Springs. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/yellow-springs/profile/heating-and-air-conditioning/ac-service-company-inc-0322-17441"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.27702",
+        "holder": "Mark Allen Partee, for A C Service Company Inc (116 Dayton St, Yellow Springs)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2027-06-30",
+        "note": "Matches \"Ohio State Plumbing and HVAC License: #27702\" in the website footer. Current term started July 1, 2024. The company is not on the City of Dayton registered heating contractor list dated June 4, 2026; ask who pulls the permit if your home is inside Dayton city limits.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.27702",
+        "holder": "Mark Allen Partee, for A C Service Company Inc (116 Dayton St, Yellow Springs)",
+        "status": "Active (OCILB roster, Dec 3, 2026)",
+        "expires": "2027-06-30",
+        "note": "Same holder and number as the HVAC license.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Furnace, heat pump and boiler repair, installation and maintenance",
+      "Air conditioner repair, installation and maintenance",
+      "Ductless systems and home zoning",
+      "Air filtration and air duct cleaning",
+      "Commercial HVAC installation, repair and maintenance",
+      "Bryant equipment sales and installation",
+      "24/7 emergency heating, cooling and plumbing service",
+      "Plumbing: frozen pipes, drain cleaning, sump pumps, sewer lines, leak detection, toilets, tubs and showers",
+      "Tank and tankless water heaters",
+      "Water treatment"
+    ],
+    "services_source": "https://www.acserviceyso.com/",
+    "areas_served": [
+      "Yellow Springs",
+      "Springfield",
+      "Beavercreek",
+      "Fairborn",
+      "Clifton",
+      "Jamestown",
+      "Cedarville",
+      "Enon",
+      "Byron",
+      "Huber Heights",
+      "Bellbrook",
+      "Dayton"
+    ],
+    "areas_source": "https://www.acserviceyso.com/service-areas",
+    "related_links": [
+      {
+        "href": "/fairborn-oh/furnace/",
+        "label": "Furnace service in Fairborn, OH",
+        "why": "Fairborn is on AC Service Company's service area list, a short drive west of Yellow Springs"
+      },
+      {
+        "href": "/fairborn-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Fairborn, OH",
+        "why": "AC Service Company advertises a 24/7 emergency line and serves Fairborn"
+      },
+      {
+        "href": "/springfield-oh/ac-repair/",
+        "label": "AC repair in Springfield, OH",
+        "why": "Springfield and Clark County are part of the company's published service area"
+      },
+      {
+        "href": "/beavercreek-oh/hvac-installation/",
+        "label": "HVAC installation in Beavercreek, OH",
+        "why": "Beavercreek is on the service area page, and the company installs Bryant systems"
+      },
+      {
+        "href": "/huber-heights-oh/furnace/",
+        "label": "Furnace service in Huber Heights, OH",
+        "why": "Huber Heights has its own service page on the company's site"
+      },
+      {
+        "href": "/bellbrook-oh/ac-repair/",
+        "label": "AC repair in Bellbrook, OH",
+        "why": "Bellbrook, in Greene County, has its own service page on the company's site"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "HV.27702 and PL.27702 are active Ohio HVAC and plumbing contractor licenses for A C Service Company Inc at its Yellow Springs address, and they match the license number in the website footer. The company is not on the City of Dayton registered heating list, so for heating work inside Dayton city limits ask how permits will be handled."
+      },
+      {
+        "title": "One shop for heating, cooling and plumbing",
+        "body": "Because the same company holds both licenses, a single call can cover a furnace or AC problem and a water heater, sump pump, drain or frozen pipe. That is useful for older Yellow Springs and Clifton homes where boilers, water heaters and plumbing often get worked on together."
+      },
+      {
+        "title": "Best fit",
+        "body": "Yellow Springs, Clifton, Cedarville, Fairborn, Enon and Springfield homeowners who want a long-established local Bryant dealer, or a maintenance plan with next-day service. Confirm office hours first, since the website lists two different schedules."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to AC Service Company. To reach the company directly, call (937) 767-7406."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is AC Service Company licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 3, 2026 lists HVAC contractor license HV.27702 and plumbing contractor license PL.27702 for A C Service Company Inc, 116 Dayton St, Yellow Springs, both held by Mark Allen Partee and active through June 30, 2027."
+      },
+      {
+        "question": "Does AC Service Company do plumbing too?",
+        "answer": "Yes. It holds an Ohio plumbing contractor license (PL.27702) and lists emergency plumbing, frozen pipes, drain cleaning, sump pumps, sewer lines, leak detection, toilets, tubs and showers, water heaters and water treatment."
+      },
+      {
+        "question": "Is AC Service Company registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered heating contractor list active as of June 4, 2026. City registration matters for heating permits inside Dayton city limits; most of the company's service area is in Greene and Clark counties."
+      },
+      {
+        "question": "Where is AC Service Company located?",
+        "answer": "116 Dayton St, Yellow Springs, Ohio 45387. The website, the state license roster and BBB all use this address, and the office is open for bill payments and fixture selection."
+      },
+      {
+        "question": "What is AC Service Company's phone number?",
+        "answer": "(937) 767-7406 for the office. The website lists (937) 971-0979 for after-hours and emergency calls or texts."
+      },
+      {
+        "question": "What are AC Service Company's hours?",
+        "answer": "The website footer says Monday to Friday, 8:30 am to 3:30 pm, while its contact page says Monday to Friday, 8:00 am to 6:00 pm. Weekends are closed except for 24/7 emergency service. Call to confirm."
+      },
+      {
+        "question": "How long has AC Service Company been in business?",
+        "answer": "Its about page says it has served the Yellow Springs area for the past 100 years, and its Facebook page calls it a four-generation business. It became a Bryant dealer in 2011."
+      },
+      {
+        "question": "What brand does AC Service Company sell?",
+        "answer": "Bryant. The website says it became a Bryant dealer in 2011 and offers high-efficiency systems at a range of budgets."
+      },
+      {
+        "question": "What areas does AC Service Company serve?",
+        "answer": "Most of Greene County and parts of Clark County, within about 20 miles of Yellow Springs, including Springfield, Beavercreek, Fairborn, Clifton, Jamestown, Cedarville, Enon and Byron. The site also has pages for Dayton, Huber Heights and Bellbrook."
+      },
+      {
+        "question": "Does AC Service Company have a maintenance plan?",
+        "answer": "Yes. Tier 1 is $35 a month and Tier 2 is $45 a month, each a one-year transferable contract with free spring and fall tune-ups and parts and install discounts; additional units are $20."
+      },
+      {
+        "question": "Does AC Service Company offer financing?",
+        "answer": "Yes. The financing page lists GoodLeap, which uses a soft credit check until funding, and US Bank financing."
+      },
+      {
+        "question": "Is HVACLists affiliated with AC Service Company?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AC Service Company home page (services, Bryant dealer, NFIB, 24/7 service, license footer)",
+        "url": "https://www.acserviceyso.com/"
+      },
+      {
+        "label": "AC Service Company: about (100 years, Bryant since 2011, phones, hours)",
+        "url": "https://www.acserviceyso.com/about"
+      },
+      {
+        "label": "AC Service Company: contact (office hours, service area, office visits)",
+        "url": "https://www.acserviceyso.com/contact"
+      },
+      {
+        "label": "AC Service Company: service areas",
+        "url": "https://www.acserviceyso.com/service-areas"
+      },
+      {
+        "label": "AC Service Company: maintenance plans",
+        "url": "https://www.acserviceyso.com/maintenance-plans"
+      },
+      {
+        "label": "AC Service Company: financing (GoodLeap, US Bank)",
+        "url": "https://www.acserviceyso.com/financing"
+      },
+      {
+        "label": "AC Service Company: special offers (dated 08/31/2025)",
+        "url": "https://www.acserviceyso.com/special-offers"
+      },
+      {
+        "label": "AC Service Company: plumbing services",
+        "url": "https://www.acserviceyso.com/plumbing"
+      },
+      {
+        "label": "AC Service Company: commercial HVAC",
+        "url": "https://www.acserviceyso.com/commercial-hvac"
+      },
+      {
+        "label": "BBB business profile: AC Service Company, Inc. (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/yellow-springs/profile/heating-and-air-conditioning/ac-service-company-inc-0322-17441"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC and plumbing 27702)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 3, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-03"
   }
 ]
