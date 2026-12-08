@@ -5788,5 +5788,821 @@
       }
     ],
     "checked": "2026-12-01"
+  },
+  {
+    "slug": "shawnee-heating-air-xenia-oh",
+    "name": "Shawnee Heating & Air",
+    "legal_name": "Shawnee Heating & Air LLC",
+    "also_known_as": [
+      "Shawnee Heating and Air",
+      "Shawnee Heating & Air Xenia",
+      "Shawnee Heating and Air Conditioning",
+      "Shawnee HVAC"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Shawnee Heating & Air, Xenia OH: License, Hours & Tune-Ups",
+    "meta_description": "Shawnee Heating & Air, Xenia: Carrier Factory Authorized Dealer, Ohio HVAC license HV.45327, Dayton reg. 011404, Mon-Fri 7:30-4:30, 24/7 emergency service.",
+    "headline": "Shawnee Heating & Air: family-owned Xenia Carrier dealer with 24/7 emergency service",
+    "base_location": "Xenia, OH",
+    "summary": [
+      "Shawnee Heating & Air is a family-owned heating and cooling company at 658 Cincinnati Ave in Xenia, the Greene County seat. Its website says it has served the area for over 32 years, was founded by Josh Brown's parents and is now led by Josh Brown, who has a military background. It is a Carrier Factory Authorized Dealer and installs, repairs and maintains furnaces, heat pumps, air conditioners and geothermal systems, with indoor air quality products, air duct cleaning, thermostats and zoning, extended warranties, service agreements and commercial HVAC. Office hours are weekdays, and the site advertises 24/7 emergency service.",
+      "The Ohio OCILB roster we downloaded on December 8, 2026 lists HVAC contractor license HV.45327 for Shawnee Heating & Air LLC, held by Joshua P Brown and active through April 29, 2028. That matches \"State of Ohio HVAC License #45327\" on the qualifications page. The City of Dayton registered heating contractor list (active as of June 4, 2026) carries the company at 658 Cincinnati Ave under registration 011404."
+    ],
+    "address": {
+      "street": "658 Cincinnati Ave",
+      "locality": "Xenia",
+      "region": "OH",
+      "postal_code": "45385",
+      "source": "https://shawneeheatingandair.com/about-us/contact-us/"
+    },
+    "phone": {
+      "number": "(937) 372-4471",
+      "source": "https://shawneeheatingandair.com/about-us/contact-us/"
+    },
+    "website": "https://shawneeheatingandair.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 7:30 am to 4:30 pm, with 24/7 emergency service available, per the website.",
+        "source": "https://shawneeheatingandair.com/about-us/contact-us/"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 372-4471. The same number appears on the website, the OCILB roster and the City of Dayton list.",
+        "source": "https://shawneeheatingandair.com/about-us/contact-us/"
+      },
+      {
+        "label": "Email",
+        "value": "info@shawneeheatingandair.com (website).",
+        "source": "https://shawneeheatingandair.com/about-us/contact-us/"
+      },
+      {
+        "label": "History",
+        "value": "Family-owned for over 32 years, per the website, founded by Josh Brown's parents and now led by Josh Brown. The site does not give a founding year.",
+        "source": "https://shawneeheatingandair.com/"
+      },
+      {
+        "label": "Credentials",
+        "value": "Carrier Factory Authorized Dealer, ACCA member, NATE-certified technicians, bonded and insured, per the qualifications page.",
+        "source": "https://shawneeheatingandair.com/about-us/qualifications/"
+      },
+      {
+        "label": "Tune-up specials",
+        "value": "The home page posts an A/C tune-up and a furnace tune-up at $140 each, $20 less with the Shawnee Shield plan. No end date is shown; confirm the price when you book.",
+        "source": "https://shawneeheatingandair.com/"
+      },
+      {
+        "label": "Service agreement",
+        "value": "Two visits a year with a 21-point inspection, priority status, no overtime, no diagnostic charge, 15% off repairs, a repair warranty, reminder service and pre-season scheduling, per the service agreements page. No plan price is posted.",
+        "source": "https://shawneeheatingandair.com/services/service-agreements/"
+      },
+      {
+        "label": "Payment",
+        "value": "Cash, check, credit cards and financing with approved credit, per the contact page.",
+        "source": "https://shawneeheatingandair.com/about-us/contact-us/"
+      },
+      {
+        "label": "BBB",
+        "value": "Shawnee Heating & Air, LLC has a BBB business profile in Xenia. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/xenia/profile/heating-and-air-conditioning/shawnee-heating-air-llc-0322-5823"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.45327",
+        "holder": "Joshua P Brown, for Shawnee Heating & Air LLC (658 Cincinnati Ave, Xenia)",
+        "status": "Active (OCILB roster, Dec 8, 2026)",
+        "expires": "2028-04-29",
+        "note": "Current term started April 30, 2025. Matches the license number on the company's qualifications page; roster address and phone match the website. No OCILB plumbing (PL) license was found under the company name.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered heating contractor",
+        "number": "011404",
+        "holder": "Shawnee Heating & Air LLC, 658 Cincinnati Ave, Xenia",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Furnace and heat pump installation, repair and maintenance",
+      "Air conditioner installation, repair and maintenance",
+      "Geothermal heat pump systems",
+      "System upgrades and replacements",
+      "Preventive maintenance and service agreements (Shawnee Shield)",
+      "Indoor air quality products",
+      "Air duct cleaning",
+      "Thermostats and zoning",
+      "Extended warranties",
+      "Commercial HVAC",
+      "24/7 emergency heating and cooling service"
+    ],
+    "services_source": "https://shawneeheatingandair.com/",
+    "areas_served": [
+      "Xenia",
+      "Beavercreek",
+      "Bellbrook",
+      "Bowersville",
+      "Brookville",
+      "Carlisle",
+      "Cedarville",
+      "Centerville",
+      "Clarksville",
+      "Clifton",
+      "Dayton",
+      "Englewood",
+      "Enon",
+      "Fairborn",
+      "Franklin",
+      "Germantown",
+      "Harveysburg",
+      "Huber Heights",
+      "Jamestown",
+      "Kettering",
+      "Lebanon",
+      "London",
+      "Maineville",
+      "Mason",
+      "Miamisburg",
+      "Middletown",
+      "Morrow",
+      "New Burlington",
+      "New Carlisle",
+      "New Lebanon",
+      "Oakwood",
+      "Port William",
+      "Riverside",
+      "South Charleston",
+      "South Lebanon",
+      "Spring Valley",
+      "Springboro",
+      "Springfield",
+      "Tipp City",
+      "Trotwood",
+      "Troy",
+      "Vandalia",
+      "Washington Court House",
+      "Waynesville",
+      "West Carrollton",
+      "West Milton",
+      "Wilberforce",
+      "Wilmington",
+      "Yellow Springs"
+    ],
+    "areas_source": "https://shawneeheatingandair.com/",
+    "related_links": [
+      {
+        "href": "/xenia-oh/furnace/",
+        "label": "Furnace service in Xenia, OH",
+        "why": "Shawnee's Cincinnati Ave shop and license address are in Xenia"
+      },
+      {
+        "href": "/xenia-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Xenia, OH",
+        "why": "Shawnee advertises 24/7 emergency service"
+      },
+      {
+        "href": "/beavercreek-oh/ac-repair/",
+        "label": "AC repair in Beavercreek, OH",
+        "why": "Beavercreek is first on Shawnee's service area list"
+      },
+      {
+        "href": "/bellbrook-oh/furnace/",
+        "label": "Furnace service in Bellbrook, OH",
+        "why": "Bellbrook is on Shawnee's service area list, just west of Xenia"
+      },
+      {
+        "href": "/fairborn-oh/furnace/",
+        "label": "Furnace service in Fairborn, OH",
+        "why": "Fairborn is on Shawnee's service area list"
+      },
+      {
+        "href": "/centerville-oh/hvac-installation/",
+        "label": "HVAC installation in Centerville, OH",
+        "why": "Centerville is on the service area list, and Shawnee installs Carrier systems"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Licenses check out",
+        "body": "HV.45327 is an active Ohio HVAC contractor license for Shawnee Heating & Air LLC, and it matches the number on the website. The company is also on the City of Dayton registered heating list (011404), which matters for permits inside Dayton city limits."
+      },
+      {
+        "title": "Carrier dealer with geothermal",
+        "body": "Shawnee is a Carrier Factory Authorized Dealer and markets Carrier geothermal heat pumps as well as standard furnaces, heat pumps and AC. Ask for the Carrier warranty terms and any manufacturer rebates in writing with your quote."
+      },
+      {
+        "title": "Best fit",
+        "body": "Xenia, Beavercreek, Bellbrook, Fairborn and wider Greene County homes and small businesses that want a long-running family shop, a twice-a-year maintenance plan, or a geothermal estimate. The office keeps weekday hours, but 24/7 emergency service is advertised."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Shawnee Heating & Air. To reach the company directly, call (937) 372-4471."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Shawnee Heating & Air licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 8, 2026 lists HVAC contractor license HV.45327 for Shawnee Heating & Air LLC, held by Joshua P Brown and active through April 29, 2028. It matches the license number on the company's website."
+      },
+      {
+        "question": "Is Shawnee Heating & Air registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered heating contractor list active as of June 4, 2026 includes Shawnee Heating & Air LLC, 658 Cincinnati Ave, Xenia, with registration 011404."
+      },
+      {
+        "question": "Where is Shawnee Heating & Air located?",
+        "answer": "658 Cincinnati Ave, Xenia, Ohio 45385. The website, the OCILB roster and the City of Dayton list all use this address."
+      },
+      {
+        "question": "What is Shawnee Heating & Air's phone number?",
+        "answer": "(937) 372-4471. The website, the state license roster and the City of Dayton list all show this number."
+      },
+      {
+        "question": "What are Shawnee Heating & Air's hours?",
+        "answer": "Monday to Friday, 7:30 am to 4:30 pm, with 24/7 emergency service available, per the website."
+      },
+      {
+        "question": "What brand does Shawnee Heating & Air sell?",
+        "answer": "Carrier. The website says it is a Carrier Factory Authorized Dealer, and it also lists ACCA membership and NATE-certified technicians."
+      },
+      {
+        "question": "How much is a tune-up at Shawnee Heating & Air?",
+        "answer": "The home page posts $140 for an A/C tune-up and $140 for a furnace tune-up, with $20 off for Shawnee Shield plan members. No end date is shown, so confirm the price when you book."
+      },
+      {
+        "question": "What does the Shawnee Heating & Air service agreement include?",
+        "answer": "Two visits a year with a 21-point inspection, priority status, no overtime and no diagnostic charge, 15% off repairs, a repair warranty and pre-season scheduling, per the service agreements page. The plan price is not posted."
+      },
+      {
+        "question": "Does Shawnee Heating & Air install geothermal systems?",
+        "answer": "Yes. The website markets Carrier geothermal heat pump systems alongside furnaces, heat pumps and air conditioners."
+      },
+      {
+        "question": "What areas does Shawnee Heating & Air serve?",
+        "answer": "Xenia and about 50 surrounding towns, including Beavercreek, Bellbrook, Centerville, Dayton, Fairborn, Kettering, Springboro, Springfield, Lebanon, Waynesville and Yellow Springs, per the website."
+      },
+      {
+        "question": "How long has Shawnee Heating & Air been in business?",
+        "answer": "The website says the family-owned company has served the area for over 32 years. It was founded by Josh Brown's parents and is now led by Josh Brown. No founding year is published on the site."
+      },
+      {
+        "question": "Is HVACLists affiliated with Shawnee Heating & Air?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shawnee Heating & Air home page (services, Carrier dealer, history, tune-up prices, service area)",
+        "url": "https://shawneeheatingandair.com/"
+      },
+      {
+        "label": "Shawnee Heating & Air: contact (address, phone, hours, payment)",
+        "url": "https://shawneeheatingandair.com/about-us/contact-us/"
+      },
+      {
+        "label": "Shawnee Heating & Air: qualifications (HVAC license 45327, ACCA, NATE)",
+        "url": "https://shawneeheatingandair.com/about-us/qualifications/"
+      },
+      {
+        "label": "Shawnee Heating & Air: service agreements",
+        "url": "https://shawneeheatingandair.com/services/service-agreements/"
+      },
+      {
+        "label": "BBB business profile: Shawnee Heating & Air, LLC (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/xenia/profile/heating-and-air-conditioning/shawnee-heating-air-llc-0322-5823"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 45327)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 8, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "slug": "jfk-heating-cooling-dayton-oh",
+    "name": "JFK Heating and Cooling",
+    "legal_name": "JFK Heating & Cooling, LLC",
+    "also_known_as": [
+      "JFK Heating & Cooling",
+      "JFK Heating and Cooling LLC",
+      "JFK HVAC",
+      "JFK Heating Dayton",
+      "JFK Heating and Cooling Beavercreek"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "JFK Heating and Cooling, Dayton OH: License, Hours & Plans",
+    "meta_description": "JFK Heating and Cooling, Dayton: family-owned Bryant dealer, Ohio HVAC license HV.48649, Dayton reg. 010114, Mon-Thu 8-5, Fri 8-4:30, service agreements.",
+    "headline": "JFK Heating and Cooling: family-owned Bryant dealer serving Dayton, Beavercreek and Warren County",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "JFK Heating and Cooling is a family-owned heating and air conditioning company run by Jason and Ember Kirby. Its website lists 2535 Ashcraft Rd in north Dayton and says it serves the residential and light commercial needs of Beavercreek and all of Montgomery, Greene and Warren counties, with town pages reaching into Butler County. Jason Kirby writes that he earned his HVAC degree at RETS Tech in Centerville. The company is a Bryant dealer and services all brands: furnaces, heat pumps, air conditioners, ductless systems, humidifiers, air cleaners, UV lights, ventilators, thermostats and zoning, plus light commercial HVAC, commercial refrigeration equipment repair and sheet metal fabrication. It sells service agreements and extended warranties and offers Wells Fargo and FTL Finance financing.",
+      "The Ohio OCILB roster we downloaded on December 8, 2026 lists HVAC contractor license HV.48649 for JFK Heating & Cooling, LLC, held by Jason F Kirby and active through July 12, 2027. That matches \"OH Lic # HV48649\" on the website. The City of Dayton registered heating contractor list (active as of June 4, 2026) carries JFK Heating and Cooling, LLC at 2535 Ashcraft Rd under registration 010114. The website footer also shows \"OH Lic # PL34208\"; on the state roster that plumbing license belongs to a different company, so we do not count it as JFK's."
+    ],
+    "address": {
+      "street": "2535 Ashcraft Rd",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45414",
+      "source": "https://www.jfkheatingandcooling.com/about/contact-us/"
+    },
+    "phone": {
+      "number": "(937) 603-5490",
+      "source": "https://www.jfkheatingandcooling.com/about/contact-us/"
+    },
+    "website": "https://www.jfkheatingandcooling.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Thursday, 8:00 am to 5:00 pm; Friday 8:00 am to 4:30 pm; weekends and major holidays closed, per the website. The site says emergency service is available.",
+        "source": "https://www.jfkheatingandcooling.com/about/contact-us/"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 603-5490. The same number appears on the website, the OCILB roster and the City of Dayton list.",
+        "source": "https://www.jfkheatingandcooling.com/about/contact-us/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and the City of Dayton list use 2535 Ashcraft Rd, Dayton 45414. The OCILB license record uses 2119 Tulane Dr, Beavercreek 45431.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Owners",
+        "value": "Jason and Ember Kirby, per the Our Team page. The history page says Jason earned his HVAC degree at RETS Tech in Centerville. No founding year is published.",
+        "source": "https://www.jfkheatingandcooling.com/about/our-team/"
+      },
+      {
+        "label": "Credentials",
+        "value": "Bryant dealer, NATE-certified technicians, bonded and insured, per the qualifications page.",
+        "source": "https://www.jfkheatingandcooling.com/about/qualifications/"
+      },
+      {
+        "label": "Service agreement",
+        "value": "Two performance tune-ups a year, priority service with a technician within 24 hours of calling (365 days a year), 10% off replacement parts, trip or service call charges, repair labor and new unit purchases, and a one-year labor warranty, per the service agreements page. No plan price is posted.",
+        "source": "https://www.jfkheatingandcooling.com/services/service-agreements/"
+      },
+      {
+        "label": "Financing",
+        "value": "Wells Fargo Bank, N.A. and FTL Finance, with approved credit, per the financing page.",
+        "source": "https://www.jfkheatingandcooling.com/financing/"
+      },
+      {
+        "label": "Payment",
+        "value": "Cash, check, credit cards and financing with approved credit, per the website.",
+        "source": "https://www.jfkheatingandcooling.com/about/contact-us/"
+      },
+      {
+        "label": "Plumbing license note",
+        "value": "The website footer lists \"OH Lic # PL34208\". On the OCILB roster, PL.34208 is held by Donald Artman for John's Plumbing and Drain LLC (status active in renewal, expiring December 31, 2026), not by JFK. We found no plumbing license under the JFK name, so ask who will hold the permit for any plumbing work.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.48649",
+        "holder": "Jason F Kirby, for JFK Heating & Cooling, LLC (2119 Tulane Dr, Beavercreek)",
+        "status": "Active (OCILB roster, Dec 8, 2026)",
+        "expires": "2027-07-12",
+        "note": "Current term started July 13, 2024. Matches \"OH Lic # HV48649\" on the website; roster phone matches.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered heating contractor",
+        "number": "010114",
+        "holder": "JFK Heating and Cooling, LLC, 2535 Ashcraft Rd, Dayton",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Furnace, heat pump and air conditioner installation, replacement and repair",
+      "Ductless split systems",
+      "Humidifiers, air cleaners, UV lights and ventilators",
+      "Thermostats and zoning",
+      "Service on all makes and models",
+      "Service agreements and extended warranties on new equipment",
+      "Light commercial HVAC",
+      "Commercial refrigeration equipment repair",
+      "Sheet metal fabrication",
+      "Emergency service"
+    ],
+    "services_source": "https://www.jfkheatingandcooling.com/",
+    "areas_served": [
+      "Dayton",
+      "Beavercreek",
+      "Bellbrook",
+      "Centerville",
+      "Kettering",
+      "Miamisburg",
+      "West Carrollton",
+      "Springboro",
+      "Tipp City",
+      "Troy",
+      "Xenia",
+      "Lebanon",
+      "Waynesville",
+      "Mason",
+      "West Chester",
+      "Liberty Township",
+      "Fairfield",
+      "Hamilton"
+    ],
+    "areas_source": "https://www.jfkheatingandcooling.com/",
+    "related_links": [
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace service in Dayton, OH",
+        "why": "JFK's Ashcraft Rd address is in north Dayton and it is City of Dayton registered"
+      },
+      {
+        "href": "/beavercreek-oh/furnace/",
+        "label": "Furnace service in Beavercreek, OH",
+        "why": "The home page leads with Beavercreek, and JFK's license address is there"
+      },
+      {
+        "href": "/kettering-oh/ac-repair/",
+        "label": "AC repair in Kettering, OH",
+        "why": "Kettering is on JFK's service area list"
+      },
+      {
+        "href": "/centerville-oh/hvac-installation/",
+        "label": "HVAC installation in Centerville, OH",
+        "why": "Centerville is on JFK's service area list, and JFK installs Bryant systems"
+      },
+      {
+        "href": "/miamisburg-oh/furnace/",
+        "label": "Furnace service in Miamisburg, OH",
+        "why": "Miamisburg has its own town page on JFK's site"
+      },
+      {
+        "href": "/springboro-oh/ac-repair/",
+        "label": "AC repair in Springboro, OH",
+        "why": "Springboro is on JFK's service area list, toward its Warren County towns"
+      }
+    ],
+    "notes": [
+      {
+        "title": "HVAC license checks out; plumbing number does not",
+        "body": "HV.48649 is an active Ohio HVAC contractor license for JFK Heating & Cooling, LLC and matches the website. JFK is also on the City of Dayton registered heating list (010114). The plumbing number in the site footer (PL34208) belongs to another company on the state roster, so treat JFK as an HVAC contractor."
+      },
+      {
+        "title": "Owner-run Bryant dealer with commercial skills",
+        "body": "Besides home furnaces, heat pumps and AC, JFK lists light commercial HVAC, commercial refrigeration repair and in-house sheet metal fabrication, which helps when ductwork has to be built or changed during a replacement."
+      },
+      {
+        "title": "Best fit",
+        "body": "North Dayton, Beavercreek, Kettering, Centerville and Warren County homeowners who want a small owner-run Bryant dealer, a maintenance plan with 24-hour priority service, or financing on a new system. Office hours end at 4:30 pm on Fridays and weekends are closed."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to JFK Heating and Cooling. To reach the company directly, call (937) 603-5490."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is JFK Heating and Cooling licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 8, 2026 lists HVAC contractor license HV.48649 for JFK Heating & Cooling, LLC, held by Jason F Kirby and active through July 12, 2027. It matches the license number on the website."
+      },
+      {
+        "question": "Is JFK Heating and Cooling registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton registered heating contractor list active as of June 4, 2026 includes JFK Heating and Cooling, LLC, 2535 Ashcraft Rd, Dayton, with registration 010114."
+      },
+      {
+        "question": "Does JFK Heating and Cooling have a plumbing license?",
+        "answer": "We found none under the JFK name. The website footer shows \"OH Lic # PL34208\", but the OCILB roster lists PL.34208 for John's Plumbing and Drain LLC, a different company. Ask who will hold the permit before any plumbing work."
+      },
+      {
+        "question": "Where is JFK Heating and Cooling located?",
+        "answer": "The website and the City of Dayton list use 2535 Ashcraft Rd, Dayton, Ohio 45414. The state license record uses 2119 Tulane Dr, Beavercreek 45431."
+      },
+      {
+        "question": "What is JFK Heating and Cooling's phone number?",
+        "answer": "(937) 603-5490. The website, the OCILB roster and the City of Dayton list all show this number."
+      },
+      {
+        "question": "What are JFK Heating and Cooling's hours?",
+        "answer": "Monday to Thursday, 8:00 am to 5:00 pm, and Friday 8:00 am to 4:30 pm. Weekends and major holidays are closed, per the website. Emergency service is offered."
+      },
+      {
+        "question": "Who owns JFK Heating and Cooling?",
+        "answer": "Jason and Ember Kirby, per the Our Team page. Jason Kirby holds the company's state HVAC license and writes that he earned his HVAC degree at RETS Tech in Centerville."
+      },
+      {
+        "question": "What brand does JFK Heating and Cooling sell?",
+        "answer": "Bryant. The website says it is a Bryant dealer and services all brands."
+      },
+      {
+        "question": "What does the JFK service agreement include?",
+        "answer": "Two tune-ups a year, a technician within 24 hours of your call, 10% off parts, trip charges, repair labor and new units, and a one-year labor warranty, per the service agreements page. The price is not posted."
+      },
+      {
+        "question": "Does JFK Heating and Cooling offer financing?",
+        "answer": "Yes. The financing page lists Wells Fargo Bank, N.A. and FTL Finance, with approved credit."
+      },
+      {
+        "question": "What areas does JFK Heating and Cooling serve?",
+        "answer": "Dayton, Beavercreek, Bellbrook, Centerville, Kettering, Miamisburg, West Carrollton, Springboro, Tipp City, Troy, Xenia, Lebanon, Waynesville, Mason, West Chester, Liberty Township, Fairfield and Hamilton, per the website."
+      },
+      {
+        "question": "Is HVACLists affiliated with JFK Heating and Cooling?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "JFK Heating and Cooling home page (services, Bryant dealer, hours, service area, license footer)",
+        "url": "https://www.jfkheatingandcooling.com/"
+      },
+      {
+        "label": "JFK Heating and Cooling: contact (address, phone, hours, payment)",
+        "url": "https://www.jfkheatingandcooling.com/about/contact-us/"
+      },
+      {
+        "label": "JFK Heating and Cooling: history (Jason Kirby, RETS Tech)",
+        "url": "https://www.jfkheatingandcooling.com/about/history/"
+      },
+      {
+        "label": "JFK Heating and Cooling: our team (owners)",
+        "url": "https://www.jfkheatingandcooling.com/about/our-team/"
+      },
+      {
+        "label": "JFK Heating and Cooling: qualifications (HV48649, NATE, Bryant)",
+        "url": "https://www.jfkheatingandcooling.com/about/qualifications/"
+      },
+      {
+        "label": "JFK Heating and Cooling: service agreements",
+        "url": "https://www.jfkheatingandcooling.com/services/service-agreements/"
+      },
+      {
+        "label": "JFK Heating and Cooling: financing (Wells Fargo, FTL Finance)",
+        "url": "https://www.jfkheatingandcooling.com/financing/"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 48649; plumbing 34208 checked)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 8, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-08"
+  },
+  {
+    "slug": "honest-hvac-bellbrook-oh",
+    "name": "Honest HVAC",
+    "legal_name": "Honest HVAC, LLC",
+    "also_known_as": [
+      "Honest HVAC LLC",
+      "Honest HVAC Bellbrook",
+      "Honest Heating and Air Bellbrook"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Honest HVAC, Bellbrook OH: License, Hours & Service Area",
+    "meta_description": "Honest HVAC, Bellbrook: owner-operated heating and AC company, Ohio HVAC license HV.49759, NATE and NCI certified, Mon-Fri 8-5 with after-hours service.",
+    "headline": "Honest HVAC: owner-operated heating and air company in Bellbrook and Sugarcreek Township",
+    "base_location": "Bellbrook, OH",
+    "summary": [
+      "Honest HVAC is a locally owned, owner-operated heating and air conditioning company at 2142 Regent Park Dr in Bellbrook, in Greene County next to Sugarcreek Township. Its website says it is licensed, NATE certified, NCI certified and insured, and that it handles residential HVAC, light commercial HVAC, system upgrades, service maintenance, installations and emergency repairs, with straightforward pricing and no hidden fees. It lists 14 Miami Valley communities, from Bellbrook, Centerville and Kettering to Waynesville, Franklin and Jamestown. Weekday office hours are posted, and the site says after-hours service is available on weekends.",
+      "The Ohio OCILB roster we downloaded on December 8, 2026 lists HVAC contractor license HV.49759 for Honest HVAC LLC, held by Derek M Shawen and active through May 10, 2027. The address and phone on the roster match the website, which shows the number 49759. We did not find the company on the City of Dayton registered heating contractor list (active as of June 4, 2026), which matters only for permits inside Dayton city limits."
+    ],
+    "address": {
+      "street": "2142 Regent Park Dr",
+      "locality": "Bellbrook",
+      "region": "OH",
+      "postal_code": "45305",
+      "source": "https://www.honest-hvac-llc.com/"
+    },
+    "phone": {
+      "number": "(937) 654-6619",
+      "source": "https://www.honest-hvac-llc.com/"
+    },
+    "website": "https://www.honest-hvac-llc.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 8:00 am to 5:00 pm. Saturday and Sunday: \"available for after hours service,\" per the website.",
+        "source": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 654-6619. The same number appears on the website and the OCILB roster.",
+        "source": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "Email",
+        "value": "HonestHVACLLC@yahoo.com (website).",
+        "source": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "Owner",
+        "value": "Owner-operated, per the website. The state HVAC license is held by Derek M Shawen. No founding year is published.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Certifications",
+        "value": "NATE and NCI certified, licensed and insured, per the website.",
+        "source": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "Pricing",
+        "value": "The website promises straightforward pricing with no hidden fees but posts no prices. Ask for a written quote.",
+        "source": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "Recognition",
+        "value": "The website says the company was a Nextdoor Fave three years in a row (company-stated; not checked).",
+        "source": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "Licenses vs. Dayton list",
+        "value": "The state HVAC license is active, but the company is not on the City of Dayton registered heating contractor list. Its service area is mostly south and east of Dayton.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "BBB",
+        "value": "Honest HVAC has a BBB business profile. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/dayton/profile/heating-and-air-conditioning/honest-hvac-0322-1440106325"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.49759",
+        "holder": "Derek M Shawen, for Honest HVAC LLC (2142 Regent Park Dr, Bellbrook)",
+        "status": "Active (OCILB roster, Dec 8, 2026)",
+        "expires": "2027-05-10",
+        "note": "Current one-year term started May 11, 2026. The website shows 49759 and the same address and phone. Not on the City of Dayton registered heating list dated June 4, 2026; ask who pulls the permit if your home is inside Dayton city limits.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Residential heating and air conditioning repair",
+      "Furnace and AC installation",
+      "System upgrades and replacements",
+      "Service maintenance and tune-ups",
+      "Emergency repairs, with after-hours service on weekends",
+      "Light commercial HVAC",
+      "Energy efficiency improvements"
+    ],
+    "services_source": "https://www.honest-hvac-llc.com/",
+    "areas_served": [
+      "Bellbrook",
+      "Sugarcreek Township",
+      "Centerville",
+      "Kettering",
+      "Waynesville",
+      "Springboro",
+      "Beavercreek",
+      "Dayton",
+      "Miamisburg",
+      "Oakwood",
+      "Xenia",
+      "Spring Valley",
+      "Franklin",
+      "Jamestown"
+    ],
+    "areas_source": "https://www.honest-hvac-llc.com/",
+    "related_links": [
+      {
+        "href": "/bellbrook-oh/furnace/",
+        "label": "Furnace service in Bellbrook, OH",
+        "why": "Honest HVAC's Regent Park Dr base and license address are in Bellbrook"
+      },
+      {
+        "href": "/bellbrook-oh/ac-repair/",
+        "label": "AC repair in Bellbrook, OH",
+        "why": "Honest HVAC does residential AC repair in its home town"
+      },
+      {
+        "href": "/centerville-oh/furnace/",
+        "label": "Furnace service in Centerville, OH",
+        "why": "Centerville is on Honest HVAC's service area list, just west of Bellbrook"
+      },
+      {
+        "href": "/kettering-oh/hvac-installation/",
+        "label": "HVAC installation in Kettering, OH",
+        "why": "Kettering is on the service area list, and Honest HVAC does installations and upgrades"
+      },
+      {
+        "href": "/beavercreek-oh/ac-repair/",
+        "label": "AC repair in Beavercreek, OH",
+        "why": "Beavercreek is on Honest HVAC's service area list"
+      },
+      {
+        "href": "/xenia-oh/furnace/",
+        "label": "Furnace service in Xenia, OH",
+        "why": "Xenia is on Honest HVAC's service area list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.49759 is an active Ohio HVAC contractor license for Honest HVAC LLC, with the same Bellbrook address and phone as the website. The company is not on the City of Dayton registered heating list, so for work inside Dayton city limits ask how the permit will be handled."
+      },
+      {
+        "title": "Small, owner-operated shop",
+        "body": "The website stresses that the owner does the work and answers for it, with NATE and NCI certifications. That can mean direct communication, but also limited capacity during cold snaps, so book tune-ups early in the season."
+      },
+      {
+        "title": "Best fit",
+        "body": "Bellbrook, Sugarcreek Township, Centerville, Kettering and Spring Valley homeowners who want a local owner-operator for furnace and AC repair, replacements or tune-ups. Weekday hours are posted, with after-hours service on weekends."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Honest HVAC. To reach the company directly, call (937) 654-6619."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Honest HVAC licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 8, 2026 lists HVAC contractor license HV.49759 for Honest HVAC LLC, held by Derek M Shawen and active through May 10, 2027."
+      },
+      {
+        "question": "Is Honest HVAC registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered heating contractor list active as of June 4, 2026. That matters for permits inside Dayton city limits; most of the company's service area is in Bellbrook, Sugarcreek Township and the southern suburbs."
+      },
+      {
+        "question": "Where is Honest HVAC located?",
+        "answer": "2142 Regent Park Dr, Bellbrook, Ohio 45305. The website and the state license roster use this address."
+      },
+      {
+        "question": "What is Honest HVAC's phone number?",
+        "answer": "(937) 654-6619. The website and the OCILB roster both show this number."
+      },
+      {
+        "question": "What are Honest HVAC's hours?",
+        "answer": "Monday to Friday, 8:00 am to 5:00 pm. On weekends the website says it is available for after-hours service."
+      },
+      {
+        "question": "Who owns Honest HVAC?",
+        "answer": "The website describes it as locally owned and owner-operated. The state HVAC license is held by Derek M Shawen."
+      },
+      {
+        "question": "What certifications does Honest HVAC have?",
+        "answer": "The website says it is NATE certified and NCI certified, licensed and insured."
+      },
+      {
+        "question": "What services does Honest HVAC offer?",
+        "answer": "Residential heating and air conditioning repair, installations, system upgrades, service maintenance, emergency repairs and light commercial HVAC, per the website."
+      },
+      {
+        "question": "What areas does Honest HVAC serve?",
+        "answer": "Bellbrook, Sugarcreek Township, Centerville, Kettering, Waynesville, Springboro, Beavercreek, Dayton, Miamisburg, Oakwood, Xenia, Spring Valley, Franklin and Jamestown, per the website."
+      },
+      {
+        "question": "Does Honest HVAC post prices?",
+        "answer": "No. The website promises straightforward pricing with no hidden fees but does not list prices, so ask for a written quote."
+      },
+      {
+        "question": "Is HVACLists affiliated with Honest HVAC?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Honest HVAC website (services, certifications, hours, service area, address, license number)",
+        "url": "https://www.honest-hvac-llc.com/"
+      },
+      {
+        "label": "BBB business profile: Honest HVAC (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/dayton/profile/heating-and-air-conditioning/honest-hvac-0322-1440106325"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026; company not found)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 49759)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 8, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-08"
   }
 ]
