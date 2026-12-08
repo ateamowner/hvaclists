@@ -247,6 +247,14 @@ const copy: Record<string, string> = {
     "A Toledo changeout has to name load and duct on older downtown or Old West End stock versus a later west Toledo or South Toledo subdivision. Toledo Edison interconnection is not the issue, match, attic gain, and remaining flue are. National published ranges are the only numbers on this page.",
   "toledo-oh:emergency-hvac":
     "Use this Toledo page when there is no heat after a northwest Ohio ice event or no cooling in a humid Maumee heat wave. Say so on the form. Emergency work is a different queue than a planned visit on a west Toledo street.",
+  "franklin-oh:ac-repair":
+    "Franklin AC repair usually starts on an older downtown or river-adjacent two-story near the Great Miami River, a mid-century house on a central street, or a later subdivision house toward Springboro, west of I-75 in Warren County. Ice on the coil in July is a diagnosis. Duke Energy peak bills do not create a Franklin-only repair price.",
+  "franklin-oh:furnace":
+    "Franklin furnaces sit in unfinished basements and crawlspaces on older downtown and river-adjacent streets, or in garage utility walls on later lots toward Springboro. Ice-season no-heat on older downtown stock is a heat-exchanger and condensate question; later slabs fail at hose bibs and unheated garage walls. Duke Energy is the usual bill, not AES Ohio used in the cities just north. We do not invent a Franklin-only dollar figure.",
+  "franklin-oh:hvac-installation":
+    "A Franklin install has to name load and duct on an older downtown or river-adjacent two-story versus a later subdivision slab toward Springboro. Tight older mechanical rooms and river-adjacent crawlspaces are a different job than a later pad. We will not invent a Warren County surcharge.",
+  "franklin-oh:emergency-hvac":
+    "No heat in an older downtown or river-adjacent basement after a Miami Valley ice event, or no cooling on a later subdivision lot toward Springboro in a heat wave, is emergency routing. Say whether the house sits downtown near the river, on a mid-century central street, or in a later subdivision so the company that calls you can plan I-75 / Great Miami River access. HVACLists does not send a truck.",
 };
 
 export function uniqueLocalCopy(city: City, service: Service): string {
