@@ -46,7 +46,10 @@ import { shareMeta } from "@/lib/share-meta";
 import {
   SeasonalSection,
   seasonalCostGuide,
+  seasonalDescription,
   seasonalFaqs,
+  seasonalIntro,
+  seasonalTitle,
 } from "@/seasonal";
 
 export const dynamicParams = false;
@@ -72,8 +75,11 @@ export async function generateMetadata({
 
   const thin =
     getListings(city.slug, service.slug).length < MIN_INDEXABLE_LISTINGS;
-  const title = thin ? plainTitle(service, city) : pageTitle(service, city);
-  const description = metaDescription(city, service);
+  const title = thin
+    ? plainTitle(service, city)
+    : seasonalTitle(city, service) ?? pageTitle(service, city);
+  const description =
+    seasonalDescription(city, service) ?? metaDescription(city, service);
   return {
     title,
     ...(thin ? { robots: { index: false, follow: true } } : {}),
@@ -98,7 +104,10 @@ export default async function ServicePage({
     listingsForHeading.length < MIN_INDEXABLE_LISTINGS
       ? plainTitle(service, city)
       : lockedH1(service, city);
-  const intro = introParagraphs(city, service);
+  const blockIntro = seasonalIntro(city, service);
+  const intro = blockIntro
+    ? [blockIntro, ...introParagraphs(city, service)]
+    : introParagraphs(city, service);
   const choose = howToChoose(city, service);
   const cost = seasonalCostGuide(city, service) ?? costGuideCopy(city);
   const questions = seasonalFaqs(city, service, faqs(city, service));

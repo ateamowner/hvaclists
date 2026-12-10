@@ -50,4 +50,10 @@ export const seasonalRegistry: Record<string, string> = {
   "troy-oh:furnace": "furnace-2026-11",
   "clayton-oh:furnace": "furnace-2026-11",
   "brookville-oh:furnace": "furnace-2026-11",
+  "kettering-oh:ac-repair": "heating-repair-2026-12",
+  "xenia-oh:ac-repair": "heating-repair-2026-12",
+  "centerville-oh:ac-repair": "heating-repair-2026-12",
+  "fairborn-oh:ac-repair": "heating-repair-2026-12",
+  "tipp-city-oh:ac-repair": "heating-repair-2026-12",
+  "miamisburg-oh:ac-repair": "heating-repair-2026-12",
 };
