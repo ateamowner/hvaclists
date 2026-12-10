@@ -21,6 +21,29 @@ function fire(eventName: string, params: Record<string, string>) {
   gtag("event", eventName, { ...params, transport_type: "beacon" });
 }
 
+/** lead_* event name to the link_type of the `company_click` event. */
+const COMPANY_LINK_TYPE: Record<string, string> = {
+  lead_call: "phone",
+  lead_website: "website",
+  lead_profile: "profile",
+};
+
+/**
+ * Also sends `company_click` for links that belong to a listed company
+ * (generic page-level links use company "none" and are skipped).
+ * Observes only: never calls preventDefault, so navigation is not blocked.
+ */
+function fireCompanyClick(name: string, params: Record<string, string>) {
+  const linkType = COMPANY_LINK_TYPE[name];
+  if (!linkType || params.company_slug === "none") return;
+  fire("company_click", {
+    company: params.company_slug,
+    link_type: linkType,
+    city_page: params.page_path,
+    directory: window.location.hostname.replace(/^www\./i, ""),
+  });
+}
+
 /**
  * Delegates clicks and form submits from data-lead-* attributes.
  * Safe to mount only when a GA4 measurement ID is present.
@@ -34,7 +57,9 @@ export function LeadTracker() {
       if (!el) return;
       const name = el.dataset.leadEvent;
       if (!name) return;
-      fire(name, readParams(el));
+      const params = readParams(el);
+      fire(name, params);
+      fireCompanyClick(name, params);
     }
 
     function onSubmit(event: Event) {

@@ -111,7 +111,7 @@ export function withDirectoryUtm(
       parsed.searchParams.set("utm_source", opts.domain);
     }
     if (!parsed.searchParams.has("utm_medium")) {
-      parsed.searchParams.set("utm_medium", "directory");
+      parsed.searchParams.set("utm_medium", "referral");
     }
     if (!parsed.searchParams.has("utm_campaign")) {
       parsed.searchParams.set("utm_campaign", opts.citySlug || "site");

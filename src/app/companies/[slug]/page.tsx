@@ -18,6 +18,12 @@ import {
 } from "@/lib/company-profiles";
 import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 import { shareMeta } from "@/lib/share-meta";
+import {
+  companyLeadParams,
+  isCompanyWebsite,
+  leadAttrs,
+  withDirectoryUtm,
+} from "@/lib/tracking";
 
 export const dynamicParams = false;
 
@@ -65,6 +71,8 @@ export default async function CompanyProfilePage({
   if (!profile) notFound();
 
   const pages = listedPages(profile);
+  const campaignCity = pages[0]?.city.slug ?? "";
+  const clickParams = companyLeadParams(profile.name, campaignCity);
   const pageCount = listedPageCount(profile);
   const checked = formatChecked(profile.checked);
   const others = companyProfiles.filter((item) => item.slug !== profile.slug);
@@ -163,6 +171,7 @@ export default async function CompanyProfilePage({
                     <a
                       href={`tel:${profile.phone.number.replace(/\D/g, "")}`}
                       className="underline"
+                      {...leadAttrs("lead_call", clickParams)}
                     >
                       {profile.phone.number}
                     </a>
@@ -175,10 +184,21 @@ export default async function CompanyProfilePage({
                 <dd>
                   {profile.website ? (
                     <a
-                      href={profile.website}
+                      href={
+                        isCompanyWebsite(profile.website)
+                          ? withDirectoryUtm(profile.website, {
+                              domain: site.domain,
+                              citySlug: campaignCity,
+                              companySlug: clickParams.company_slug,
+                            })
+                          : profile.website
+                      }
                       rel="nofollow noopener"
                       target="_blank"
                       className="underline"
+                      {...(isCompanyWebsite(profile.website)
+                        ? leadAttrs("lead_website", clickParams)
+                        : leadAttrs("lead_profile", clickParams))}
                     >
                       {profile.website.replace(/^https?:\/\//, "").replace(/\/$/, "")}
                     </a>
