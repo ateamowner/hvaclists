@@ -12,6 +12,7 @@ The tracking code is already in the pages. It stays dark until a measurement ID 
 | `lead_website` | A visitor clicks an outbound company website link | The listed company |
 | `lead_profile` | A visitor clicks a BBB or Google Business profile link | The listed company |
 | `lead_form_submit` | A visitor submits a quote, estimate, or consult form | The roofer's slug on a per-company estimate form; `none` on generic page forms |
+| `company_click` | Fires together with `lead_call`, `lead_website` and `lead_profile` for a listed company's link (not for generic site links) | The listed company (sent as `company`) |
 
 Every event also sends:
 
@@ -20,12 +21,14 @@ Every event also sends:
 - `niche` (`hvac`)
 - `page_path` (the URL path, added in the browser)
 
+`company_click` sends its own parameters: `company` (company slug), `link_type` (`phone`, `website`, or `profile` for a BBB or Google profile link), `city_page` (the page path the click came from) and `directory` (the site domain). It is sent only when `window.gtag` exists and never blocks the link.
+
 Company slugs are a lowercase, hyphenated form of the company name (letters and numbers only). Example: `Dahm Brothers Roofing` becomes `dahm-brothers-roofing`.
 
 Outbound company website links also get UTM tags, unless the URL already has that tag:
 
 - `utm_source=hvaclists.com`
-- `utm_medium=directory`
+- `utm_medium=referral`
 - `utm_campaign=<city-slug>`
 - `utm_content=<company-slug>`
 
