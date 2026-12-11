@@ -6895,5 +6895,530 @@
       }
     ],
     "checked": "2026-12-08"
+  },
+  {
+    "slug": "litton-brothers-air-conditioning-heating-huber-heights-oh",
+    "name": "Litton Brothers Air Conditioning & Heating",
+    "legal_name": "Litton Brothers Air Conditioning & Heating",
+    "also_known_as": [
+      "Litton Brothers",
+      "Litton Brothers HVAC",
+      "Litton Brothers AC & Heating",
+      "Litton Bros Heating and Cooling",
+      "Litton Brothers Huber Heights"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Litton Brothers AC & Heating, Huber Heights OH: License",
+    "meta_description": "Litton Brothers Air Conditioning & Heating, Huber Heights: Ohio HVAC license HV.27890, since 1991, 24/7/365 service, Ruud installs, three local phone lines.",
+    "headline": "Litton Brothers: family-owned Huber Heights heating and air company since 1991",
+    "base_location": "Huber Heights, OH",
+    "summary": [
+      "Litton Brothers Air Conditioning & Heating is a locally and family-owned HVAC company based in Huber Heights. Its website says it has served the Dayton region since 1991 and has more than 35 years of experience. It sells, installs, repairs and maintains air conditioners, furnaces and heat pumps, installs Ruud equipment and services all makes and models, and also does thermostats and smart thermostats, coils and air handlers, ductwork repair and replacement, zoned systems, whole-home humidifiers and dehumidifiers, air cleaners and filtration, and UV lights. The site says service is available 24 hours a day, 365 days a year, including weekends and holidays, and that there are no online forms: you call the number for your area.",
+      "The Ohio OCILB roster we downloaded on December 10, 2026 lists HVAC contractor license HV.27890 for Litton Brothers Air Conditioning & Heating, held by Kevin Litton and active through March 31, 2027. The website says the company is licensed, bonded, insured and EPA-certified, but does not print the license number or a street address. We did not find the company on the City of Dayton registered heating contractor list (active as of June 4, 2026), which matters only for permits inside Dayton city limits."
+    ],
+    "address": {
+      "street": "7229 Serpentine Dr",
+      "locality": "Huber Heights",
+      "region": "OH",
+      "postal_code": "45424",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 233-9343",
+      "source": "https://www.littonbrothers.com/"
+    },
+    "website": "https://www.littonbrothers.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Available 24 hours a day, 7 days a week, 365 days a year, including weekends and holidays, per the website.",
+        "source": "https://www.littonbrothers.com/contacteffdb662"
+      },
+      {
+        "label": "Phone numbers",
+        "value": "The website lists three numbers by area: Huber Heights and areas north (937) 233-9343, Dayton (937) 224-8343, Centerville and areas south (937) 435-8343. The OCILB record lists no phone.",
+        "source": "https://www.littonbrothers.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website does not publish a street address. The OCILB license record uses 7229 Serpentine Dr, Huber Heights 45424. Call before visiting.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Started",
+        "value": "Serving the Dayton region since 1991, with more than 35 years of experience, per the website.",
+        "source": "https://www.littonbrothers.com/contacteffdb662"
+      },
+      {
+        "label": "Equipment",
+        "value": "Installs Ruud air conditioners, furnaces and heat pumps, and services all makes and models, per the website.",
+        "source": "https://www.littonbrothers.com/faqs"
+      },
+      {
+        "label": "Estimates",
+        "value": "The home page advertises free estimates. The FAQ page says free estimates are for new system installations and that installation estimates are written.",
+        "source": "https://www.littonbrothers.com/faqs"
+      },
+      {
+        "label": "Coupons",
+        "value": "The coupons page lists $40 off any service call, $500 off a new furnace or AC installation, $1,000 off a furnace and AC together, and $69.95 AC or gas furnace clean and check, each marked limit one and expiring December 31, 2026. Confirm the offer is still valid when you call.",
+        "source": "https://www.littonbrothers.com/coupons"
+      },
+      {
+        "label": "Licenses vs. Dayton lists",
+        "value": "The state HVAC license is active, but we did not find the company on the City of Dayton registered heating contractor list. If your home is inside Dayton city limits, ask how the permit will be pulled.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "BBB",
+        "value": "Litton Brothers has a BBB business profile in Huber Heights. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/huber-heights/profile/heating-and-air-conditioning/litton-brothers-air-conditioning-heating-0322-7001393"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.27890",
+        "holder": "Kevin Litton, for Litton Brothers Air Conditioning & Heating (7229 Serpentine Dr, Huber Heights)",
+        "status": "Active (OCILB roster, Dec 10, 2026)",
+        "expires": "2027-03-31",
+        "note": "Current term started April 1, 2024. The website says licensed, bonded and insured but does not print the number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioning sales, installation, repair and replacement (Ruud equipment)",
+      "Furnace and heating system repair, installation and replacement",
+      "Heat pump repair, installation and replacement",
+      "Seasonal maintenance and system inspections",
+      "Thermostats and smart thermostats",
+      "Coils, air handlers and packaged heat pumps",
+      "Ductwork repair and replacement, and zoned HVAC systems",
+      "Whole-home humidifiers and dehumidifiers",
+      "Air cleaners, filtration and UV lights",
+      "24/7/365 emergency heating and cooling service"
+    ],
+    "services_source": "https://www.littonbrothers.com/additional-hvac-services",
+    "areas_served": [
+      "Huber Heights",
+      "Dayton",
+      "Kettering",
+      "Centerville",
+      "Springboro"
+    ],
+    "areas_source": "https://www.littonbrothers.com/",
+    "related_links": [
+      {
+        "href": "/huber-heights-oh/furnace/",
+        "label": "Furnace repair in Huber Heights, OH",
+        "why": "Litton Brothers is based in Huber Heights and repairs and replaces furnaces"
+      },
+      {
+        "href": "/huber-heights-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Huber Heights, OH",
+        "why": "Litton Brothers advertises 24/7/365 service"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Litton Brothers has a Dayton phone line and a Dayton service page"
+      },
+      {
+        "href": "/kettering-oh/furnace/",
+        "label": "Furnace repair in Kettering, OH",
+        "why": "Kettering has its own page on the Litton Brothers site"
+      },
+      {
+        "href": "/centerville-oh/hvac-installation/",
+        "label": "HVAC installation in Centerville, OH",
+        "why": "Litton Brothers has a Centerville and areas south phone line and installs Ruud systems"
+      },
+      {
+        "href": "/springboro-oh/ac-repair/",
+        "label": "AC repair in Springboro, OH",
+        "why": "Springboro has its own page on the Litton Brothers site"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.27890 is an active Ohio HVAC contractor license for Litton Brothers Air Conditioning & Heating, held by Kevin Litton, through March 31, 2027. The website does not print the number, so this page is the quickest way to match it. The company is not on the City of Dayton heating list, so for work inside Dayton city limits ask how permits are handled."
+      },
+      {
+        "title": "Call, don't fill out a form",
+        "body": "Litton Brothers says it has no online forms and asks you to call the number for your area: north (Huber Heights), Dayton, or south (Centerville). All three are listed as available 24/7/365."
+      },
+      {
+        "title": "Best fit",
+        "body": "Homeowners in Huber Heights, north Dayton and nearby suburbs who want a long-running family HVAC shop for furnace, AC or heat pump repair or a Ruud replacement, including nights and weekends."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Litton Brothers. To reach the company directly, call (937) 233-9343 (north), (937) 224-8343 (Dayton) or (937) 435-8343 (south)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Litton Brothers Air Conditioning & Heating licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 10, 2026 lists HVAC contractor license HV.27890 for Litton Brothers Air Conditioning & Heating, held by Kevin Litton and active through March 31, 2027."
+      },
+      {
+        "question": "Is Litton Brothers registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered heating contractor list active as of June 4, 2026. That only matters for permits inside Dayton city limits."
+      },
+      {
+        "question": "Where is Litton Brothers located?",
+        "answer": "The company is based in Huber Heights. The website does not list a street address; the state license record uses 7229 Serpentine Dr, Huber Heights 45424."
+      },
+      {
+        "question": "What is Litton Brothers' phone number?",
+        "answer": "It depends on your area: Huber Heights and areas north (937) 233-9343, Dayton (937) 224-8343, Centerville and areas south (937) 435-8343, per the website."
+      },
+      {
+        "question": "What are Litton Brothers' hours?",
+        "answer": "The website says the company is available 24 hours a day, 7 days a week, 365 days a year, including weekends and holidays."
+      },
+      {
+        "question": "How long has Litton Brothers been in business?",
+        "answer": "The website says it has served the Dayton region since 1991 and has more than 35 years of experience."
+      },
+      {
+        "question": "What brand does Litton Brothers install?",
+        "answer": "Ruud. The website says it installs Ruud air conditioners, furnaces and heat pumps and services all makes and models."
+      },
+      {
+        "question": "Does Litton Brothers give free estimates?",
+        "answer": "Yes, for new system installations, per the FAQ page, and installation estimates are written. Ask about any charge for a repair visit when you call."
+      },
+      {
+        "question": "Does Litton Brothers have coupons?",
+        "answer": "Its coupons page lists $40 off any service call, $500 off a new furnace or AC installation, $1,000 off a furnace and AC together, and a $69.95 AC or furnace clean and check, each marked as expiring December 31, 2026."
+      },
+      {
+        "question": "Can I book Litton Brothers online?",
+        "answer": "No. The website says there are no online forms to fill out and asks you to call the number for your area."
+      },
+      {
+        "question": "What areas does Litton Brothers serve?",
+        "answer": "The website names Huber Heights, Dayton, Kettering, Centerville and Springboro, and says it serves surrounding communities in the greater Dayton region."
+      },
+      {
+        "question": "Is HVACLists affiliated with Litton Brothers?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Litton Brothers home page (services, since-1991 claim, phone lines, 24/7)",
+        "url": "https://www.littonbrothers.com/"
+      },
+      {
+        "label": "Litton Brothers: contact page (24/7/365, service list, areas)",
+        "url": "https://www.littonbrothers.com/contacteffdb662"
+      },
+      {
+        "label": "Litton Brothers: FAQs (estimates, Ruud, areas)",
+        "url": "https://www.littonbrothers.com/faqs"
+      },
+      {
+        "label": "Litton Brothers: additional HVAC services",
+        "url": "https://www.littonbrothers.com/additional-hvac-services"
+      },
+      {
+        "label": "Litton Brothers: air conditioning page",
+        "url": "https://www.littonbrothers.com/air-conditioning"
+      },
+      {
+        "label": "Litton Brothers: coupons page",
+        "url": "https://www.littonbrothers.com/coupons"
+      },
+      {
+        "label": "Litton Brothers: Dayton service page",
+        "url": "https://www.littonbrothers.com/dayton-oh-hvac"
+      },
+      {
+        "label": "BBB business profile: Litton Brothers Air Conditioning & Heating (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/huber-heights/profile/heating-and-air-conditioning/litton-brothers-air-conditioning-heating-0322-7001393"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 27890)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 10, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-10"
+  },
+  {
+    "slug": "morland-heating-air-troy-oh",
+    "name": "Morland Heating & Air",
+    "legal_name": "Morland Heating & A/C",
+    "also_known_as": [
+      "Morland Heating and Air",
+      "Morland HVAC",
+      "Morland Heating & A/C",
+      "Morland's Heating and Air",
+      "Morland Heating Troy"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Morland Heating & Air, Troy OH: License, Plans & Areas",
+    "meta_description": "Morland Heating & Air, Troy OH: Ohio HVAC license HV.20718, family-owned since 1984, geothermal installs, $99/yr Blue Ribbon Club, 24-hour answering service.",
+    "headline": "Morland Heating & Air: family-owned Miami County HVAC and geothermal contractor",
+    "base_location": "Troy, OH",
+    "summary": [
+      "Morland Heating & Air is a family-owned heating and cooling company founded by Jerry Morland, serving Troy, Tipp City and the northern Miami Valley. Its about page says it was founded in 1984 and does residential and light commercial work. The site covers furnace, heat pump and air conditioner installation, repair and maintenance, mini-splits, whole-house fans, ventilation, humidifiers and dehumidifiers, air purifiers, UV lights, air balancing, zoning, thermostats, new construction and geothermal systems. Its geothermal page says it has more than a decade of geothermal experience, offers a 50-year loop guarantee, and that its technicians are based in Tipp City with a 50-mile service area including Sidney, Celina, Piqua, Troy, Tipp City, West Milton, Springfield, Vandalia and Dayton.",
+      "The Ohio OCILB roster we downloaded on December 10, 2026 lists HVAC contractor license HV.20718 for Morland Heating & A/C, held by Jerry Morland and active through June 30, 2027, at 1065 Stonyridge Ave, Troy. That matches \"OH Lic# 20718\" in the website footer, and the phone numbers match too. The website itself lists a Dayton PO box. We did not find the company on the City of Dayton registered heating contractor list (active as of June 4, 2026), which matters only for permits inside Dayton city limits."
+    ],
+    "address": {
+      "street": "1065 Stonyridge Ave",
+      "locality": "Troy",
+      "region": "OH",
+      "postal_code": "45373",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 667-8130",
+      "source": "https://morlandhvac.com/"
+    },
+    "website": "https://morlandhvac.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The website header says \"24 Hour Answering Service\" and lists 24/7 emergency service. It does not publish office hours.",
+        "source": "https://morlandhvac.com/"
+      },
+      {
+        "label": "Email",
+        "value": "morland.67@gmail.com (website).",
+        "source": "https://morlandhvac.com/"
+      },
+      {
+        "label": "Phone note",
+        "value": "(937) 667-8130 is the main number on the website and in the OCILB record. The site header also shows (937) 235-4790 next to the email, but the footer labels that number as a fax.",
+        "source": "https://morlandhvac.com/contact-us/"
+      },
+      {
+        "label": "Address note",
+        "value": "The OCILB record uses 1065 Stonyridge Ave, Troy 45373. The website footer lists PO Box 13330, Dayton 45413, and the geothermal page says the technicians are based in Tipp City.",
+        "source": "https://morlandhvac.com/geothermal-services/"
+      },
+      {
+        "label": "Started",
+        "value": "The about page says Jerry Morland founded the company in 1984. The Troy page says it has served Troy since 1986. Both are shown.",
+        "source": "https://morlandhvac.com/about/"
+      },
+      {
+        "label": "Maintenance plans",
+        "value": "The Blue Ribbon Club page lists a $99 per year whole-home membership for Tipp City and Troy homeowners: 1-hour arrival windows, online self-scheduling, 10% off products and services, no service call charge during regular business hours, up to two inspections a year and free water heater inspections during furnace maintenance. It says the club replaces earlier programs. A separate Comfort Care Plans page still lists a $239 per year Blue Ribbon Plan and a $179 per year Standard Plan. Ask which one is current.",
+        "source": "https://morlandhvac.com/blue-ribbon-club/"
+      },
+      {
+        "label": "Financing",
+        "value": "Payment terms from 12 months same as cash to long-term financing, through Ruud and American Standard dealer financing, per the website. Pre-qualification starts from the online contact form.",
+        "source": "https://morlandhvac.com/financing-2/"
+      },
+      {
+        "label": "Geothermal",
+        "value": "More than a decade of geothermal experience, a 50-year loop guarantee, and a year of maintenance on any new system, per the geothermal page.",
+        "source": "https://morlandhvac.com/geothermal-services/"
+      },
+      {
+        "label": "Licenses vs. Dayton lists",
+        "value": "The state HVAC license is active, but we did not find the company on the City of Dayton registered heating contractor list. If your home is inside Dayton city limits, ask how the permit will be pulled.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.20718",
+        "holder": "Jerry Morland, for Morland Heating & A/C (1065 Stonyridge Ave, Troy)",
+        "status": "Active (OCILB roster, Dec 10, 2026)",
+        "expires": "2027-06-30",
+        "note": "Current term started July 1, 2026. Matches \"OH Lic# 20718\" in the website footer.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Furnace and heating system installation, repair and maintenance",
+      "Air conditioner installation, repair and maintenance",
+      "Geothermal heat pump installation, repair, loop repair and maintenance",
+      "Mini-split systems and VRF/ERV systems",
+      "Whole-house fans and ventilation",
+      "Humidifiers, dehumidifiers, air purifiers, air scrubbers, UV lights and filters",
+      "Air balancing, zoning systems and thermostats",
+      "New construction HVAC",
+      "Maintenance memberships and 24/7 emergency service"
+    ],
+    "services_source": "https://morlandhvac.com/",
+    "areas_served": [
+      "Troy",
+      "Tipp City",
+      "Piqua",
+      "Sidney",
+      "Celina",
+      "West Milton",
+      "Springfield",
+      "Vandalia",
+      "Dayton"
+    ],
+    "areas_source": "https://morlandhvac.com/geothermal-services/",
+    "related_links": [
+      {
+        "href": "/troy-oh/furnace/",
+        "label": "Furnace repair in Troy, OH",
+        "why": "Morland's state license address is in Troy, and it has served Troy since the 1980s"
+      },
+      {
+        "href": "/troy-oh/hvac-installation/",
+        "label": "HVAC installation in Troy, OH",
+        "why": "Morland has a dedicated Troy HVAC install page"
+      },
+      {
+        "href": "/tipp-city-oh/furnace/",
+        "label": "Furnace repair in Tipp City, OH",
+        "why": "Morland's geothermal page says its technicians are based in Tipp City"
+      },
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Morland has a dedicated Tipp City AC repair page"
+      },
+      {
+        "href": "/vandalia-oh/furnace/",
+        "label": "Furnace repair in Vandalia, OH",
+        "why": "Vandalia is on Morland's 50-mile service area list"
+      },
+      {
+        "href": "/dayton-oh/hvac-installation/",
+        "label": "HVAC installation in Dayton, OH",
+        "why": "Dayton is on Morland's service area list; compare Dayton-registered contractors there"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.20718 is an active Ohio HVAC contractor license for Morland Heating & A/C, held by Jerry Morland, and it matches the number in the website footer. The company is not on the City of Dayton heating list, so for work inside Dayton city limits ask how permits are handled."
+      },
+      {
+        "title": "Geothermal is a specialty",
+        "body": "Few Miami Valley HVAC shops list geothermal service in detail. Morland's site covers geothermal installs, loop repair, hot water assist and pump work, with a 50-year loop guarantee and a year of maintenance on new systems."
+      },
+      {
+        "title": "Best fit",
+        "body": "Troy, Tipp City, Piqua and north Dayton homeowners who want a long-running family HVAC company, especially for geothermal, mini-splits or a yearly membership with 1-hour arrival windows. Confirm which maintenance plan is current before you sign up."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Morland Heating & Air. To reach the company directly, call (937) 667-8130."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Morland Heating & Air licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 10, 2026 lists HVAC contractor license HV.20718 for Morland Heating & A/C, held by Jerry Morland and active through June 30, 2027. It matches \"OH Lic# 20718\" on the website."
+      },
+      {
+        "question": "Is Morland Heating & Air registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered heating contractor list active as of June 4, 2026. That only matters for permits inside Dayton city limits."
+      },
+      {
+        "question": "Where is Morland Heating & Air located?",
+        "answer": "The state license record uses 1065 Stonyridge Ave, Troy, Ohio 45373. The website footer lists PO Box 13330, Dayton 45413, and the geothermal page says the technicians are based in Tipp City."
+      },
+      {
+        "question": "What is Morland Heating & Air's phone number?",
+        "answer": "(937) 667-8130, per the website and the OCILB record. The website lists (937) 235-4790 as its fax."
+      },
+      {
+        "question": "Does Morland Heating & Air offer 24-hour service?",
+        "answer": "The website lists 24/7 emergency service and a 24-hour answering service. It does not publish office hours."
+      },
+      {
+        "question": "How long has Morland Heating & Air been in business?",
+        "answer": "The about page says Jerry Morland founded the company in 1984. The Troy page says it has served Troy since 1986."
+      },
+      {
+        "question": "Does Morland Heating & Air install geothermal systems?",
+        "answer": "Yes. The geothermal page lists installation, replacement, repair, loop repair and installation, pump work and maintenance, and says Morland offers a 50-year loop guarantee."
+      },
+      {
+        "question": "What is the Morland Blue Ribbon Club?",
+        "answer": "A $99 per year whole-home membership for Tipp City and Troy homeowners, per the website, with 1-hour arrival windows, online scheduling, 10% off, no service call charge during regular hours, up to two inspections a year and free water heater inspections during furnace maintenance. A separate plans page still lists $239 and $179 yearly plans, so ask which is current."
+      },
+      {
+        "question": "Does Morland Heating & Air offer financing?",
+        "answer": "Yes. The website lists terms from 12 months same as cash to long-term financing through Ruud and American Standard dealer programs."
+      },
+      {
+        "question": "What areas does Morland Heating & Air serve?",
+        "answer": "The geothermal page describes a 50-mile service area including Sidney, Celina, Piqua, Troy, Tipp City, West Milton, Springfield, Vandalia and Dayton."
+      },
+      {
+        "question": "Does Morland Heating & Air do commercial work?",
+        "answer": "The about page says it specializes in residential and light commercial HVAC."
+      },
+      {
+        "question": "Is HVACLists affiliated with Morland Heating & Air?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Morland Heating & Air home page (services, phone, PO box, license footer)",
+        "url": "https://morlandhvac.com/"
+      },
+      {
+        "label": "Morland Heating & Air: about page (founded 1984, residential and light commercial)",
+        "url": "https://morlandhvac.com/about/"
+      },
+      {
+        "label": "Morland Heating & Air: Troy page (serving Troy since 1986)",
+        "url": "https://morlandhvac.com/troy-oh/"
+      },
+      {
+        "label": "Morland Heating & Air: geothermal services (Tipp City base, 50-mile area, loop guarantee)",
+        "url": "https://morlandhvac.com/geothermal-services/"
+      },
+      {
+        "label": "Morland Heating & Air: Blue Ribbon Club ($99/year)",
+        "url": "https://morlandhvac.com/blue-ribbon-club/"
+      },
+      {
+        "label": "Morland Heating & Air: Comfort Care Plans ($239 and $179/year)",
+        "url": "https://morlandhvac.com/comfort-care-plans/"
+      },
+      {
+        "label": "Morland Heating & Air: financing",
+        "url": "https://morlandhvac.com/financing-2/"
+      },
+      {
+        "label": "Morland Heating & Air: contact page",
+        "url": "https://morlandhvac.com/contact-us/"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 20718)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 10, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-10"
   }
 ]
