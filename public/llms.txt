@@ -2,6 +2,12 @@
 
 > HVACLists (hvaclists.com) is a directory of heating and air conditioning companies in Dayton, Ohio and the Miami Valley. It is not an HVAC contractor. Listed companies are checked against public sources such as the City of Dayton Registered Heating Contractors list, and each listing shows the company's phone, areas served and registration number. Paid Featured spots are labeled. HVACLists does not publish star ratings or invented prices.
 
+## About this directory
+- HVACLists (hvaclists.com) is an independent directory of heating and air conditioning companies serving Dayton and the Miami Valley, Ohio. A company is listed only after we match it to the City of Dayton Registered Heating Contractors list or a published Ohio HVAC license, and to its own website. Standard listings are free; paid Featured spots are labeled.
+- Not affiliated with HVACListing.com.
+- Each listing names the public sources used to check it. City of Dayton registered contractors lists: https://www.daytonohio.gov/691/Registered-Contractors-Lists
+- Dayton list, A to Z: [Best HVAC companies in Dayton, OH (2027)](https://hvaclists.com/best-hvac-companies-dayton-oh-2027/)
+
 ## Key pages
 - [HVAC companies in Dayton, OH](https://hvaclists.com/dayton-oh/): city hub
 - [AC repair in Dayton](https://hvaclists.com/dayton-oh/ac-repair/)

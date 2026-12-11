@@ -1,4 +1,6 @@
 import {
+  identity,
+  identitySentence,
   absoluteUrl,
   cityPath,
   lockedH1,
@@ -46,8 +48,9 @@ export function organizationSchema() {
     name: "HVACLists",
     url: "https://hvaclists.com/",
     email: "owner@ateamcontractings.com",
-    description:
-      "Lead-generation directory for HVAC companies. Paid placements are labeled. Not an HVAC contractor.",
+    description: `${identitySentence()} Not an HVAC contractor.`,
+    areaServed: identity.areaServed.map((name) => ({ "@type": "Place", name })),
+    ...(identity.sameAs.length ? { sameAs: identity.sameAs } : {}),
   };
 }
 
