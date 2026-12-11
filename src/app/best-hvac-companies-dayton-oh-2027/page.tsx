@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Disclosure } from "@/components/disclosure";
 import { JsonLd } from "@/components/json-ld";
+import { MethodBox } from "@/components/method-box";
 import { getCity, servicePath, services, site } from "@/config/site";
 import { getListings } from "@/lib/listings";
 import { shareMeta } from "@/lib/share-meta";
@@ -149,6 +150,18 @@ export default function BestHvacDayton2027() {
       <h1 className="mt-4 font-heading tracking-tight">
         Best HVAC companies in Dayton, OH for 2027
       </h1>
+      <MethodBox
+        points={[
+          "Every company is on the City of Dayton Registered Heating Contractors list (registry copy active as of 6/4/2026); its registration number is on its card.",
+          "Phone, website and areas served come from the company's own site, and the sources are cited in our data.",
+          "Listed A to Z. No star ratings, review counts or prices. Paid spots, if any, are labeled.",
+        ]}
+        // Repo: Dayton rows added 10/21/2026, license fixes through 12/2/2026.
+        // TODO(Anthony): confirm or update the last full re-check date.
+        checked="Dayton listings checked October 2026."
+        registryUrl="https://www.daytonohio.gov/691/Registered-Contractors-Lists"
+        registryLabel="City of Dayton Registered Contractors Lists"
+      />
       <p className="mt-4 text-base leading-7">
         Here are {companies.length} heating and cooling companies that serve Dayton and
         are on the City of Dayton Registered Heating Contractors list. We
