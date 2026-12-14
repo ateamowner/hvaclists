@@ -12,7 +12,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { shareMeta } from "@/lib/share-meta";
 
 const title = `HVAC company profiles: licenses, areas | ${site.name}`;
-const description = `Independent ${site.name} profiles of Ohio heating and cooling companies: state license status, city registration, services, and service area, each with public sources. Not affiliated with the companies.`;
+const description = `Independent ${site.name} profiles of Ohio heating and cooling companies: license status, city registration, services and service area, with public sources.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },

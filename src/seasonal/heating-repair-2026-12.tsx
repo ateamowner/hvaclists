@@ -21,14 +21,14 @@ const ctr: Record<string, Ctr> = {
   "tipp-city-oh": {
     title: "Best HVAC Repair in Tipp City, OH: AC & Furnace (2026)",
     description:
-      "AC or furnace not working in Tipp City, OH? Compare McAfee, Korrect and Butler, each on the City of Dayton heating contractor list, with phones and sources.",
+      "AC or furnace not working in Tipp City, OH? Compare McAfee, Korrect and Butler, each on the City of Dayton heating list, with phones and sources.",
     intro:
       "Short version: for heating or cooling repair in Tipp City, three companies are listed on this page today, McAfee Heating & Air, Korrect Plumbing, Heating & Air Conditioning, and Butler Heating & Air Conditioning. Each lists Tipp City in its service area and is on the City of Dayton Registered Heating Contractors list. In winter, see the furnace and heating section below.",
   },
   "miamisburg-oh": {
     title: "Best HVAC Repair in Miamisburg, OH: AC & Furnace (2026)",
     description:
-      "AC or furnace not working in Miamisburg, OH? Compare McAfee, Korrect and Butler, each on the City of Dayton heating contractor list, with phones and sources.",
+      "AC or furnace not working in Miamisburg, OH? Compare McAfee, Korrect and Butler, each on the City of Dayton heating list, with phones and sources.",
     intro:
       "Short version: for heating or cooling repair in Miamisburg, three companies are listed on this page today, McAfee Heating & Air, Korrect Plumbing, Heating & Air Conditioning, and Butler Heating & Air Conditioning. Each lists Miamisburg in its service area and is on the City of Dayton Registered Heating Contractors list. In winter, see the furnace and heating section below.",
   },
