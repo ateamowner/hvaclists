@@ -121,7 +121,7 @@ export function Section({ city }: { city: City }) {
         The Energy Efficient Home Improvement Credit (which covered qualifying
         natural gas furnaces up to $600 per item) could be claimed “for
         improvements made through December 31, 2025.” A furnace installed in
-        late 2026 does not qualify. If a quote mentions a federal furnace tax
+        2026 or later does not qualify. If a quote mentions a federal furnace tax
         credit, ask the company to explain it in writing. <Cite {...src.irs} />
       </p>
 
@@ -201,8 +201,8 @@ export function faqs(city: City, base: Faq[]): Faq[] {
   const credit: Faq = {
     question: `Is there still a tax credit or rebate for a new furnace in ${city.name}?`,
     answer: onCenterPointTariff(city)
-      ? "The federal Energy Efficient Home Improvement Credit only covered improvements made through December 31, 2025 (IRS). Gas utility rebates may exist. Since National Fuel took over CenterPoint's Ohio gas business on October 1, 2026, check National Fuel's current Ohio rebate terms before you buy."
-      : "The federal Energy Efficient Home Improvement Credit only covered improvements made through December 31, 2025 (IRS). Gas utility rebates may exist, so check your gas utility’s current rebate terms before you buy.",
+      ? "The federal Energy Efficient Home Improvement Credit only covered improvements made through December 31, 2025 (IRS). A furnace installed in 2026 or later does not qualify. Gas utility rebates may exist. Since National Fuel took over CenterPoint's Ohio gas business on October 1, 2026, check National Fuel's current Ohio rebate terms before you buy."
+      : "The federal Energy Efficient Home Improvement Credit only covered improvements made through December 31, 2025 (IRS). A furnace installed in 2026 or later does not qualify. Gas utility rebates may exist, so check your gas utility’s current rebate terms before you buy.",
   };
   const out: Faq[] = [];
   let placed = false;
