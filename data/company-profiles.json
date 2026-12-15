@@ -7420,5 +7420,510 @@
       }
     ],
     "checked": "2026-12-10"
+  },
+  {
+    "slug": "outstanding-heating-cooling-dayton-oh",
+    "name": "Outstanding Heating & Cooling",
+    "legal_name": "Outstanding Heating and Cooling LLC",
+    "also_known_as": [
+      "Outstanding Heating and Cooling LLC",
+      "Outstanding Heating and Cooling",
+      "Outstanding Air",
+      "outstandingair.com",
+      "Outstanding Heating & Cooling Centerville",
+      "Outstanding Heating & Cooling Kettering"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Outstanding Heating & Cooling, Dayton OH: License & Areas",
+    "meta_description": "Outstanding Heating & Cooling: Ohio HVAC license HV.48002, 24/7 service, furnaces, heat pumps, mini splits and tune-up plans in 10 Dayton-area cities.",
+    "headline": "Outstanding Heating & Cooling: south Dayton HVAC company serving 10 Miami Valley cities",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "Outstanding Heating & Cooling is a locally owned heating and air conditioning company whose website lists an office at 2835 Springboro West Drive, Dayton 45439, on the south side of Dayton near Moraine and Kettering. The site says it has served the Miami Valley since 2010 and lists ten service areas: Dayton, Kettering, Beavercreek, Bellbrook, Centerville, Fairborn, Miamisburg, Springboro, Waynesville and West Carrollton. It covers furnace, heat pump and ductless mini split installation, repair and maintenance, air conditioning, commercial HVAC, thermostats and indoor air quality equipment such as air purifiers, humidifiers and dehumidifiers. The site advertises 24/7/365 emergency service, a 100% satisfaction guarantee, free estimates, financing and a maintenance agreement with two tune-ups a year.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active HVAC contractor license, HV.48002, for Outstanding Heating and Cooling LLC, held by Kevin D Hager and active through July 5, 2027. The roster address is 166 S Main St, Centerville, which differs from the Dayton address on the website, and the roster has no phone. The website does not print a license number. We did not find the company on the City of Dayton registered heating contractor list (active as of June 4, 2026)."
+    ],
+    "address": {
+      "street": "2835 Springboro West Drive",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45439",
+      "source": "https://www.outstandingair.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 439-4696",
+      "source": "https://www.outstandingair.com/contact/"
+    },
+    "website": "https://www.outstandingair.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The website does not list office hours. It says it offers 24/7/365 emergency service and to call (937) 439-4696 for urgent service.",
+        "source": "https://www.outstandingair.com/about-us/"
+      },
+      {
+        "label": "Phone",
+        "value": "(937) 439-4696 is the number in the header, footer and contact page. The service areas page also shows 937-915-2888 in its body text. The OCILB roster lists no phone. Use the main number.",
+        "source": "https://www.outstandingair.com/service-areas/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists 2835 Springboro West Drive, Dayton 45439. The OCILB license lists 166 S Main St, Centerville 45458. The Centerville page says the team lives and works in Centerville, and the About page says it serves Kettering and surrounding communities.",
+        "source": "https://www.outstandingair.com/contact/"
+      },
+      {
+        "label": "Started",
+        "value": "The home page says the company has served the area since 2010.",
+        "source": "https://www.outstandingair.com/"
+      },
+      {
+        "label": "Maintenance plan",
+        "value": "The maintenance agreement includes two tune-ups per year (heating and cooling), priority service and discounts on labor, parts and diagnostics. No plan price is posted.",
+        "source": "https://www.outstandingair.com/hvac-maintenance-plans/"
+      },
+      {
+        "label": "Financing",
+        "value": "The financing page lists Wright-Patt and Wells Fargo financing applications, with approved credit, and a financing contact email, shelby@outstandingair.com.",
+        "source": "https://www.outstandingair.com/financing/"
+      },
+      {
+        "label": "Technicians",
+        "value": "The website says its technicians are NATE-certified. We did not verify individual certifications.",
+        "source": "https://www.outstandingair.com/"
+      },
+      {
+        "label": "Pricing",
+        "value": "No prices are posted. The site advertises free, no-obligation estimates, upfront pricing and a specials page.",
+        "source": "https://www.outstandingair.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered heating contractor list active as of 6/4/2026 (the latest city list we have).",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.48002",
+        "holder": "Kevin D Hager, for Outstanding Heating and Cooling LLC (166 S Main St, Centerville)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-07-05",
+        "note": "Current term started July 6, 2024. The website does not print a license number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Furnace installation, repair and maintenance (gas and electric)",
+      "Air conditioning installation, repair and maintenance",
+      "Heat pump installation, repair, replacement and maintenance",
+      "Ductless mini split installation, repair and maintenance",
+      "24/7/365 emergency heating and cooling repair",
+      "Commercial HVAC services",
+      "Thermostat installation and repair",
+      "Indoor air quality: air purifiers, media air cleaners, humidifiers and dehumidifiers",
+      "Maintenance agreement with two tune-ups a year"
+    ],
+    "services_source": "https://www.outstandingair.com/",
+    "areas_served": [
+      "Dayton",
+      "Kettering",
+      "Beavercreek",
+      "Bellbrook",
+      "Centerville",
+      "Fairborn",
+      "Miamisburg",
+      "Springboro",
+      "Waynesville",
+      "West Carrollton"
+    ],
+    "areas_source": "https://www.outstandingair.com/service-areas/",
+    "related_links": [
+      {
+        "href": "/centerville-oh/furnace/",
+        "label": "Furnace repair in Centerville, OH",
+        "why": "Outstanding's state license address is in Centerville and it has Centerville furnace pages"
+      },
+      {
+        "href": "/kettering-oh/hvac-installation/",
+        "label": "HVAC installation in Kettering, OH",
+        "why": "The About page says the company serves Kettering and surrounding communities"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "The website lists a Dayton 45439 office and Dayton service"
+      },
+      {
+        "href": "/west-carrollton-oh/emergency-hvac/",
+        "label": "Emergency HVAC in West Carrollton, OH",
+        "why": "Outstanding advertises 24/7/365 emergency service and lists West Carrollton"
+      },
+      {
+        "href": "/springboro-oh/furnace/",
+        "label": "Furnace repair in Springboro, OH",
+        "why": "Springboro is on the service list and has its own furnace and heat pump pages"
+      },
+      {
+        "href": "/beavercreek-oh/hvac-installation/",
+        "label": "HVAC installation in Beavercreek, OH",
+        "why": "Beavercreek has the most location pages on the Outstanding site"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.48002 is an active Ohio HVAC contractor license for Outstanding Heating and Cooling LLC, held by Kevin D Hager, through July 5, 2027. The website does not print the number, so this is the record to cite."
+      },
+      {
+        "title": "Check the address and number",
+        "body": "The license lists Centerville, the website lists Springboro West Drive in Dayton 45439, and one site page shows a second phone (937-915-2888). The main number on every page is (937) 439-4696."
+      },
+      {
+        "title": "Best fit",
+        "body": "South Dayton, Kettering, Centerville, Beavercreek and Springboro homeowners who want 24/7 emergency coverage, heat pump or mini split work, or a twice-a-year maintenance plan. We did not find it on the City of Dayton heating list, so ask about permits for jobs inside Dayton city limits."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Outstanding Heating & Cooling. To reach the company directly, call (937) 439-4696."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Outstanding Heating & Cooling licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists HVAC contractor license HV.48002 for Outstanding Heating and Cooling LLC, held by Kevin D Hager, active through July 5, 2027."
+      },
+      {
+        "question": "Where is Outstanding Heating & Cooling located?",
+        "answer": "The website lists 2835 Springboro West Drive, Dayton, OH 45439. The state license lists 166 S Main St, Centerville, OH 45458."
+      },
+      {
+        "question": "What is Outstanding Heating & Cooling's phone number?",
+        "answer": "(937) 439-4696 is the main number on the website, including for urgent service. The service areas page also shows 937-915-2888. The state license record has no phone."
+      },
+      {
+        "question": "Does Outstanding Heating & Cooling offer 24/7 emergency service?",
+        "answer": "Yes. The home and About pages advertise 24/7/365 emergency heating and cooling service."
+      },
+      {
+        "question": "What areas does Outstanding Heating & Cooling serve?",
+        "answer": "The service areas page lists Dayton, Kettering, Beavercreek, Bellbrook, Centerville, Fairborn, Miamisburg, Springboro, Waynesville and West Carrollton."
+      },
+      {
+        "question": "How long has Outstanding Heating & Cooling been in business?",
+        "answer": "The website says it has served the Miami Valley since 2010."
+      },
+      {
+        "question": "Does Outstanding Heating & Cooling install ductless mini splits?",
+        "answer": "Yes. The site has mini split installation, repair and maintenance pages, along with heat pump installation, repair and replacement."
+      },
+      {
+        "question": "Does Outstanding Heating & Cooling have a maintenance plan?",
+        "answer": "Yes. Its maintenance agreement includes two tune-ups a year, priority service and discounts on labor, parts and diagnostics. The price is not posted."
+      },
+      {
+        "question": "Does Outstanding Heating & Cooling offer financing?",
+        "answer": "Yes, with approved credit. The financing page links Wright-Patt and Wells Fargo applications."
+      },
+      {
+        "question": "Does Outstanding Heating & Cooling do commercial HVAC?",
+        "answer": "Yes. The website lists commercial HVAC services for Miami Valley businesses."
+      },
+      {
+        "question": "Is Outstanding Heating & Cooling registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered heating contractor list active as of June 4, 2026. Ask the company about permits if your home is inside Dayton city limits."
+      },
+      {
+        "question": "Is HVACLists affiliated with Outstanding Heating & Cooling?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Outstanding Heating & Cooling home page (since 2010, services, 24/7, address, phone)",
+        "url": "https://www.outstandingair.com/"
+      },
+      {
+        "label": "Outstanding Heating & Cooling: contact page",
+        "url": "https://www.outstandingair.com/contact/"
+      },
+      {
+        "label": "Outstanding Heating & Cooling: About page (Kettering, 24/7/365, guarantee)",
+        "url": "https://www.outstandingair.com/about-us/"
+      },
+      {
+        "label": "Outstanding Heating & Cooling: service areas page (10 cities, second phone)",
+        "url": "https://www.outstandingair.com/service-areas/"
+      },
+      {
+        "label": "Outstanding Heating & Cooling: maintenance plans page",
+        "url": "https://www.outstandingair.com/hvac-maintenance-plans/"
+      },
+      {
+        "label": "Outstanding Heating & Cooling: financing page",
+        "url": "https://www.outstandingair.com/financing/"
+      },
+      {
+        "label": "Outstanding Heating & Cooling: Centerville page",
+        "url": "https://www.outstandingair.com/centerville-oh/"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 48002)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "dependable-heating-air-englewood-oh",
+    "name": "Dependable Heating & Air",
+    "legal_name": "Dependable Heating and Air LLC",
+    "also_known_as": [
+      "Dependable Heating and Air LLC",
+      "Dependable Heating and Air",
+      "Dependable HAC",
+      "dependablehac.com",
+      "Dependable Heating & Air Englewood"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Dependable Heating & Air, Englewood OH: License & Hours",
+    "meta_description": "Dependable Heating & Air, Englewood: Ohio HVAC license HV.46117, 24-hour emergency service, residential repair, installs and $31/mo maintenance in 11 towns.",
+    "headline": "Dependable Heating & Air: owner-run residential HVAC in Englewood",
+    "base_location": "Englewood, OH",
+    "summary": [
+      "Dependable Heating & Air is a small residential heating and cooling business in Englewood, north of Dayton. Its website, dependablehac.com, is written by the owner (\"Hi, My Name is Jim\") and lists 228 Porter Drive, Englewood 45322, with a call-or-text number, 937-832-2585. It offers installation and replacement of heating and cooling systems after a full system exam, repair and maintenance, a 365 maintenance plan starting at $31 a month, financing through Synchrony and 24-hour emergency service. The site promotes ACiQ high-efficiency heat pumps and says a warranty is included with all services. Service areas listed are Englewood, Clayton, Brookville, Tipp City, Troy, Trotwood, Huber Heights, Miamisburg, Centerville, Kettering and Springboro.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active HVAC contractor license, HV.46117, for James D Gau doing business as Dependable Heating & Air, active through July 16, 2027. The roster lists 4375 Gorman Ave, Englewood, which differs from the Porter Drive address on the website, and has no phone. The website does not print a license number. We did not find the company on the City of Dayton registered heating contractor list (active as of June 4, 2026)."
+    ],
+    "address": {
+      "street": "228 Porter Drive",
+      "locality": "Englewood",
+      "region": "OH",
+      "postal_code": "45322",
+      "source": "https://dependablehac.com/contact-us"
+    },
+    "phone": {
+      "number": "(937) 832-2585",
+      "source": "https://dependablehac.com/"
+    },
+    "website": "https://dependablehac.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday, 9 AM to 6 PM. Saturday and Sunday by appointment only. 24-hour emergency service available (contact page).",
+        "source": "https://dependablehac.com/contact-us"
+      },
+      {
+        "label": "Phone",
+        "value": "937-832-2585, call or text (website header). The OCILB roster lists no phone for this license.",
+        "source": "https://dependablehac.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists 228 Porter Drive, Englewood 45322. The OCILB roster lists 4375 Gorman Ave, Englewood 45322-2533 for the license holder.",
+        "source": "https://dependablehac.com/contact-us"
+      },
+      {
+        "label": "Owner",
+        "value": "The contact page is signed by Jim. The OCILB license holder is James D Gau.",
+        "source": "https://dependablehac.com/contact-us"
+      },
+      {
+        "label": "Maintenance plan",
+        "value": "The services page says maintenance plans start at $31 per month. The home page calls it the 365 Maintenance plan.",
+        "source": "https://dependablehac.com/services"
+      },
+      {
+        "label": "Financing",
+        "value": "The services page offers financing approval through Synchrony.",
+        "source": "https://dependablehac.com/services"
+      },
+      {
+        "label": "Residential only",
+        "value": "The home page says the company serves residential clients. No commercial services are listed.",
+        "source": "https://dependablehac.com/"
+      },
+      {
+        "label": "Equipment",
+        "value": "The site promotes ACiQ heating and cooling equipment, including its Extreme Series high-efficiency heat pump.",
+        "source": "https://dependablehac.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered heating contractor list active as of 6/4/2026 (the latest city list we have).",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.46117",
+        "holder": "James D Gau, for Dependable Heating & Air (4375 Gorman Ave, Englewood)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-07-16",
+        "note": "Current term started July 17, 2024. The website does not print a license number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Heating and cooling system installation and replacement, after a full system exam",
+      "Furnace, air conditioner and heat pump repair",
+      "Preventive maintenance, with a 365 maintenance plan from $31 a month",
+      "24-hour emergency service",
+      "ACiQ high-efficiency heat pump systems",
+      "Financing through Synchrony"
+    ],
+    "services_source": "https://dependablehac.com/services",
+    "areas_served": [
+      "Englewood",
+      "Clayton",
+      "Brookville",
+      "Tipp City",
+      "Troy",
+      "Trotwood",
+      "Huber Heights",
+      "Miamisburg",
+      "Centerville",
+      "Kettering",
+      "Springboro"
+    ],
+    "areas_source": "https://dependablehac.com/services",
+    "related_links": [
+      {
+        "href": "/englewood-oh/furnace/",
+        "label": "Furnace repair in Englewood, OH",
+        "why": "Dependable Heating & Air is based in Englewood"
+      },
+      {
+        "href": "/englewood-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Englewood, OH",
+        "why": "The company advertises 24-hour emergency service"
+      },
+      {
+        "href": "/clayton-oh/ac-repair/",
+        "label": "AC repair in Clayton, OH",
+        "why": "Clayton is next to Englewood and on the service list"
+      },
+      {
+        "href": "/huber-heights-oh/hvac-installation/",
+        "label": "HVAC installation in Huber Heights, OH",
+        "why": "Huber Heights is on the service list; the company installs replacement systems"
+      },
+      {
+        "href": "/trotwood-oh/furnace/",
+        "label": "Furnace repair in Trotwood, OH",
+        "why": "Trotwood is on the service list"
+      },
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Tipp City is on the service list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.46117 is an active Ohio HVAC contractor license for James D Gau, Dependable Heating & Air, through July 16, 2027. The site is signed by Jim and does not print the license number."
+      },
+      {
+        "title": "Check the address",
+        "body": "The website uses 228 Porter Drive and the state license uses 4375 Gorman Ave, both in Englewood. That does not affect the license, but ask which one is current if you plan to visit."
+      },
+      {
+        "title": "Best fit",
+        "body": "North Dayton homeowners in Englewood, Clayton, Trotwood, Huber Heights or Tipp City who want an owner-operator for repairs and maintenance, with a posted monthly plan price and 24-hour emergency calls. The site is thin on details, so ask about brands, warranty terms and permits up front."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Dependable Heating & Air. To reach the company directly, call or text (937) 832-2585."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Dependable Heating & Air licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists HVAC contractor license HV.46117 for James D Gau, Dependable Heating & Air, Englewood, active through July 16, 2027."
+      },
+      {
+        "question": "Where is Dependable Heating & Air located?",
+        "answer": "The website lists 228 Porter Drive, Englewood, OH 45322. The state license record lists 4375 Gorman Ave, Englewood 45322."
+      },
+      {
+        "question": "What is Dependable Heating & Air's phone number?",
+        "answer": "937-832-2585. The website says you can call or text it."
+      },
+      {
+        "question": "What are Dependable Heating & Air's hours?",
+        "answer": "Monday through Friday, 9 AM to 6 PM. Weekends are by appointment only, and 24-hour emergency service is available."
+      },
+      {
+        "question": "What areas does Dependable Heating & Air serve?",
+        "answer": "Englewood, Clayton, Brookville, Tipp City, Troy, Trotwood, Huber Heights, Miamisburg, Centerville, Kettering and Springboro, per the services page."
+      },
+      {
+        "question": "How much is Dependable Heating & Air's maintenance plan?",
+        "answer": "The services page says maintenance plans start at $31 per month. Ask what each plan level includes."
+      },
+      {
+        "question": "Does Dependable Heating & Air offer financing?",
+        "answer": "Yes. The services page offers financing approval through Synchrony."
+      },
+      {
+        "question": "Does Dependable Heating & Air install heat pumps?",
+        "answer": "Yes. The site installs replacement heating and cooling systems and promotes ACiQ high-efficiency heat pumps."
+      },
+      {
+        "question": "Does Dependable Heating & Air do commercial work?",
+        "answer": "The website says it serves residential clients and does not list commercial services."
+      },
+      {
+        "question": "Is Dependable Heating & Air registered with the City of Dayton?",
+        "answer": "We did not find it on the City of Dayton registered heating contractor list active as of June 4, 2026. Ask about permits if your home is inside Dayton city limits."
+      },
+      {
+        "question": "Is HVACLists affiliated with Dependable Heating & Air?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dependable Heating & Air home page (residential, warranty, ACiQ, phone)",
+        "url": "https://dependablehac.com/"
+      },
+      {
+        "label": "Dependable Heating & Air: contact page (address, hours, 24-hour emergency, owner)",
+        "url": "https://dependablehac.com/contact-us"
+      },
+      {
+        "label": "Dependable Heating & Air: services page (installs, repair, $31/month plans, financing, areas)",
+        "url": "https://dependablehac.com/services"
+      },
+      {
+        "label": "Dependable Heating & Air Facebook page (linked from website)",
+        "url": "https://www.facebook.com/DependableHac/"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 46117)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-15"
   }
 ]
