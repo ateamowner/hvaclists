@@ -7925,5 +7925,551 @@
       }
     ],
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "franks-heating-and-ac-dayton-oh",
+    "name": "Frank's Heating and AC",
+    "legal_name": "Franks Heating and AC, Ltd",
+    "also_known_as": [
+      "Frank's Heating and AC, Ltd",
+      "Franks Heating and AC, Ltd",
+      "Frank's Heating and Air Conditioning",
+      "Franks Heating and Air",
+      "Frank's Heating and AC Miamisburg",
+      "Frank's Heating and AC Centerville",
+      "franksheatingandac.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Frank's Heating and AC, Dayton OH: License, Hours & Prices",
+    "meta_description": "Frank's Heating and AC: Ohio HVAC license HV.47293, $105 service calls, $85 tune-ups, Rheem systems, Saturday hours. Centerville, Miamisburg, Springboro.",
+    "headline": "Frank's Heating and AC: owner-led Rheem dealer in south Dayton with posted prices",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "Frank's Heating and AC is a small, locally owned heating and cooling company led by its namesake, Frank, who the site says holds a State of Ohio HVAC license (the state roster lists Frank J Brewster). Its website lists an office at 96 Westpark Rd, Suites D and E, Dayton 45459, in the Centerville area, and says the company has served the Miami Valley since 2012, including Miamisburg, Franklin, Centerville, Springboro and northern Cincinnati. It repairs, maintains and replaces furnaces, air conditioners and heat pumps, installs Rheem equipment as a Rheem Pro Partner (including mini-splits), services most major brands, and sells indoor air quality products such as Aprilaire humidifiers, air cleaners and dehumidifiers and the REME HALO in-duct purifier. It also lists duct cleaning.",
+      "Unlike most local HVAC sites, Frank's posts its prices: a $105 service call, $85 routine maintenance ($75 pre-season), and a typical $11,000 to $19,000 range for a full system replacement in a 2,000 square foot home. The Ohio OCILB roster we downloaded on December 15, 2026 lists an active HVAC contractor license, HV.47293, for Frank J Brewster, Franks Heating and AC, Ltd, with the current term running through December 31, 2027. That matches \"OH HV-47293\" in the site footer. The company is also on the City of Dayton registered heating contractor list (registration 2053). Both public records use a Miamisburg PO box rather than the Westpark Rd office."
+    ],
+    "address": {
+      "street": "96 Westpark Rd, Suite D&E",
+      "locality": "Dayton",
+      "region": "OH",
+      "postal_code": "45459",
+      "source": "https://franksheatingandac.com/contact-us"
+    },
+    "phone": {
+      "number": "(937) 367-9551",
+      "source": "https://franksheatingandac.com/contact-us"
+    },
+    "website": "https://franksheatingandac.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday to Friday 8 AM to 5 PM, Saturday 8 AM to 12 PM, Sunday closed. The site says after-hours service may be available on request.",
+        "source": "https://franksheatingandac.com/contact-us"
+      },
+      {
+        "label": "Phone",
+        "value": "937-367-9551 on every page of the website. The City of Dayton heating list shows the same number. The OCILB roster lists no phone.",
+        "source": "https://franksheatingandac.com/contact-us"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists 96 Westpark Rd, Suite D&E, Dayton 45459, and the About page says the offices are in the heart of Centerville. The OCILB roster and the City of Dayton list both use PO Box 1281, Miamisburg 45343.",
+        "source": "https://franksheatingandac.com/our-company/"
+      },
+      {
+        "label": "Posted prices",
+        "value": "Service call $105, which includes the trip and a diagnosis, with an upfront quote before any repair. Routine maintenance $85; pre-season maintenance $75 (AC April 1 to May 31, furnace September 1 to October 31).",
+        "source": "https://franksheatingandac.com/pricing-and-faqs"
+      },
+      {
+        "label": "Replacement cost",
+        "value": "The pricing page says most complete installs (furnace and AC, or heat pump and air handler) for a typical 2,000 sq ft home run $11,000 to $19,000, confirmed by an on-site assessment and approved quote.",
+        "source": "https://franksheatingandac.com/pricing-and-faqs"
+      },
+      {
+        "label": "Equipment",
+        "value": "Rheem Pro Partner; primarily installs Rheem furnaces, air conditioners, heat pumps and mini-splits, and services most major brands.",
+        "source": "https://franksheatingandac.com/pricing-and-faqs"
+      },
+      {
+        "label": "Policies",
+        "value": "The FAQ says the company will not install parts or equipment bought elsewhere and does not sell parts separately.",
+        "source": "https://franksheatingandac.com/pricing-and-faqs"
+      },
+      {
+        "label": "Payment and financing",
+        "value": "Cash, checks, cashier's checks and major credit cards, due when service is completed. Financing through the Synchrony Bank KwikComfort program.",
+        "source": "https://franksheatingandac.com/financing"
+      },
+      {
+        "label": "Started",
+        "value": "The About page says the company has served the Miami Valley since 2012 and that Frank has more than 20 years in the industry.",
+        "source": "https://franksheatingandac.com/our-company/"
+      },
+      {
+        "label": "Kentucky",
+        "value": "The site footer also lists a Kentucky HVAC license, KY HM06592. We did not check it against a Kentucky record.",
+        "source": "https://franksheatingandac.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Listed on the City of Dayton registered heating contractor list active as of 6/4/2026 (registration 2053, PO Box 1281).",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "BBB",
+        "value": "Frank's Heating and AC, LTD has a BBB business profile in Dayton. We link it so you can check it yourself and do not repeat its rating here.",
+        "source": "https://www.bbb.org/us/oh/dayton/profile/heating-and-air-conditioning/franks-heating-and-ac-ltd-0322-33535"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.47293",
+        "holder": "Frank J Brewster, for Franks Heating and AC, Ltd (PO Box 1281, Miamisburg)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-12-31",
+        "note": "The roster shows the current term as January 1 to December 31, 2027. Matches \"OH HV-47293\" on the website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered heating contractor",
+        "number": "2053",
+        "holder": "Franks Heating and AC, Ltd. (PO Box 1281)",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "note": "Phone on the city list is 937-367-9551.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Furnace repair, maintenance and replacement (gas furnaces)",
+      "Air conditioner repair, maintenance and replacement",
+      "Heat pump repair and installation",
+      "Rheem mini-split installation",
+      "Seasonal tune-ups: $85 routine, $75 pre-season",
+      "Indoor air quality: Aprilaire steam and bypass humidifiers, media and electronic air cleaners, dehumidification",
+      "REME HALO whole-home in-duct air purifier",
+      "Duct cleaning",
+      "Repairs on most major brands",
+      "Financing through Synchrony KwikComfort"
+    ],
+    "services_source": "https://franksheatingandac.com/heating-and-air-conditioning-services/",
+    "areas_served": [
+      "Centerville",
+      "Miamisburg",
+      "Franklin",
+      "Springboro",
+      "Dayton",
+      "Northern Cincinnati"
+    ],
+    "areas_source": "https://franksheatingandac.com/our-company/",
+    "related_links": [
+      {
+        "href": "/centerville-oh/furnace/",
+        "label": "Furnace repair in Centerville, OH",
+        "why": "Frank's office on Westpark Rd is in the Centerville area"
+      },
+      {
+        "href": "/centerville-oh/ac-repair/",
+        "label": "AC repair in Centerville, OH",
+        "why": "Centerville is on the company's service list"
+      },
+      {
+        "href": "/miamisburg-oh/furnace/",
+        "label": "Furnace repair in Miamisburg, OH",
+        "why": "The state license and city registration use a Miamisburg PO box"
+      },
+      {
+        "href": "/springboro-oh/hvac-installation/",
+        "label": "HVAC installation in Springboro, OH",
+        "why": "Springboro is on the service list; the company posts its install price range"
+      },
+      {
+        "href": "/franklin-oh/ac-repair/",
+        "label": "AC repair in Franklin, OH",
+        "why": "Franklin is on the service list"
+      },
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "The company is on the City of Dayton registered heating list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.47293 is an active Ohio HVAC contractor license for Frank J Brewster, and the number matches the website footer. The company is also registered with the City of Dayton (2053)."
+      },
+      {
+        "title": "Prices are posted",
+        "body": "$105 service call, $85 tune-up ($75 pre-season) and a stated $11,000 to $19,000 range for a typical full system replacement. That makes it easy to compare quotes before you call."
+      },
+      {
+        "title": "Best fit",
+        "body": "Centerville, Washington Township, Miamisburg and Springboro homeowners who want a small Rheem dealer with weekday and Saturday morning hours. Note the policy against installing customer-supplied parts or equipment."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Frank's Heating and AC. To reach the company directly, call (937) 367-9551."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Frank's Heating and AC licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists HVAC contractor license HV.47293 for Frank J Brewster, Franks Heating and AC, Ltd, active with a term through December 31, 2027. The same number is in the website footer."
+      },
+      {
+        "question": "Where is Frank's Heating and AC located?",
+        "answer": "The website lists 96 Westpark Rd, Suite D&E, Dayton, OH 45459, in the Centerville area. State and City of Dayton records use PO Box 1281, Miamisburg."
+      },
+      {
+        "question": "What is Frank's Heating and AC's phone number?",
+        "answer": "937-367-9551, per the website and the City of Dayton heating contractor list."
+      },
+      {
+        "question": "What are Frank's Heating and AC's hours?",
+        "answer": "Monday through Friday 8 AM to 5 PM and Saturday 8 AM to noon. Closed Sunday; the site says after-hours service may be available on request."
+      },
+      {
+        "question": "How much does a service call cost at Frank's Heating and AC?",
+        "answer": "The pricing page lists a $105 service call, which covers the trip and a diagnosis. You get an upfront quote before any repair."
+      },
+      {
+        "question": "How much is a tune-up at Frank's Heating and AC?",
+        "answer": "Routine maintenance is $85. Pre-season maintenance is $75 if booked April 1 to May 31 for AC or September 1 to October 31 for furnaces."
+      },
+      {
+        "question": "How much does a new system cost at Frank's Heating and AC?",
+        "answer": "The pricing page says most complete installs for a typical 2,000 square foot home run $11,000 to $19,000, with the final price set after an on-site assessment."
+      },
+      {
+        "question": "What brands does Frank's Heating and AC install?",
+        "answer": "It is a Rheem Pro Partner and mainly installs Rheem furnaces, air conditioners, heat pumps and mini-splits. It services most major brands."
+      },
+      {
+        "question": "Will Frank's Heating and AC install equipment I buy myself?",
+        "answer": "No. The FAQ says it only installs parts and equipment it supplies and does not sell parts separately."
+      },
+      {
+        "question": "Does Frank's Heating and AC offer financing?",
+        "answer": "Yes, through the Synchrony Bank KwikComfort program, subject to credit approval."
+      },
+      {
+        "question": "What areas does Frank's Heating and AC serve?",
+        "answer": "The About page lists Miamisburg, Franklin, Centerville, Springboro, northern Cincinnati and the Miami Valley in between."
+      },
+      {
+        "question": "Is HVACLists affiliated with Frank's Heating and AC?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Frank's Heating and AC home page (phone, address, hours, OH and KY license numbers)",
+        "url": "https://franksheatingandac.com/"
+      },
+      {
+        "label": "Frank's Heating and AC: our company (since 2012, areas, Centerville office)",
+        "url": "https://franksheatingandac.com/our-company/"
+      },
+      {
+        "label": "Frank's Heating and AC: services (furnaces, AC, heat pumps, IAQ, duct cleaning)",
+        "url": "https://franksheatingandac.com/heating-and-air-conditioning-services/"
+      },
+      {
+        "label": "Frank's Heating and AC: pricing and FAQs (service call, maintenance, install range, policies)",
+        "url": "https://franksheatingandac.com/pricing-and-faqs"
+      },
+      {
+        "label": "Frank's Heating and AC: financing (Synchrony KwikComfort)",
+        "url": "https://franksheatingandac.com/financing"
+      },
+      {
+        "label": "Frank's Heating and AC: contact (hours, address)",
+        "url": "https://franksheatingandac.com/contact-us"
+      },
+      {
+        "label": "BBB business profile: Frank's Heating and AC, LTD (linked, rating not repeated)",
+        "url": "https://www.bbb.org/us/oh/dayton/profile/heating-and-air-conditioning/franks-heating-and-ac-ltd-0322-33535"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 47293)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "slug": "cowboys-heating-air-farmersville-oh",
+    "name": "Cowboy's Heating & Air",
+    "legal_name": "Cowboys Heating and Air LLC",
+    "also_known_as": [
+      "Cowboys Heating and Air LLC",
+      "Cowboy's Heating & Air, LLC",
+      "Cowboys Heating and Air",
+      "Cowboy's HVAC",
+      "cowboyshvac.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Cowboy's Heating & Air, Farmersville OH: License & Plans",
+    "meta_description": "Cowboy's Heating & Air, Farmersville: Ohio HVAC license HV.47023, 24/7 service, Tempstar and geothermal systems, club plans from $20.99/mo near Dayton.",
+    "headline": "Cowboy's Heating & Air: family-run Farmersville HVAC with 24/7 service and geothermal",
+    "base_location": "Farmersville, OH",
+    "summary": [
+      "Cowboy's Heating & Air is a family-owned heating and cooling company in Farmersville, west of Dayton, founded and led by Dave Roberts. Its website, cowboyshvac.com, lists 10801 Hemple Rd, Farmersville 45325 and a 24/7 number, 937-696-3399. It installs and services furnaces (natural gas, propane, oil and electric), air conditioners and heat pumps for homes and businesses in Greater Dayton and the Miami Valley, and is a Tempstar and ClimateMaster dealer that also services brands such as Bryant, Trane, Carrier, York, Rheem, Ruud, American Standard and Heil. It installs and maintains geothermal systems and sells iWave air purification and whole-home humidifiers.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active HVAC contractor license, HV.47023, for David J Roberts, Cowboys Heating and Air LLC, at the same Hemple Rd address, with the current term running through January 30, 2028. The roster phone is different from the one on the website. The site posts three maintenance club plans ($20.99, $29.99 and a $30 geothermal plan per month), says estimates are done in person, and says all employees are background checked and drug tested. It does not print a license number."
+    ],
+    "address": {
+      "street": "10801 Hemple Rd",
+      "locality": "Farmersville",
+      "region": "OH",
+      "postal_code": "45325",
+      "source": "https://cowboyshvac.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 696-3399",
+      "source": "https://cowboyshvac.com/"
+    },
+    "website": "https://cowboyshvac.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The website advertises 24/7/365 service. The FAQ says after-hours service may include an emergency fee.",
+        "source": "https://cowboyshvac.com/frequently-asked-questions/"
+      },
+      {
+        "label": "Phone",
+        "value": "937-696-3399 on every page of the website (\"Call Dave\"). The OCILB roster lists (937) 604-1541 for the same license. We use the number the company publishes and did not call either.",
+        "source": "https://cowboyshvac.com/contact/"
+      },
+      {
+        "label": "Address",
+        "value": "10801 Hemple Rd, Farmersville, OH 45325-9214. The website and the OCILB roster match.",
+        "source": "https://cowboyshvac.com/contact/"
+      },
+      {
+        "label": "Club plans",
+        "value": "Gold $20.99/month (two maintenance visits a year, $69 service fee, 20% off parts and labor). Platinum $29.99/month (two visits, $49 service fee including nights and weekends, 30% off parts and labor, no-breakdowns guarantee). Geothermal $30/month (two visits, $99 service fee, 20% off). Exclusions such as compressors, heat exchangers and refrigerant leaks apply.",
+        "source": "https://cowboyshvac.com/club-membership/"
+      },
+      {
+        "label": "Estimates",
+        "value": "The FAQ says it does not quote over the phone; every estimate is based on an in-person evaluation, and repair prices are given after a diagnostic visit.",
+        "source": "https://cowboyshvac.com/frequently-asked-questions/"
+      },
+      {
+        "label": "Equipment",
+        "value": "Tempstar and ClimateMaster dealer. Services most major brands and offers second opinions on high quotes.",
+        "source": "https://cowboyshvac.com/"
+      },
+      {
+        "label": "Staff screening",
+        "value": "The home page says all employees are background checked and drug tested. This is the company's own claim.",
+        "source": "https://cowboyshvac.com/"
+      },
+      {
+        "label": "Experience",
+        "value": "The home page says it has been trusted for over 20 years. Dave Roberts is named as founder and a Miami Valley native.",
+        "source": "https://cowboyshvac.com/about/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered heating contractor list active as of 6/4/2026 (the latest list the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.47023",
+        "holder": "David J Roberts, for Cowboys Heating and Air LLC (10801 Hemple Rd, Farmersville)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-01-30",
+        "note": "Current term started January 31, 2025. The website does not print a license number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Furnace repair, cleaning, maintenance and installation: natural gas, propane, oil and electric",
+      "Air conditioner repair and installation, residential and commercial",
+      "Heat pump repair, replacement and installation",
+      "Geothermal heating and cooling systems (ClimateMaster dealer)",
+      "Tempstar furnaces, air conditioners, heat pumps and air handlers",
+      "Indoor air quality: iWave air purifiers and whole-home humidifiers",
+      "24/7 emergency service for no heat, no cooling and safety issues",
+      "Maintenance club plans from $20.99 a month",
+      "Second opinions on other contractors' quotes"
+    ],
+    "services_source": "https://cowboyshvac.com/furnaces/",
+    "areas_served": [
+      "Farmersville",
+      "Greater Dayton",
+      "Miami Valley"
+    ],
+    "areas_source": "https://cowboyshvac.com/",
+    "related_links": [
+      {
+        "href": "/germantown-oh/furnace/",
+        "label": "Furnace repair in Germantown, OH",
+        "why": "Germantown is the nearest HVACLists city to Farmersville"
+      },
+      {
+        "href": "/germantown-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Germantown, OH",
+        "why": "The company advertises 24/7 emergency service"
+      },
+      {
+        "href": "/miamisburg-oh/hvac-installation/",
+        "label": "HVAC installation in Miamisburg, OH",
+        "why": "Miamisburg is in the Miami Valley area the company serves"
+      },
+      {
+        "href": "/trotwood-oh/furnace/",
+        "label": "Furnace repair in Trotwood, OH",
+        "why": "Trotwood is in the west Dayton area near Farmersville"
+      },
+      {
+        "href": "/west-carrollton-oh/ac-repair/",
+        "label": "AC repair in West Carrollton, OH",
+        "why": "West Carrollton is between Farmersville and Dayton"
+      },
+      {
+        "href": "/dayton-oh/hvac-installation/",
+        "label": "HVAC installation in Dayton, OH",
+        "why": "The website calls the company a Dayton HVAC contractor"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License checks out",
+        "body": "HV.47023 is an active Ohio HVAC contractor license for David J Roberts, Cowboys Heating and Air LLC, at the same Farmersville address as the website, through January 30, 2028."
+      },
+      {
+        "title": "Two phone numbers on record",
+        "body": "The website uses 937-696-3399; the state roster shows 937-604-1541. Use the number the company publishes."
+      },
+      {
+        "title": "Best fit",
+        "body": "Homeowners west and south of Dayton who want a family-run shop with 24/7 calls, posted monthly plan prices, or a geothermal system. Ask whether a trip to your town is inside its usual range, since the site does not list towns."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Cowboy's Heating & Air. To reach the company directly, call (937) 696-3399."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Cowboy's Heating & Air licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists HVAC contractor license HV.47023 for David J Roberts, Cowboys Heating and Air LLC, Farmersville, active through January 30, 2028."
+      },
+      {
+        "question": "Who owns Cowboy's Heating & Air?",
+        "answer": "The website names Dave Roberts as founder. David J Roberts is the holder on the state license."
+      },
+      {
+        "question": "Where is Cowboy's Heating & Air located?",
+        "answer": "10801 Hemple Rd, Farmersville, OH 45325. The website and the state license record match."
+      },
+      {
+        "question": "What is Cowboy's Heating & Air's phone number?",
+        "answer": "The website uses 937-696-3399. The state roster lists 937-604-1541."
+      },
+      {
+        "question": "Does Cowboy's Heating & Air offer 24/7 service?",
+        "answer": "Yes. The website advertises 24/7/365 service, and the FAQ says emergency calls cover no heat, no cooling and safety issues. After-hours visits may include an emergency fee."
+      },
+      {
+        "question": "How much are Cowboy's Heating & Air club memberships?",
+        "answer": "Gold is $20.99 a month, Platinum is $29.99 a month and the geothermal plan is $30 a month. Each includes two maintenance visits a year plus a reduced service fee and parts and labor discounts."
+      },
+      {
+        "question": "Does Cowboy's Heating & Air install geothermal systems?",
+        "answer": "Yes. It is a ClimateMaster dealer and has a page on geothermal heating and cooling installs and maintenance."
+      },
+      {
+        "question": "What brands does Cowboy's Heating & Air install?",
+        "answer": "Tempstar and ClimateMaster. It services most major brands, including Bryant, Trane, Carrier, York, Rheem, Ruud, American Standard and Heil."
+      },
+      {
+        "question": "Does Cowboy's Heating & Air give quotes over the phone?",
+        "answer": "No. The FAQ says every estimate is based on an in-person evaluation. You can request one online or by phone."
+      },
+      {
+        "question": "Does Cowboy's Heating & Air do commercial work?",
+        "answer": "Yes. The site says it serves homeowners and businesses and lists commercial AC and heat pump repair."
+      },
+      {
+        "question": "Is HVACLists affiliated with Cowboy's Heating & Air?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cowboy's Heating & Air home page (24/7, brands, staff screening, address, phone)",
+        "url": "https://cowboyshvac.com/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: about page (family-owned, founder Dave Roberts)",
+        "url": "https://cowboyshvac.com/about/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: contact page (address, phone)",
+        "url": "https://cowboyshvac.com/contact/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: club membership page (plan prices and terms)",
+        "url": "https://cowboyshvac.com/club-membership/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: FAQ (estimates, emergency service, second opinions)",
+        "url": "https://cowboyshvac.com/frequently-asked-questions/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: furnaces page (fuel types, installs)",
+        "url": "https://cowboyshvac.com/furnaces/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: air conditioning page",
+        "url": "https://cowboyshvac.com/air-conditioning/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: heat pumps page",
+        "url": "https://cowboyshvac.com/heat-pumps/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: geothermal page",
+        "url": "https://cowboyshvac.com/geothermal/"
+      },
+      {
+        "label": "Cowboy's Heating & Air: air quality page (iWave)",
+        "url": "https://cowboyshvac.com/air-quality/"
+      },
+      {
+        "label": "City of Dayton Registered Heating Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 47023)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-17"
   }
 ]
