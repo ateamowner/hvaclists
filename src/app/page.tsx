@@ -23,6 +23,8 @@ import {
 } from "@/lib/schema";
 import { shareMeta } from "@/lib/share-meta";
 import { HeroArt } from "@/theme/hero-art";
+import { IdentityLine } from "@/components/identity-line";
+import Link from "next/link";
 
 const title = `Best HVAC Companies in Dayton & Miami Valley | ${site.name}`;
 const description =
@@ -65,6 +67,21 @@ export default function HomePage() {
 
       <div className="mx-auto w-full max-w-6xl px-4 pb-12 sm:px-6">
       <TrustStrip className="mt-10" />
+
+      <section id="about-this-directory" className="mt-10 max-w-3xl">
+        <IdentityLine />
+        <p className="mt-3 text-base leading-7">
+          Comparing Dayton HVAC companies?{" "}
+          <Link href="/best-hvac-companies-dayton-oh-2027/" className="underline">
+            Best HVAC companies in Dayton, OH (2027)
+          </Link>{" "}
+          lists every company we checked, A to Z. Full method:{" "}
+          <Link href="/how-we-list/" className="underline">
+            how we list companies
+          </Link>
+          .
+        </p>
+      </section>
 
       <section id="cities" className="mt-14">
         <h2 className="font-heading text-2xl font-semibold">Cities</h2>

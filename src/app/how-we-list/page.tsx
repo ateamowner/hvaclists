@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
+import { IdentityLine } from "@/components/identity-line";
 import { JsonLd } from "@/components/json-ld";
 import { MIN_INDEXABLE_LISTINGS, site } from "@/config/site";
 import listingsFile from "../../../data/listings.json";
@@ -80,6 +81,7 @@ export default function HowWeListPage() {
       <h1 className="mt-4 font-heading text-4xl font-semibold tracking-tight">
         How we list HVAC contractors
       </h1>
+      <IdentityLine className="mt-4" />
       <p className="mt-4 leading-7">
         {site.name} is a directory of HVAC contractors in Dayton and the Miami Valley.
         We are not an HVAC contractor and we do not send a truck. Right now the site
