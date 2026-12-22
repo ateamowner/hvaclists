@@ -8471,5 +8471,432 @@
       }
     ],
     "checked": "2026-12-17"
+  },
+  {
+    "slug": "go2air-heating-air-conditioning-new-carlisle-oh",
+    "name": "Go2 Air Heating & Air Conditioning",
+    "legal_name": "Go2Air Heating and Air Conditioning",
+    "also_known_as": [
+      "Go2Air Heating and Air Conditioning",
+      "Go2 Air",
+      "Go2Air",
+      "Go2 Air Heating & Air Conditioning New Carlisle",
+      "go2airandheating.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Go2 Air Heating & Air Conditioning, New Carlisle OH: License & Services",
+    "meta_description": "Go2 Air Heating & Air Conditioning, New Carlisle: Ohio HVAC license HV.46716 (Steven H Moore), since 2013, 24/7 emergency HVAC across Huber Heights & Miami Valley.",
+    "headline": "Go2 Air Heating & Air Conditioning: New Carlisle HVAC contractor serving Huber Heights",
+    "base_location": "New Carlisle, OH",
+    "summary": [
+      "Go2 Air Heating & Air Conditioning is a New Carlisle, Ohio heating and cooling contractor that says on its website (go2airandheating.com) it has served homes and businesses in the greater Huber Heights area since 2013. Its site lists AC repair, central air installation and maintenance, heating system repair and maintenance, ventilation service, ductwork, air filter systems, thermostat repair and 24/7 emergency HVAC service across 46 Miami Valley communities, including Huber Heights, New Carlisle, Tipp City, Fairborn, Troy, Springfield, Beavercreek, Dayton and Xenia.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active HVAC contractor license, HV.46716, for Steven H Moore, Go2Air Heating and Air Conditioning, 391 Glenapple Dr, New Carlisle 45344, with the current term running from April 27, 2026 through April 26, 2027. Note two public-record differences: the website lists phone number (937) 430-6821 and gives only New Carlisle, OH 45344 without a street address, while the OCILB state roster lists (937) 729-9915 and 391 Glenapple Dr. Go2 Air was not found on the City of Dayton registered HVAC contractor list active as of June 4, 2026."
+    ],
+    "address": {
+      "street": "391 Glenapple Dr",
+      "locality": "New Carlisle",
+      "region": "OH",
+      "postal_code": "45344",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 430-6821",
+      "source": "https://go2airandheating.com/contact.htm"
+    },
+    "website": "https://go2airandheating.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The contact page lists open 24 hours, 7 days a week, and the site advertises 24/7 emergency HVAC service.",
+        "source": "https://go2airandheating.com/contact.htm"
+      },
+      {
+        "label": "Phone conflict",
+        "value": "The website publishes (937) 430-6821 (powered by 99 Calls). The Ohio OCILB roster lists (937) 729-9915 for Steven H Moore.",
+        "source": "https://go2airandheating.com/contact.htm"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists New Carlisle, OH 45344 without a street address. The Ohio OCILB roster lists 391 Glenapple Dr, New Carlisle, OH 45344.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Founded",
+        "value": "The home page says Go2 Air Heating & Air Conditioning has served the greater Huber Heights area since 2013.",
+        "source": "https://go2airandheating.com/"
+      },
+      {
+        "label": "Pricing & brands",
+        "value": "No service-call fees, tune-up prices or specific equipment brand partnerships are published on the website. Call to ask for an estimate.",
+        "source": "https://go2airandheating.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered HVAC contractor list active as of 6/4/2026 (the latest list the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.46716",
+        "holder": "Steven H Moore, for Go2Air Heating and Air Conditioning (391 Glenapple Dr, New Carlisle)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-04-26",
+        "note": "Current term runs April 27, 2026 to April 26, 2027. Roster lists phone (937) 729-9915.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioning repair and service",
+      "Central air installation, repair and maintenance",
+      "Heating system repair, maintenance and installation",
+      "24/7 emergency HVAC service",
+      "Ventilation service and ductwork",
+      "Air filter systems and thermostat repair"
+    ],
+    "services_source": "https://go2airandheating.com/",
+    "areas_served": [
+      "New Carlisle",
+      "Huber Heights",
+      "Tipp City",
+      "Fairborn",
+      "Troy",
+      "Vandalia",
+      "Beavercreek",
+      "Dayton",
+      "Springfield",
+      "Xenia",
+      "Kettering",
+      "Englewood",
+      "Clayton",
+      "Piqua",
+      "Yellow Springs"
+    ],
+    "areas_source": "https://go2airandheating.com/",
+    "related_links": [
+      {
+        "href": "/huber-heights-oh/ac-repair/",
+        "label": "AC repair in Huber Heights, OH",
+        "why": "Go2 Air's website centers on the greater Huber Heights area"
+      },
+      {
+        "href": "/huber-heights-oh/furnace/",
+        "label": "Furnace repair in Huber Heights, OH",
+        "why": "Go2 Air lists heating system repair and maintenance in Huber Heights"
+      },
+      {
+        "href": "/huber-heights-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Huber Heights, OH",
+        "why": "Go2 Air advertises 24/7 emergency HVAC service"
+      },
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Tipp City borders New Carlisle and is on Go2 Air's cities served list"
+      },
+      {
+        "href": "/fairborn-oh/ac-repair/",
+        "label": "AC repair in Fairborn, OH",
+        "why": "Fairborn is on Go2 Air's published service area list"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Compare other Dayton-area HVAC contractors"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio HVAC license verified",
+        "body": "HV.46716 is an active Ohio HVAC contractor license held by Steven H Moore for Go2Air Heating and Air Conditioning in New Carlisle through April 26, 2027."
+      },
+      {
+        "title": "Two phone numbers across sources",
+        "body": "The company website (built on 99 Calls) displays (937) 430-6821, while the OCILB license roster lists (937) 729-9915."
+      },
+      {
+        "title": "Best fit",
+        "body": "Homeowners in New Carlisle, Huber Heights, Tipp City, Fairborn and northeast Dayton who need a state-licensed local HVAC contractor advertising 24/7 availability. Because pricing and equipment brands are not listed online, ask for a written quote and confirm permit coverage if you live inside Dayton city limits."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Go2 Air Heating & Air Conditioning. To reach the company directly, call (937) 430-6821."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Go2 Air Heating & Air Conditioning licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists active HVAC contractor license HV.46716 for Steven H Moore, Go2Air Heating and Air Conditioning, New Carlisle, with a term through April 26, 2027."
+      },
+      {
+        "question": "Where is Go2 Air Heating & Air Conditioning located?",
+        "answer": "New Carlisle, Ohio 45344. The Ohio OCILB roster lists 391 Glenapple Dr, New Carlisle, OH 45344."
+      },
+      {
+        "question": "What is Go2 Air Heating & Air Conditioning's phone number?",
+        "answer": "The website publishes (937) 430-6821. The Ohio OCILB state roster lists (937) 729-9915."
+      },
+      {
+        "question": "Does Go2 Air offer 24/7 emergency HVAC service?",
+        "answer": "Yes. The contact page lists open 24 hours, 7 days a week, and the site has a dedicated 24/7 emergency HVAC service page."
+      },
+      {
+        "question": "What areas does Go2 Air serve?",
+        "answer": "Its website lists 46 Miami Valley communities centered on New Carlisle and Huber Heights, including Tipp City, Fairborn, Troy, Vandalia, Beavercreek, Dayton, Springfield, Xenia, Kettering, Englewood and Yellow Springs."
+      },
+      {
+        "question": "Is Go2 Air registered with the City of Dayton?",
+        "answer": "We did not find Go2 Air on the City of Dayton registered HVAC contractor list active as of June 4, 2026. Ask about permits if your home is inside Dayton city limits."
+      },
+      {
+        "question": "Is HVACLists affiliated with Go2 Air Heating & Air Conditioning?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Go2 Air Heating & Air Conditioning home page (since 2013, services, 46 cities served)",
+        "url": "https://go2airandheating.com/"
+      },
+      {
+        "label": "Go2 Air Heating & Air Conditioning: Contact page (24/7 hours, phone 937-430-6821, New Carlisle 45344)",
+        "url": "https://go2airandheating.com/contact.htm"
+      },
+      {
+        "label": "Go2 Air Heating & Air Conditioning: Emergency HVAC Service page",
+        "url": "https://go2airandheating.com/Emergency-HVAC-Service.htm"
+      },
+      {
+        "label": "City of Dayton Registered HVAC Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 46716)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "slug": "rw-heating-cooling-lebanon-oh",
+    "name": "R&W Heating & Cooling",
+    "legal_name": "R & W Heating Inc.",
+    "also_known_as": [
+      "R & W Heating Inc.",
+      "R & W Heating",
+      "R&W Heating & Cooling Lebanon",
+      "rwheatandair.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "R&W Heating & Cooling, Lebanon OH: License, Hours & Trane Services",
+    "meta_description": "R&W Heating & Cooling, Lebanon: Ohio HVAC HV.25959 & plumbing PL.25959, since 1969, Trane dealer, Sat hours & 24/7 emergency service across Warren County & Centerville.",
+    "headline": "R&W Heating & Cooling: Lebanon Trane dealer serving Warren County since 1969",
+    "base_location": "Lebanon, OH",
+    "summary": [
+      "R&W Heating & Cooling (R & W Heating Inc.) is a long-running Lebanon, Ohio heating and cooling contractor at 714 Columbus Ave that says on its website (rwheatandair.com) it has served Warren County and surrounding communities since 1969. A Trane dealer that services all makes and models, R&W installs and repairs residential and commercial air conditioners, heat pumps, gas furnaces, ductless split systems, geothermal systems, boilers, thermostats, humidifiers, air cleaners, UV lights, zoning products and iWave air purification, and also lists water heaters, fireplaces and gas logs, preventive maintenance and extended service agreements.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists dual active contractor licenses for John F Wientge, R & W Heating Inc, 714 Columbus Ave, Lebanon 45036: HVAC license HV.25959 and plumbing license PL.25959, both with terms running from October 1, 2026 through September 30, 2029. The street address and phone number, (513) 932-6912, match exactly between the state roster and the company website. R&W was not found on the City of Dayton registered HVAC contractor list active as of June 4, 2026 (it is based in Warren County and its service-area page highlights Lebanon, Centerville and Liberty Township)."
+    ],
+    "address": {
+      "street": "714 Columbus Ave",
+      "locality": "Lebanon",
+      "region": "OH",
+      "postal_code": "45036",
+      "source": "https://www.rwheatandair.com/contact-us/"
+    },
+    "phone": {
+      "number": "(513) 932-6912",
+      "source": "https://www.rwheatandair.com/contact-us/"
+    },
+    "website": "https://www.rwheatandair.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday through Friday 8:00 AM to 7:00 PM; Saturday 9:00 AM to 5:00 PM; 24/7 emergency service.",
+        "source": "https://www.rwheatandair.com/contact-us/"
+      },
+      {
+        "label": "Phone & address match",
+        "value": "714 Columbus Ave, Lebanon, OH 45036 and (513) 932-6912 match exactly between rwheatandair.com and the Ohio OCILB roster.",
+        "source": "https://www.rwheatandair.com/contact-us/"
+      },
+      {
+        "label": "Brand & equipment",
+        "value": "Trane dealer (air conditioners, heat pumps, gas furnaces, ductless splits, geothermal, boilers, humidifiers, UV lights, zoning); also lists iWave air purification, water heaters, fireplaces and gas logs, and says it services all makes and models.",
+        "source": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "Founded",
+        "value": "Home page states the company has served Warren County and surrounding communities since 1969.",
+        "source": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "Pricing",
+        "value": "No diagnostic fee or flat-rate price list is published online. Call (513) 932-6912 for an estimate.",
+        "source": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered HVAC contractor list active as of 6/4/2026 (based in Lebanon / Warren County). Ask about permits if your property is inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.25959",
+        "holder": "John F Wientge, for R & W Heating Inc (714 Columbus Ave, Lebanon)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2029-09-30",
+        "note": "Current term runs October 1, 2026 to September 30, 2029. Address and phone match rwheatandair.com.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.25959",
+        "holder": "John F Wientge, for R & W Heating Inc (714 Columbus Ave, Lebanon)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2029-09-30",
+        "note": "Dual state plumbing license covering water heaters and hydronic/boiler work.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Residential and commercial heating and air conditioning installation and replacement (Trane dealer)",
+      "HVAC repair and service on all makes and models",
+      "Preventive maintenance and extended service agreements",
+      "24/7 emergency HVAC service",
+      "Heat pumps, ductless split systems, geothermal systems and boilers",
+      "Indoor air quality (iWave air purification, humidifiers, air cleaners, UV lights, zoning)",
+      "Water heaters, fireplaces and gas logs"
+    ],
+    "services_source": "https://www.rwheatandair.com/",
+    "areas_served": [
+      "Lebanon",
+      "Centerville",
+      "Liberty Township",
+      "Warren County"
+    ],
+    "areas_source": "https://www.rwheatandair.com/service-area/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/ac-repair/",
+        "label": "AC repair in Springboro, OH",
+        "why": "Springboro is in Warren County next to Lebanon"
+      },
+      {
+        "href": "/springboro-oh/furnace/",
+        "label": "Furnace repair in Springboro, OH",
+        "why": "R&W serves Warren County for furnace repair and Trane replacements"
+      },
+      {
+        "href": "/centerville-oh/ac-repair/",
+        "label": "AC repair in Centerville, OH",
+        "why": "Centerville is explicitly listed on R&W's service-area page"
+      },
+      {
+        "href": "/centerville-oh/furnace/",
+        "label": "Furnace repair in Centerville, OH",
+        "why": "Compare furnace contractors serving Centerville"
+      },
+      {
+        "href": "/miamisburg-oh/ac-repair/",
+        "label": "AC repair in Miamisburg, OH",
+        "why": "Nearby south Dayton suburb"
+      },
+      {
+        "href": "/dayton-oh/hvac-installation/",
+        "label": "HVAC installation in Dayton, OH",
+        "why": "Compare Dayton-area HVAC replacement options"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Clean public-record match and dual state licenses",
+        "body": "R & W Heating Inc. holds both active HVAC (HV.25959) and plumbing (PL.25959) state licenses through September 30, 2029, and its Lebanon address and phone match across OCILB and the website."
+      },
+      {
+        "title": "Extended weekday and Saturday hours",
+        "body": "Regular hours run until 7:00 PM on weekdays plus 9:00 AM to 5:00 PM on Saturdays, backed by 24/7 emergency service — broader regular hours than many small local shops."
+      },
+      {
+        "title": "Best fit",
+        "body": "Lebanon, Warren County and Centerville homeowners looking for a long-established Trane dealer that also handles geothermal, boilers, ductless splits, water heaters and gas fireplaces."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to R&W Heating & Cooling. To reach the company directly, call (513) 932-6912."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is R&W Heating & Cooling licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists both HVAC license HV.25959 and plumbing license PL.25959 for John F Wientge, R & W Heating Inc., Lebanon, both active through September 30, 2029."
+      },
+      {
+        "question": "Where is R&W Heating & Cooling located?",
+        "answer": "714 Columbus Ave, Lebanon, OH 45036. That address matches both the company website and the Ohio OCILB license roster."
+      },
+      {
+        "question": "What are R&W Heating & Cooling's hours?",
+        "answer": "Monday through Friday 8:00 AM to 7:00 PM, Saturday 9:00 AM to 5:00 PM, plus 24/7 emergency service."
+      },
+      {
+        "question": "What HVAC brands does R&W Heating & Cooling install and service?",
+        "answer": "R&W Heating & Cooling is a Trane dealer and says on its website that it services all makes and models. It also lists iWave air purification."
+      },
+      {
+        "question": "What areas does R&W Heating & Cooling serve?",
+        "answer": "Its website says it serves Warren County and surrounding communities since 1969, and its service-area page specifically lists Lebanon, Centerville and Liberty Township."
+      },
+      {
+        "question": "Does R&W Heating & Cooling work on boilers, geothermal systems or water heaters?",
+        "answer": "Yes. The website lists boilers, geothermal systems, ductless splits, water heaters, and fireplaces and gas logs, and the company holds both state HVAC (HV.25959) and plumbing (PL.25959) licenses."
+      },
+      {
+        "question": "Is HVACLists affiliated with R&W Heating & Cooling?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "R&W Heating & Cooling home page (since 1969, Trane dealer, services, iWave, water heaters)",
+        "url": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "R&W Heating & Cooling: Contact Us page (714 Columbus Ave, phone 513-932-6912, hours)",
+        "url": "https://www.rwheatandair.com/contact-us/"
+      },
+      {
+        "label": "R&W Heating & Cooling: Service Area page (Centerville, Lebanon, Liberty Township)",
+        "url": "https://www.rwheatandair.com/service-area/"
+      },
+      {
+        "label": "R&W Heating & Cooling: About Us page",
+        "url": "https://www.rwheatandair.com/about-us/"
+      },
+      {
+        "label": "City of Dayton Registered HVAC Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 25959 & plumbing 25959)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-22"
   }
 ]
