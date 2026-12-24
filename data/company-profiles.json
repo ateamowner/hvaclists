@@ -8898,5 +8898,431 @@
       }
     ],
     "checked": "2026-12-22"
+  },
+  {
+    "slug": "cjs-heating-air-dayton-oh",
+    "name": "CJS Heating & Air",
+    "legal_name": "CJS Systems Heating, Cooling, Plumbing & Electrical",
+    "also_known_as": [
+      "CJS Heating, Cooling, Plumbing & Electrical",
+      "CJS Means YES",
+      "CJS Systems",
+      "cjsheatingandair.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "CJS Heating & Air, Dayton OH: License & Services",
+    "meta_description": "CJS Heating & Air (Dayton/Washington Township, since 1994): Ohio HVAC license HV.14996. AC, furnace, IAQ, plumbing and electrical across the Miami Valley.",
+    "headline": "CJS Heating & Air: Dayton HVAC contractor founded in 1994, now multi-trade and partnered with Bassett Services",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "CJS Heating & Air (also operating as CJS Heating, Cooling, Plumbing & Electrical) was founded in Dayton in 1994 and earned BBB accreditation the following year, according to its About page. In 2021 it reorganized as an LLC under the \"CJS Means YES\" brand, and it now operates in partnership with Bassett Services across Dayton, Troy, Springfield, Beavercreek, Columbus and Kokomo, Indiana.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 15, 2026 lists active Ohio HVAC contractor license HV.14996 (James F Bodine Jr) under CJS Systems Heating, Cooling, Plumbing & Electrical in Dayton, plus an active Ohio plumbing license (PL.45005) at its Columbus branch."
+    ],
+    "address": {
+      "street": "755 Congress Park Drive",
+      "locality": "Washington Township",
+      "region": "OH",
+      "postal_code": "45459",
+      "source": "https://cjsheatingandair.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 419-4911",
+      "source": "https://cjsheatingandair.com/"
+    },
+    "website": "https://cjsheatingandair.com/",
+    "facts": [
+      {
+        "label": "Founded",
+        "value": "1994 in Dayton, Ohio; BBB accredited since 1995 (per the company's About page). Became an LLC in 2021 with the \"CJS Means YES\" brand.",
+        "source": "https://cjsheatingandair.com/about-us/"
+      },
+      {
+        "label": "Partnership",
+        "value": "Partnered with Bassett Services for expanded HVAC, plumbing and electrical staffing.",
+        "source": "https://cjsheatingandair.com/about-us/"
+      },
+      {
+        "label": "Local phone numbers",
+        "value": "Dayton: (937) 419-4911; Troy: (937) 795-4127; Springfield: (937) 966-0522; additional 937 line: (937) 709-3260 (plus Columbus 614-398-3309 and Kokomo 765-204-5284).",
+        "source": "https://cjsheatingandair.com/"
+      },
+      {
+        "label": "Other offices",
+        "value": "Troy (1576 North County Road 25A, Troy, OH 45373), Columbus (2218 Dividend Dr., Columbus, OH 43228) and Kokomo, IN (4108 Cartwright Dr., Kokomo, IN 46902).",
+        "source": "https://cjsheatingandair.com/contact/"
+      },
+      {
+        "label": "Address note",
+        "value": "The company website lists 755 Congress Park Drive, Washington Township, OH 45459. The Ohio OCILB state roster lists 873 E Franklin St, Dayton, OH 45459-5617 under CJS Systems Heating, Cooling, Plumbing & Electrical.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Hours",
+        "value": "Specific office hours are not published on the homepage or contact page. Call (937) 419-4911 to confirm scheduling and emergency availability.",
+        "source": "https://cjsheatingandair.com/contact/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.14996",
+        "holder": "James F Bodine Jr, for CJS Systems Heating, Cooling, Plumbing & Electrical (873 E Franklin St, Dayton)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-12-31",
+        "note": "Renewal term runs January 1, 2027 through December 31, 2027. The state roster shows 873 E Franklin St, Dayton, OH 45459, while the website lists 755 Congress Park Drive, Washington Township, OH 45459.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.45005",
+        "holder": "Anthony W Dunaway, for CJS Heating Cooling Plumbing & Electrical (848 Freeway Dr N, Columbus)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-07-19",
+        "note": "Issued under the Columbus branch address (848 Freeway Dr N, Columbus, OH 43229).",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Central air conditioning repair, installation and maintenance",
+      "Furnace repair, installation and maintenance",
+      "Heat pump installation and service",
+      "Seasonal HVAC tune-ups and urgent repairs",
+      "Indoor air quality (IAQ) solutions",
+      "Plumbing (leak repairs, drain cleaning, water heater installation and maintenance)",
+      "Residential and commercial electrical (troubleshooting, repairs, panel upgrades)"
+    ],
+    "services_source": "https://cjsheatingandair.com/",
+    "areas_served": [
+      "Dayton",
+      "Washington Township",
+      "Centerville",
+      "Beavercreek",
+      "Springboro",
+      "Eaton",
+      "Troy",
+      "Springfield",
+      "Columbus"
+    ],
+    "areas_source": "https://cjsheatingandair.com/",
+    "related_links": [
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Dayton is CJS's founding market and primary 937 service area"
+      },
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "Furnace repair, installation and maintenance are core listed services"
+      },
+      {
+        "href": "/dayton-oh/hvac-installation/",
+        "label": "HVAC installation in Dayton, OH",
+        "why": "CJS handles full central AC, furnace and heat pump replacements"
+      },
+      {
+        "href": "/centerville-oh/ac-repair/",
+        "label": "AC repair in Centerville, OH",
+        "why": "The Washington Township office on Congress Park Drive sits in the 45459 Centerville area"
+      },
+      {
+        "href": "/beavercreek-oh/furnace/",
+        "label": "Furnace repair in Beavercreek, OH",
+        "why": "Beavercreek is listed among CJS's primary locations"
+      },
+      {
+        "href": "/troy-oh/furnace/",
+        "label": "Furnace repair in Troy, OH",
+        "why": "CJS operates a Troy office at 1576 North County Road 25A"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio HVAC license verified in Dayton",
+        "body": "The OCILB roster downloaded on December 15, 2026 shows active Ohio HVAC license HV.14996 for James F Bodine Jr under CJS Systems Heating, Cooling, Plumbing & Electrical, with a renewed term through December 31, 2027."
+      },
+      {
+        "title": "Dayton address differs between website and state roster",
+        "body": "cjsheatingandair.com lists 755 Congress Park Drive, Washington Township, OH 45459 (plus a Troy office at 1576 North County Road 25A). The OCILB state roster still shows 873 E Franklin St, Dayton, OH 45459-5617 for HV.14996."
+      },
+      {
+        "title": "Bassett Services partnership and multi-trade footprint",
+        "body": "CJS's About page notes its partnership with Bassett Services and expansion beyond HVAC into plumbing and electrical. The Columbus branch holds active OCILB plumbing license PL.45005."
+      },
+      {
+        "title": "Multiple local 937 numbers",
+        "body": "The site publishes separate 937 numbers for Dayton (937-419-4911), Troy (937-795-4127), Springfield (937-966-0522) and Beavercreek/additional Dayton calls (937-709-3260)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is CJS Heating & Air licensed for HVAC in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 15, 2026 lists active HVAC contractor license HV.14996 for James F Bodine Jr under CJS Systems Heating, Cooling, Plumbing & Electrical in Dayton, with a term through December 31, 2027."
+      },
+      {
+        "question": "Where is CJS Heating & Air located in the Dayton area?",
+        "answer": "Its website lists 755 Congress Park Drive, Washington Township, OH 45459 and a Troy branch at 1576 North County Road 25A, Troy, OH 45373. The Ohio OCILB roster lists 873 E Franklin St, Dayton, OH 45459 for HV.14996."
+      },
+      {
+        "question": "How long has CJS Heating & Air been in business?",
+        "answer": "According to its About page, CJS was founded in Dayton in 1994, earned BBB accreditation in 1995, and reorganized as an LLC in 2021."
+      },
+      {
+        "question": "What services does CJS offer besides heating and air conditioning?",
+        "answer": "In addition to central AC, furnaces, heat pumps and indoor air quality, cjsheatingandair.com lists plumbing (leaks, drain cleaning, water heaters) and residential and commercial electrical work."
+      },
+      {
+        "question": "Is CJS Heating & Air affiliated with Bassett Services?",
+        "answer": "Yes. The company's About page states that CJS is partnered with Bassett Services to provide expanded HVAC, plumbing and electrical coverage."
+      },
+      {
+        "question": "What is the phone number for CJS Heating & Air in Dayton?",
+        "answer": "The Dayton phone number published on cjsheatingandair.com is (937) 419-4911, with regional lines for Troy (937) 795-4127 and Springfield (937) 966-0522."
+      },
+      {
+        "question": "What cities around Dayton does CJS serve?",
+        "answer": "The homepage and About page list Dayton, Eaton, Beavercreek, Troy, Springfield and Springboro in the Miami Valley, plus Columbus and Kokomo, Indiana."
+      },
+      {
+        "question": "Is HVACLists affiliated with CJS Heating & Air?",
+        "answer": "No. This is an independent profile built from public records and the company's own website. Submitting the quote form on this page sends your request to HVACLists to connect you with local Dayton-area HVAC contractors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CJS Heating & Air homepage (locations, local phone numbers, HVAC/IAQ/plumbing/electrical services)",
+        "url": "https://cjsheatingandair.com/"
+      },
+      {
+        "label": "CJS About Us page (founded 1994, BBB since 1995, 2021 LLC, Bassett Services partnership, office addresses)",
+        "url": "https://cjsheatingandair.com/about-us/"
+      },
+      {
+        "label": "CJS Contact page (Washington Township, Troy, Columbus and Kokomo addresses)",
+        "url": "https://cjsheatingandair.com/contact/"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.14996 and PL.45005, downloaded Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "eds-heating-cooling-plumbing-electric-tipp-city-oh",
+    "name": "Ed's Heating Cooling Plumbing Electric",
+    "legal_name": "Ed's HVAC Plumbing & Electric",
+    "also_known_as": [
+      "Ed's Heating and Cooling",
+      "Ed's HVAC Plumbing & Electric",
+      "Ed Boerman Heating and Cooling, Inc.",
+      "edsheatingandcooling.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Ed's Heating & Cooling, Tipp City OH: License & Services",
+    "meta_description": "Ed's Heating Cooling Plumbing Electric (Tipp City & Dayton, since 1986): Ohio licenses HV.47383 and PL.47100. Furnaces, AC, mini-splits, heat pumps and emergency HVAC.",
+    "headline": "Ed's Heating Cooling Plumbing Electric: Tipp City and Dayton HVAC contractor since 1986",
+    "base_location": "Tipp City, OH",
+    "summary": [
+      "Ed's Heating Cooling Plumbing Electric is a Miami Valley home-services contractor that says it has served Tipp City and Dayton since 1986. Its Contact page lists two local offices: its Tipp City headquarters at 4025 Gibson Drive and a Dayton-area office at 7905 Schatz Point Drive, Suite 100, both reached through (937) 667-6713.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 15, 2026 lists active Ohio HVAC contractor license HV.47383 (Jerome L Hirt II) under Ed's HVAC Plumbing & Electric at 4025 Gibson Dr, Tipp City, plus active Ohio plumbing license PL.47100 (Michael J Bratton) at the exact same address and phone number under Ed Boerman Heating and Cooling, Inc."
+    ],
+    "address": {
+      "street": "4025 Gibson Dr.",
+      "locality": "Tipp City",
+      "region": "OH",
+      "postal_code": "45371",
+      "source": "https://www.edsheatingandcooling.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 667-6713",
+      "source": "https://www.edsheatingandcooling.com/contact/"
+    },
+    "website": "https://www.edsheatingandcooling.com/",
+    "facts": [
+      {
+        "label": "In business since",
+        "value": "1986, serving Tipp City, Dayton and surrounding areas (per the company website).",
+        "source": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Second office",
+        "value": "7905 Schatz Point Dr., Suite 100, Dayton, OH 45459 (south Dayton / Centerville area).",
+        "source": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Availability",
+        "value": "The contact page prints \"Call Anytime\" next to (937) 667-6713, and the homepage advertises emergency HVAC fixes. Specific showroom hours are not listed.",
+        "source": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Email",
+        "value": "customercare@edsheatingandcooling.com.",
+        "source": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Staffing & screening",
+        "value": "The homepage states technicians are professionally trained, licensed and insured, and background checked.",
+        "source": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Financing",
+        "value": "Homepage advertises special financing with up to 60 equal monthly payments on qualifying purchases.",
+        "source": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Equipment brand",
+        "value": "Listed as a Bryant dealer at 4025 Gibson Dr, Tipp City, OH, and repairs all makes and models per the homepage.",
+        "source": "https://www.bryant.com/en/us/dealers/oh/tipp-city/4025-gibson-dr-bry-79086-loc"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.47383",
+        "holder": "Jerome L Hirt II, for Ed's HVAC Plumbing & Electric (4025 Gibson Dr, Tipp City)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-04-01",
+        "note": "Current term started April 2, 2025. Address matches the Tipp City location on edsheatingandcooling.com.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.47100",
+        "holder": "Michael J Bratton, for Ed Boerman Heating and Cooling, Inc. (4025 Gibson Dr, Tipp City)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-05-09",
+        "note": "Current term started May 10, 2025. Listed under the legacy corporate name Ed Boerman Heating and Cooling, Inc. at the same 4025 Gibson Dr address and (937) 667-6713 phone number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioner repair and installation",
+      "Furnace repair and installation",
+      "Heat pump service and installation",
+      "Ductless mini-split systems",
+      "Emergency HVAC repairs (all makes and models)",
+      "Preventative HVAC maintenance",
+      "Residential and office HVAC service",
+      "Plumbing and electrical services (multi-trade contractor)"
+    ],
+    "services_source": "https://www.edsheatingandcooling.com/",
+    "areas_served": [
+      "Tipp City",
+      "Dayton",
+      "Centerville",
+      "Miami County",
+      "Montgomery County"
+    ],
+    "areas_source": "https://www.edsheatingandcooling.com/contact/",
+    "related_links": [
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Ed's main office is at 4025 Gibson Dr in Tipp City"
+      },
+      {
+        "href": "/tipp-city-oh/furnace/",
+        "label": "Furnace repair in Tipp City, OH",
+        "why": "Furnace repair and installation are core listed services in Tipp City"
+      },
+      {
+        "href": "/tipp-city-oh/hvac-installation/",
+        "label": "HVAC installation in Tipp City, OH",
+        "why": "Ed's installs furnaces, air conditioners, heat pumps and mini-splits"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Dayton is a primary service market with a dedicated Dayton office"
+      },
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "Compare Dayton-area furnace repair options"
+      },
+      {
+        "href": "/centerville-oh/hvac-installation/",
+        "label": "HVAC installation in Centerville, OH",
+        "why": "The Dayton office on Schatz Point Drive is in the 45459 Centerville area"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio HVAC and plumbing licenses at 4025 Gibson Dr",
+        "body": "The OCILB roster downloaded on December 15, 2026 verifies HV.47383 (Jerome L Hirt II, Ed's HVAC Plumbing & Electric, through April 1, 2028) and PL.47100 (Michael J Bratton, Ed Boerman Heating and Cooling, Inc., through May 9, 2028) both at 4025 Gibson Dr, Tipp City."
+      },
+      {
+        "title": "Two Miami Valley locations",
+        "body": "The contact page lists both the Tipp City headquarters (4025 Gibson Dr., Tipp City, OH 45371) and a south Dayton/Centerville office (7905 Schatz Point Dr., Suite 100, Dayton, OH 45459), giving coverage on both the north and south sides of Dayton."
+      },
+      {
+        "title": "Works on all makes and models plus Bryant dealership",
+        "body": "The homepage states Ed's repairs HVAC equipment regardless of model, including mini-splits and heat pumps, and Bryant's dealer directory lists the 4025 Gibson Dr location."
+      },
+      {
+        "title": "Minor ZIP code typo in site footer",
+        "body": "The footer on the contact page prints Tipp City's ZIP as 453712, while the contact card heading above it and the OCILB state roster correctly list 45371."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Ed's Heating Cooling Plumbing Electric licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 15, 2026 lists active HVAC contractor license HV.47383 (Jerome L Hirt II, Ed's HVAC Plumbing & Electric, through April 1, 2028) and active plumbing license PL.47100 (Michael J Bratton, Ed Boerman Heating and Cooling, Inc., through May 9, 2028) at 4025 Gibson Dr, Tipp City."
+      },
+      {
+        "question": "Where is Ed's Heating Cooling Plumbing Electric located?",
+        "answer": "Its contact page lists two locations: 4025 Gibson Dr., Tipp City, OH 45371, and 7905 Schatz Point Dr., Suite 100, Dayton, OH 45459."
+      },
+      {
+        "question": "How long has Ed's Heating Cooling Plumbing Electric been in business?",
+        "answer": "According to edsheatingandcooling.com, the company has provided HVAC services in Dayton and Tipp City since 1986."
+      },
+      {
+        "question": "What HVAC systems does Ed's work on?",
+        "answer": "Its homepage lists air conditioners, furnaces, heat pumps and mini-split systems, and notes that it takes on repairs regardless of the model."
+      },
+      {
+        "question": "Does Ed's offer emergency HVAC repair?",
+        "answer": "Yes. The homepage states Ed's handles emergency fixes as well as preventative maintenance and new installations, and the contact page prints \"Call Anytime\" next to (937) 667-6713."
+      },
+      {
+        "question": "Does Ed's offer financing for new HVAC systems?",
+        "answer": "Yes. The homepage advertises special financing with up to 60 equal monthly payments on qualifying purchases."
+      },
+      {
+        "question": "What is Ed's Heating Cooling Plumbing Electric's phone number and email?",
+        "answer": "The published phone number for both Tipp City and Dayton offices is (937) 667-6713, and the customer care email is customercare@edsheatingandcooling.com."
+      },
+      {
+        "question": "Is HVACLists affiliated with Ed's Heating Cooling Plumbing Electric?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. Submitting the quote form on this page routes through HVACLists to match you with local HVAC contractors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ed's Heating Cooling Plumbing Electric homepage (since 1986, HVAC services, mini-splits, financing, screening)",
+        "url": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Ed's Contact page (Tipp City & Dayton addresses, phone, email, Call Anytime)",
+        "url": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Bryant dealer directory listing (4025 Gibson Dr, Tipp City, OH)",
+        "url": "https://www.bryant.com/en/us/dealers/oh/tipp-city/4025-gibson-dr-bry-79086-loc"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.47383 and PL.47100, downloaded Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "checked": "2026-12-24"
   }
 ]
