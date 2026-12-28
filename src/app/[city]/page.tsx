@@ -7,6 +7,7 @@ import { Disclosure } from "@/components/disclosure";
 import { FaqList } from "@/components/faq-list";
 import { HeroSplit } from "@/components/hero-split";
 import { NearbyCityLinks } from "@/components/internal-links";
+import { HubListingsBlock } from "@/components/hub-listings-block";
 import { JsonLd } from "@/components/json-ld";
 import { QuoteFormLoader } from "@/components/quote-form-loader";
 import { TrustStrip } from "@/components/trust-strip";
@@ -20,10 +21,13 @@ import {
   site,
   hubTitle,
 } from "@/config/site";
+import { profileForListing, profilePath } from "@/lib/company-profiles";
 import { hubFaqs, hubIntro, serviceCardBlurb } from "@/lib/content";
+import { getCityCompanies } from "@/lib/listings";
 import {
   faqPageSchema,
   hubBreadcrumbs,
+  hubListingsItemListSchema,
   publisherLocalBusiness,
 } from "@/lib/schema";
 import { shareMeta } from "@/lib/share-meta";
@@ -65,6 +69,18 @@ export default async function CityHubPage({
   const acRepair = getService("ac-repair");
   const questions = hubFaqs(city);
   const intro = hubIntro(city);
+  // Dayton hub only: unique verified companies already listed on Dayton service pages.
+  const hubListings =
+    city.slug === "dayton-oh"
+      ? getCityCompanies(
+          city.slug,
+          services.map((service) => service.slug)
+        )
+      : [];
+  const itemList = hubListingsItemListSchema(city, hubListings, (listing) => {
+    const profile = profileForListing(listing.name);
+    return profile ? profilePath(profile) : null;
+  });
 
   return (
     <article className="relative isolate mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
@@ -77,6 +93,7 @@ export default async function CityHubPage({
           publisherLocalBusiness(city),
           faqPageSchema(questions),
           hubBreadcrumbs(city),
+          ...(itemList ? [itemList] : []),
         ]}
       />
       <Breadcrumbs
@@ -117,6 +134,11 @@ export default async function CityHubPage({
       </div>
 
       <TrustStrip className="mt-10" />
+
+      <HubListingsBlock
+        listings={hubListings}
+        heading={`HVAC companies in ${city.name}`}
+      />
 
       <h2 className="mt-10 font-heading text-xl font-semibold">
         {`Services in ${city.name}`}

@@ -32,3 +32,14 @@ export function getListings(citySlug: string, serviceSlug: string): Listing[] {
     )
     .sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier]);
 }
+
+/** Unique companies listed on any of a city's service pages, in service order, then listing order. */
+export function getCityCompanies(citySlug: string, serviceSlugs: string[]): Listing[] {
+  const seen = new Map<string, Listing>();
+  for (const slug of serviceSlugs) {
+    for (const listing of getListings(citySlug, slug)) {
+      if (!seen.has(listing.name)) seen.set(listing.name, listing);
+    }
+  }
+  return [...seen.values()];
+}

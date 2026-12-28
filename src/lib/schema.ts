@@ -162,3 +162,55 @@ export function listingsItemListSchema(
     })),
   };
 }
+
+/**
+ * ItemList of unique verified companies on a city hub. Links point only to the
+ * company's BBB or Google Business profile (sameAs), or to its internal profile
+ * page on this site (url). Never the company website. Never AggregateRating. Empty: null.
+ */
+export function hubListingsItemListSchema(
+  city: City,
+  listings: Listing[],
+  internalProfileUrl: (listing: Listing) => string | null
+) {
+  if (!listings.length) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: `HVAC companies in ${city.name}, ${city.stateAbbr}`,
+    numberOfItems: listings.length,
+    itemListElement: listings.map((listing, index) => {
+      const profile = listing.bbb_profile || listing.google_profile;
+      const internal = internalProfileUrl(listing);
+      return {
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "HVACBusiness",
+          name: listing.name,
+          telephone: listing.phone,
+          description: listing.blurb,
+          ...(internal ? { url: absoluteUrl(internal) } : {}),
+          ...(profile ? { sameAs: [profile] } : {}),
+          ...(listing.license_id ? { identifier: listing.license_id } : {}),
+        ...(listing.address
+          ? {
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: listing.address.street,
+                addressLocality: listing.address.locality,
+                addressRegion: listing.address.region,
+                postalCode: listing.address.postal_code,
+                addressCountry: "US",
+              },
+            }
+          : {}),
+          areaServed: listing.areas_served.map((area) => ({
+            "@type": "City",
+            name: area,
+          })),
+        },
+      };
+    }),
+  };
+}
