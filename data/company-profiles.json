@@ -8471,5 +8471,1574 @@
       }
     ],
     "checked": "2026-12-17"
+  },
+  {
+    "slug": "go2air-heating-air-conditioning-new-carlisle-oh",
+    "name": "Go2 Air Heating & Air Conditioning",
+    "legal_name": "Go2Air Heating and Air Conditioning",
+    "also_known_as": [
+      "Go2Air Heating and Air Conditioning",
+      "Go2 Air",
+      "Go2Air",
+      "Go2 Air Heating & Air Conditioning New Carlisle",
+      "go2airandheating.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Go2 Air Heating & Air Conditioning, New Carlisle OH: License & Services",
+    "meta_description": "Go2 Air Heating & Air Conditioning, New Carlisle: Ohio HVAC license HV.46716 (Steven H Moore), since 2013, 24/7 emergency HVAC across Huber Heights & Miami Valley.",
+    "headline": "Go2 Air Heating & Air Conditioning: New Carlisle HVAC contractor serving Huber Heights",
+    "base_location": "New Carlisle, OH",
+    "summary": [
+      "Go2 Air Heating & Air Conditioning is a New Carlisle, Ohio heating and cooling contractor that says on its website (go2airandheating.com) it has served homes and businesses in the greater Huber Heights area since 2013. Its site lists AC repair, central air installation and maintenance, heating system repair and maintenance, ventilation service, ductwork, air filter systems, thermostat repair and 24/7 emergency HVAC service across 46 Miami Valley communities, including Huber Heights, New Carlisle, Tipp City, Fairborn, Troy, Springfield, Beavercreek, Dayton and Xenia.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists an active HVAC contractor license, HV.46716, for Steven H Moore, Go2Air Heating and Air Conditioning, 391 Glenapple Dr, New Carlisle 45344, with the current term running from April 27, 2026 through April 26, 2027. Note two public-record differences: the website lists phone number (937) 430-6821 and gives only New Carlisle, OH 45344 without a street address, while the OCILB state roster lists (937) 729-9915 and 391 Glenapple Dr. Go2 Air was not found on the City of Dayton registered HVAC contractor list active as of June 4, 2026."
+    ],
+    "address": {
+      "street": "391 Glenapple Dr",
+      "locality": "New Carlisle",
+      "region": "OH",
+      "postal_code": "45344",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 430-6821",
+      "source": "https://go2airandheating.com/contact.htm"
+    },
+    "website": "https://go2airandheating.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "The contact page lists open 24 hours, 7 days a week, and the site advertises 24/7 emergency HVAC service.",
+        "source": "https://go2airandheating.com/contact.htm"
+      },
+      {
+        "label": "Phone conflict",
+        "value": "The website publishes (937) 430-6821 (powered by 99 Calls). The Ohio OCILB roster lists (937) 729-9915 for Steven H Moore.",
+        "source": "https://go2airandheating.com/contact.htm"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists New Carlisle, OH 45344 without a street address. The Ohio OCILB roster lists 391 Glenapple Dr, New Carlisle, OH 45344.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Founded",
+        "value": "The home page says Go2 Air Heating & Air Conditioning has served the greater Huber Heights area since 2013.",
+        "source": "https://go2airandheating.com/"
+      },
+      {
+        "label": "Pricing & brands",
+        "value": "No service-call fees, tune-up prices or specific equipment brand partnerships are published on the website. Call to ask for an estimate.",
+        "source": "https://go2airandheating.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered HVAC contractor list active as of 6/4/2026 (the latest list the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.46716",
+        "holder": "Steven H Moore, for Go2Air Heating and Air Conditioning (391 Glenapple Dr, New Carlisle)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-04-26",
+        "note": "Current term runs April 27, 2026 to April 26, 2027. Roster lists phone (937) 729-9915.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioning repair and service",
+      "Central air installation, repair and maintenance",
+      "Heating system repair, maintenance and installation",
+      "24/7 emergency HVAC service",
+      "Ventilation service and ductwork",
+      "Air filter systems and thermostat repair"
+    ],
+    "services_source": "https://go2airandheating.com/",
+    "areas_served": [
+      "New Carlisle",
+      "Huber Heights",
+      "Tipp City",
+      "Fairborn",
+      "Troy",
+      "Vandalia",
+      "Beavercreek",
+      "Dayton",
+      "Springfield",
+      "Xenia",
+      "Kettering",
+      "Englewood",
+      "Clayton",
+      "Piqua",
+      "Yellow Springs"
+    ],
+    "areas_source": "https://go2airandheating.com/",
+    "related_links": [
+      {
+        "href": "/huber-heights-oh/ac-repair/",
+        "label": "AC repair in Huber Heights, OH",
+        "why": "Go2 Air's website centers on the greater Huber Heights area"
+      },
+      {
+        "href": "/huber-heights-oh/furnace/",
+        "label": "Furnace repair in Huber Heights, OH",
+        "why": "Go2 Air lists heating system repair and maintenance in Huber Heights"
+      },
+      {
+        "href": "/huber-heights-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Huber Heights, OH",
+        "why": "Go2 Air advertises 24/7 emergency HVAC service"
+      },
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Tipp City borders New Carlisle and is on Go2 Air's cities served list"
+      },
+      {
+        "href": "/fairborn-oh/ac-repair/",
+        "label": "AC repair in Fairborn, OH",
+        "why": "Fairborn is on Go2 Air's published service area list"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Compare other Dayton-area HVAC contractors"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio HVAC license verified",
+        "body": "HV.46716 is an active Ohio HVAC contractor license held by Steven H Moore for Go2Air Heating and Air Conditioning in New Carlisle through April 26, 2027."
+      },
+      {
+        "title": "Two phone numbers across sources",
+        "body": "The company website (built on 99 Calls) displays (937) 430-6821, while the OCILB license roster lists (937) 729-9915."
+      },
+      {
+        "title": "Best fit",
+        "body": "Homeowners in New Carlisle, Huber Heights, Tipp City, Fairborn and northeast Dayton who need a state-licensed local HVAC contractor advertising 24/7 availability. Because pricing and equipment brands are not listed online, ask for a written quote and confirm permit coverage if you live inside Dayton city limits."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to Go2 Air Heating & Air Conditioning. To reach the company directly, call (937) 430-6821."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Go2 Air Heating & Air Conditioning licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists active HVAC contractor license HV.46716 for Steven H Moore, Go2Air Heating and Air Conditioning, New Carlisle, with a term through April 26, 2027."
+      },
+      {
+        "question": "Where is Go2 Air Heating & Air Conditioning located?",
+        "answer": "New Carlisle, Ohio 45344. The Ohio OCILB roster lists 391 Glenapple Dr, New Carlisle, OH 45344."
+      },
+      {
+        "question": "What is Go2 Air Heating & Air Conditioning's phone number?",
+        "answer": "The website publishes (937) 430-6821. The Ohio OCILB state roster lists (937) 729-9915."
+      },
+      {
+        "question": "Does Go2 Air offer 24/7 emergency HVAC service?",
+        "answer": "Yes. The contact page lists open 24 hours, 7 days a week, and the site has a dedicated 24/7 emergency HVAC service page."
+      },
+      {
+        "question": "What areas does Go2 Air serve?",
+        "answer": "Its website lists 46 Miami Valley communities centered on New Carlisle and Huber Heights, including Tipp City, Fairborn, Troy, Vandalia, Beavercreek, Dayton, Springfield, Xenia, Kettering, Englewood and Yellow Springs."
+      },
+      {
+        "question": "Is Go2 Air registered with the City of Dayton?",
+        "answer": "We did not find Go2 Air on the City of Dayton registered HVAC contractor list active as of June 4, 2026. Ask about permits if your home is inside Dayton city limits."
+      },
+      {
+        "question": "Is HVACLists affiliated with Go2 Air Heating & Air Conditioning?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Go2 Air Heating & Air Conditioning home page (since 2013, services, 46 cities served)",
+        "url": "https://go2airandheating.com/"
+      },
+      {
+        "label": "Go2 Air Heating & Air Conditioning: Contact page (24/7 hours, phone 937-430-6821, New Carlisle 45344)",
+        "url": "https://go2airandheating.com/contact.htm"
+      },
+      {
+        "label": "Go2 Air Heating & Air Conditioning: Emergency HVAC Service page",
+        "url": "https://go2airandheating.com/Emergency-HVAC-Service.htm"
+      },
+      {
+        "label": "City of Dayton Registered HVAC Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 46716)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "slug": "rw-heating-cooling-lebanon-oh",
+    "name": "R&W Heating & Cooling",
+    "legal_name": "R & W Heating Inc.",
+    "also_known_as": [
+      "R & W Heating Inc.",
+      "R & W Heating",
+      "R&W Heating & Cooling Lebanon",
+      "rwheatandair.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "R&W Heating & Cooling, Lebanon OH: License, Hours & Trane Services",
+    "meta_description": "R&W Heating & Cooling, Lebanon: Ohio HVAC HV.25959 & plumbing PL.25959, since 1969, Trane dealer, Sat hours & 24/7 emergency service across Warren County & Centerville.",
+    "headline": "R&W Heating & Cooling: Lebanon Trane dealer serving Warren County since 1969",
+    "base_location": "Lebanon, OH",
+    "summary": [
+      "R&W Heating & Cooling (R & W Heating Inc.) is a long-running Lebanon, Ohio heating and cooling contractor at 714 Columbus Ave that says on its website (rwheatandair.com) it has served Warren County and surrounding communities since 1969. A Trane dealer that services all makes and models, R&W installs and repairs residential and commercial air conditioners, heat pumps, gas furnaces, ductless split systems, geothermal systems, boilers, thermostats, humidifiers, air cleaners, UV lights, zoning products and iWave air purification, and also lists water heaters, fireplaces and gas logs, preventive maintenance and extended service agreements.",
+      "The Ohio OCILB roster we downloaded on December 15, 2026 lists dual active contractor licenses for John F Wientge, R & W Heating Inc, 714 Columbus Ave, Lebanon 45036: HVAC license HV.25959 and plumbing license PL.25959, both with terms running from October 1, 2026 through September 30, 2029. The street address and phone number, (513) 932-6912, match exactly between the state roster and the company website. R&W was not found on the City of Dayton registered HVAC contractor list active as of June 4, 2026 (it is based in Warren County and its service-area page highlights Lebanon, Centerville and Liberty Township)."
+    ],
+    "address": {
+      "street": "714 Columbus Ave",
+      "locality": "Lebanon",
+      "region": "OH",
+      "postal_code": "45036",
+      "source": "https://www.rwheatandair.com/contact-us/"
+    },
+    "phone": {
+      "number": "(513) 932-6912",
+      "source": "https://www.rwheatandair.com/contact-us/"
+    },
+    "website": "https://www.rwheatandair.com/",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "Monday through Friday 8:00 AM to 7:00 PM; Saturday 9:00 AM to 5:00 PM; 24/7 emergency service.",
+        "source": "https://www.rwheatandair.com/contact-us/"
+      },
+      {
+        "label": "Phone & address match",
+        "value": "714 Columbus Ave, Lebanon, OH 45036 and (513) 932-6912 match exactly between rwheatandair.com and the Ohio OCILB roster.",
+        "source": "https://www.rwheatandair.com/contact-us/"
+      },
+      {
+        "label": "Brand & equipment",
+        "value": "Trane dealer (air conditioners, heat pumps, gas furnaces, ductless splits, geothermal, boilers, humidifiers, UV lights, zoning); also lists iWave air purification, water heaters, fireplaces and gas logs, and says it services all makes and models.",
+        "source": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "Founded",
+        "value": "Home page states the company has served Warren County and surrounding communities since 1969.",
+        "source": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "Pricing",
+        "value": "No diagnostic fee or flat-rate price list is published online. Call (513) 932-6912 for an estimate.",
+        "source": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found on the City of Dayton registered HVAC contractor list active as of 6/4/2026 (based in Lebanon / Warren County). Ask about permits if your property is inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.25959",
+        "holder": "John F Wientge, for R & W Heating Inc (714 Columbus Ave, Lebanon)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2029-09-30",
+        "note": "Current term runs October 1, 2026 to September 30, 2029. Address and phone match rwheatandair.com.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.25959",
+        "holder": "John F Wientge, for R & W Heating Inc (714 Columbus Ave, Lebanon)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2029-09-30",
+        "note": "Dual state plumbing license covering water heaters and hydronic/boiler work.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Residential and commercial heating and air conditioning installation and replacement (Trane dealer)",
+      "HVAC repair and service on all makes and models",
+      "Preventive maintenance and extended service agreements",
+      "24/7 emergency HVAC service",
+      "Heat pumps, ductless split systems, geothermal systems and boilers",
+      "Indoor air quality (iWave air purification, humidifiers, air cleaners, UV lights, zoning)",
+      "Water heaters, fireplaces and gas logs"
+    ],
+    "services_source": "https://www.rwheatandair.com/",
+    "areas_served": [
+      "Lebanon",
+      "Centerville",
+      "Liberty Township",
+      "Warren County"
+    ],
+    "areas_source": "https://www.rwheatandair.com/service-area/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/ac-repair/",
+        "label": "AC repair in Springboro, OH",
+        "why": "Springboro is in Warren County next to Lebanon"
+      },
+      {
+        "href": "/springboro-oh/furnace/",
+        "label": "Furnace repair in Springboro, OH",
+        "why": "R&W serves Warren County for furnace repair and Trane replacements"
+      },
+      {
+        "href": "/centerville-oh/ac-repair/",
+        "label": "AC repair in Centerville, OH",
+        "why": "Centerville is explicitly listed on R&W's service-area page"
+      },
+      {
+        "href": "/centerville-oh/furnace/",
+        "label": "Furnace repair in Centerville, OH",
+        "why": "Compare furnace contractors serving Centerville"
+      },
+      {
+        "href": "/miamisburg-oh/ac-repair/",
+        "label": "AC repair in Miamisburg, OH",
+        "why": "Nearby south Dayton suburb"
+      },
+      {
+        "href": "/dayton-oh/hvac-installation/",
+        "label": "HVAC installation in Dayton, OH",
+        "why": "Compare Dayton-area HVAC replacement options"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Clean public-record match and dual state licenses",
+        "body": "R & W Heating Inc. holds both active HVAC (HV.25959) and plumbing (PL.25959) state licenses through September 30, 2029, and its Lebanon address and phone match across OCILB and the website."
+      },
+      {
+        "title": "Extended weekday and Saturday hours",
+        "body": "Regular hours run until 7:00 PM on weekdays plus 9:00 AM to 5:00 PM on Saturdays, backed by 24/7 emergency service — broader regular hours than many small local shops."
+      },
+      {
+        "title": "Best fit",
+        "body": "Lebanon, Warren County and Centerville homeowners looking for a long-established Trane dealer that also handles geothermal, boilers, ductless splits, water heaters and gas fireplaces."
+      },
+      {
+        "title": "What this page is not",
+        "body": "HVACLists has not hired this company and does not publish star ratings or review counts. Quote requests from this page go to HVACLists, not to R&W Heating & Cooling. To reach the company directly, call (513) 932-6912."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is R&W Heating & Cooling licensed in Ohio?",
+        "answer": "Yes. The OCILB roster we downloaded on December 15, 2026 lists both HVAC license HV.25959 and plumbing license PL.25959 for John F Wientge, R & W Heating Inc., Lebanon, both active through September 30, 2029."
+      },
+      {
+        "question": "Where is R&W Heating & Cooling located?",
+        "answer": "714 Columbus Ave, Lebanon, OH 45036. That address matches both the company website and the Ohio OCILB license roster."
+      },
+      {
+        "question": "What are R&W Heating & Cooling's hours?",
+        "answer": "Monday through Friday 8:00 AM to 7:00 PM, Saturday 9:00 AM to 5:00 PM, plus 24/7 emergency service."
+      },
+      {
+        "question": "What HVAC brands does R&W Heating & Cooling install and service?",
+        "answer": "R&W Heating & Cooling is a Trane dealer and says on its website that it services all makes and models. It also lists iWave air purification."
+      },
+      {
+        "question": "What areas does R&W Heating & Cooling serve?",
+        "answer": "Its website says it serves Warren County and surrounding communities since 1969, and its service-area page specifically lists Lebanon, Centerville and Liberty Township."
+      },
+      {
+        "question": "Does R&W Heating & Cooling work on boilers, geothermal systems or water heaters?",
+        "answer": "Yes. The website lists boilers, geothermal systems, ductless splits, water heaters, and fireplaces and gas logs, and the company holds both state HVAC (HV.25959) and plumbing (PL.25959) licenses."
+      },
+      {
+        "question": "Is HVACLists affiliated with R&W Heating & Cooling?",
+        "answer": "No. HVACLists is an independent directory. This profile was compiled from public records and the company's own website, and the company did not write or pay for it."
+      }
+    ],
+    "sources": [
+      {
+        "label": "R&W Heating & Cooling home page (since 1969, Trane dealer, services, iWave, water heaters)",
+        "url": "https://www.rwheatandair.com/"
+      },
+      {
+        "label": "R&W Heating & Cooling: Contact Us page (714 Columbus Ave, phone 513-932-6912, hours)",
+        "url": "https://www.rwheatandair.com/contact-us/"
+      },
+      {
+        "label": "R&W Heating & Cooling: Service Area page (Centerville, Lebanon, Liberty Township)",
+        "url": "https://www.rwheatandair.com/service-area/"
+      },
+      {
+        "label": "R&W Heating & Cooling: About Us page",
+        "url": "https://www.rwheatandair.com/about-us/"
+      },
+      {
+        "label": "City of Dayton Registered HVAC Contractors list (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB license lookup (HVAC 25959 & plumbing 25959)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download (generated Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "slug": "cjs-heating-air-dayton-oh",
+    "name": "CJS Heating & Air",
+    "legal_name": "CJS Systems Heating, Cooling, Plumbing & Electrical",
+    "also_known_as": [
+      "CJS Heating, Cooling, Plumbing & Electrical",
+      "CJS Means YES",
+      "CJS Systems",
+      "cjsheatingandair.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "CJS Heating & Air, Dayton OH: License & Services",
+    "meta_description": "CJS Heating & Air (Dayton/Washington Township, since 1994): Ohio HVAC license HV.14996. AC, furnace, IAQ, plumbing and electrical across the Miami Valley.",
+    "headline": "CJS Heating & Air: Dayton HVAC contractor founded in 1994, now multi-trade and partnered with Bassett Services",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "CJS Heating & Air (also operating as CJS Heating, Cooling, Plumbing & Electrical) was founded in Dayton in 1994 and earned BBB accreditation the following year, according to its About page. In 2021 it reorganized as an LLC under the \"CJS Means YES\" brand, and it now operates in partnership with Bassett Services across Dayton, Troy, Springfield, Beavercreek, Columbus and Kokomo, Indiana.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 15, 2026 lists active Ohio HVAC contractor license HV.14996 (James F Bodine Jr) under CJS Systems Heating, Cooling, Plumbing & Electrical in Dayton, plus an active Ohio plumbing license (PL.45005) at its Columbus branch."
+    ],
+    "address": {
+      "street": "755 Congress Park Drive",
+      "locality": "Washington Township",
+      "region": "OH",
+      "postal_code": "45459",
+      "source": "https://cjsheatingandair.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 419-4911",
+      "source": "https://cjsheatingandair.com/"
+    },
+    "website": "https://cjsheatingandair.com/",
+    "facts": [
+      {
+        "label": "Founded",
+        "value": "1994 in Dayton, Ohio; BBB accredited since 1995 (per the company's About page). Became an LLC in 2021 with the \"CJS Means YES\" brand.",
+        "source": "https://cjsheatingandair.com/about-us/"
+      },
+      {
+        "label": "Partnership",
+        "value": "Partnered with Bassett Services for expanded HVAC, plumbing and electrical staffing.",
+        "source": "https://cjsheatingandair.com/about-us/"
+      },
+      {
+        "label": "Local phone numbers",
+        "value": "Dayton: (937) 419-4911; Troy: (937) 795-4127; Springfield: (937) 966-0522; additional 937 line: (937) 709-3260 (plus Columbus 614-398-3309 and Kokomo 765-204-5284).",
+        "source": "https://cjsheatingandair.com/"
+      },
+      {
+        "label": "Other offices",
+        "value": "Troy (1576 North County Road 25A, Troy, OH 45373), Columbus (2218 Dividend Dr., Columbus, OH 43228) and Kokomo, IN (4108 Cartwright Dr., Kokomo, IN 46902).",
+        "source": "https://cjsheatingandair.com/contact/"
+      },
+      {
+        "label": "Address note",
+        "value": "The company website lists 755 Congress Park Drive, Washington Township, OH 45459. The Ohio OCILB state roster lists 873 E Franklin St, Dayton, OH 45459-5617 under CJS Systems Heating, Cooling, Plumbing & Electrical.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Hours",
+        "value": "Specific office hours are not published on the homepage or contact page. Call (937) 419-4911 to confirm scheduling and emergency availability.",
+        "source": "https://cjsheatingandair.com/contact/"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.14996",
+        "holder": "James F Bodine Jr, for CJS Systems Heating, Cooling, Plumbing & Electrical (873 E Franklin St, Dayton)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2027-12-31",
+        "note": "Renewal term runs January 1, 2027 through December 31, 2027. The state roster shows 873 E Franklin St, Dayton, OH 45459, while the website lists 755 Congress Park Drive, Washington Township, OH 45459.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.45005",
+        "holder": "Anthony W Dunaway, for CJS Heating Cooling Plumbing & Electrical (848 Freeway Dr N, Columbus)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-07-19",
+        "note": "Issued under the Columbus branch address (848 Freeway Dr N, Columbus, OH 43229).",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Central air conditioning repair, installation and maintenance",
+      "Furnace repair, installation and maintenance",
+      "Heat pump installation and service",
+      "Seasonal HVAC tune-ups and urgent repairs",
+      "Indoor air quality (IAQ) solutions",
+      "Plumbing (leak repairs, drain cleaning, water heater installation and maintenance)",
+      "Residential and commercial electrical (troubleshooting, repairs, panel upgrades)"
+    ],
+    "services_source": "https://cjsheatingandair.com/",
+    "areas_served": [
+      "Dayton",
+      "Washington Township",
+      "Centerville",
+      "Beavercreek",
+      "Springboro",
+      "Eaton",
+      "Troy",
+      "Springfield",
+      "Columbus"
+    ],
+    "areas_source": "https://cjsheatingandair.com/",
+    "related_links": [
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Dayton is CJS's founding market and primary 937 service area"
+      },
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "Furnace repair, installation and maintenance are core listed services"
+      },
+      {
+        "href": "/dayton-oh/hvac-installation/",
+        "label": "HVAC installation in Dayton, OH",
+        "why": "CJS handles full central AC, furnace and heat pump replacements"
+      },
+      {
+        "href": "/centerville-oh/ac-repair/",
+        "label": "AC repair in Centerville, OH",
+        "why": "The Washington Township office on Congress Park Drive sits in the 45459 Centerville area"
+      },
+      {
+        "href": "/beavercreek-oh/furnace/",
+        "label": "Furnace repair in Beavercreek, OH",
+        "why": "Beavercreek is listed among CJS's primary locations"
+      },
+      {
+        "href": "/troy-oh/furnace/",
+        "label": "Furnace repair in Troy, OH",
+        "why": "CJS operates a Troy office at 1576 North County Road 25A"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio HVAC license verified in Dayton",
+        "body": "The OCILB roster downloaded on December 15, 2026 shows active Ohio HVAC license HV.14996 for James F Bodine Jr under CJS Systems Heating, Cooling, Plumbing & Electrical, with a renewed term through December 31, 2027."
+      },
+      {
+        "title": "Dayton address differs between website and state roster",
+        "body": "cjsheatingandair.com lists 755 Congress Park Drive, Washington Township, OH 45459 (plus a Troy office at 1576 North County Road 25A). The OCILB state roster still shows 873 E Franklin St, Dayton, OH 45459-5617 for HV.14996."
+      },
+      {
+        "title": "Bassett Services partnership and multi-trade footprint",
+        "body": "CJS's About page notes its partnership with Bassett Services and expansion beyond HVAC into plumbing and electrical. The Columbus branch holds active OCILB plumbing license PL.45005."
+      },
+      {
+        "title": "Multiple local 937 numbers",
+        "body": "The site publishes separate 937 numbers for Dayton (937-419-4911), Troy (937-795-4127), Springfield (937-966-0522) and Beavercreek/additional Dayton calls (937-709-3260)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is CJS Heating & Air licensed for HVAC in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 15, 2026 lists active HVAC contractor license HV.14996 for James F Bodine Jr under CJS Systems Heating, Cooling, Plumbing & Electrical in Dayton, with a term through December 31, 2027."
+      },
+      {
+        "question": "Where is CJS Heating & Air located in the Dayton area?",
+        "answer": "Its website lists 755 Congress Park Drive, Washington Township, OH 45459 and a Troy branch at 1576 North County Road 25A, Troy, OH 45373. The Ohio OCILB roster lists 873 E Franklin St, Dayton, OH 45459 for HV.14996."
+      },
+      {
+        "question": "How long has CJS Heating & Air been in business?",
+        "answer": "According to its About page, CJS was founded in Dayton in 1994, earned BBB accreditation in 1995, and reorganized as an LLC in 2021."
+      },
+      {
+        "question": "What services does CJS offer besides heating and air conditioning?",
+        "answer": "In addition to central AC, furnaces, heat pumps and indoor air quality, cjsheatingandair.com lists plumbing (leaks, drain cleaning, water heaters) and residential and commercial electrical work."
+      },
+      {
+        "question": "Is CJS Heating & Air affiliated with Bassett Services?",
+        "answer": "Yes. The company's About page states that CJS is partnered with Bassett Services to provide expanded HVAC, plumbing and electrical coverage."
+      },
+      {
+        "question": "What is the phone number for CJS Heating & Air in Dayton?",
+        "answer": "The Dayton phone number published on cjsheatingandair.com is (937) 419-4911, with regional lines for Troy (937) 795-4127 and Springfield (937) 966-0522."
+      },
+      {
+        "question": "What cities around Dayton does CJS serve?",
+        "answer": "The homepage and About page list Dayton, Eaton, Beavercreek, Troy, Springfield and Springboro in the Miami Valley, plus Columbus and Kokomo, Indiana."
+      },
+      {
+        "question": "Is HVACLists affiliated with CJS Heating & Air?",
+        "answer": "No. This is an independent profile built from public records and the company's own website. Submitting the quote form on this page sends your request to HVACLists to connect you with local Dayton-area HVAC contractors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CJS Heating & Air homepage (locations, local phone numbers, HVAC/IAQ/plumbing/electrical services)",
+        "url": "https://cjsheatingandair.com/"
+      },
+      {
+        "label": "CJS About Us page (founded 1994, BBB since 1995, 2021 LLC, Bassett Services partnership, office addresses)",
+        "url": "https://cjsheatingandair.com/about-us/"
+      },
+      {
+        "label": "CJS Contact page (Washington Township, Troy, Columbus and Kokomo addresses)",
+        "url": "https://cjsheatingandair.com/contact/"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.14996 and PL.45005, downloaded Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "eds-heating-cooling-plumbing-electric-tipp-city-oh",
+    "name": "Ed's Heating Cooling Plumbing Electric",
+    "legal_name": "Ed's HVAC Plumbing & Electric",
+    "also_known_as": [
+      "Ed's Heating and Cooling",
+      "Ed's HVAC Plumbing & Electric",
+      "Ed Boerman Heating and Cooling, Inc.",
+      "edsheatingandcooling.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Ed's Heating & Cooling, Tipp City OH: License & Services",
+    "meta_description": "Ed's Heating Cooling Plumbing Electric (Tipp City & Dayton, since 1986): Ohio licenses HV.47383 and PL.47100. Furnaces, AC, mini-splits, heat pumps and emergency HVAC.",
+    "headline": "Ed's Heating Cooling Plumbing Electric: Tipp City and Dayton HVAC contractor since 1986",
+    "base_location": "Tipp City, OH",
+    "summary": [
+      "Ed's Heating Cooling Plumbing Electric is a Miami Valley home-services contractor that says it has served Tipp City and Dayton since 1986. Its Contact page lists two local offices: its Tipp City headquarters at 4025 Gibson Drive and a Dayton-area office at 7905 Schatz Point Drive, Suite 100, both reached through (937) 667-6713.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 15, 2026 lists active Ohio HVAC contractor license HV.47383 (Jerome L Hirt II) under Ed's HVAC Plumbing & Electric at 4025 Gibson Dr, Tipp City, plus active Ohio plumbing license PL.47100 (Michael J Bratton) at the exact same address and phone number under Ed Boerman Heating and Cooling, Inc."
+    ],
+    "address": {
+      "street": "4025 Gibson Dr.",
+      "locality": "Tipp City",
+      "region": "OH",
+      "postal_code": "45371",
+      "source": "https://www.edsheatingandcooling.com/contact/"
+    },
+    "phone": {
+      "number": "(937) 667-6713",
+      "source": "https://www.edsheatingandcooling.com/contact/"
+    },
+    "website": "https://www.edsheatingandcooling.com/",
+    "facts": [
+      {
+        "label": "In business since",
+        "value": "1986, serving Tipp City, Dayton and surrounding areas (per the company website).",
+        "source": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Second office",
+        "value": "7905 Schatz Point Dr., Suite 100, Dayton, OH 45459 (south Dayton / Centerville area).",
+        "source": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Availability",
+        "value": "The contact page prints \"Call Anytime\" next to (937) 667-6713, and the homepage advertises emergency HVAC fixes. Specific showroom hours are not listed.",
+        "source": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Email",
+        "value": "customercare@edsheatingandcooling.com.",
+        "source": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Staffing & screening",
+        "value": "The homepage states technicians are professionally trained, licensed and insured, and background checked.",
+        "source": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Financing",
+        "value": "Homepage advertises special financing with up to 60 equal monthly payments on qualifying purchases.",
+        "source": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Equipment brand",
+        "value": "Listed as a Bryant dealer at 4025 Gibson Dr, Tipp City, OH, and repairs all makes and models per the homepage.",
+        "source": "https://www.bryant.com/en/us/dealers/oh/tipp-city/4025-gibson-dr-bry-79086-loc"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.47383",
+        "holder": "Jerome L Hirt II, for Ed's HVAC Plumbing & Electric (4025 Gibson Dr, Tipp City)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-04-01",
+        "note": "Current term started April 2, 2025. Address matches the Tipp City location on edsheatingandcooling.com.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.47100",
+        "holder": "Michael J Bratton, for Ed Boerman Heating and Cooling, Inc. (4025 Gibson Dr, Tipp City)",
+        "status": "Active (OCILB roster, Dec 15, 2026)",
+        "expires": "2028-05-09",
+        "note": "Current term started May 10, 2025. Listed under the legacy corporate name Ed Boerman Heating and Cooling, Inc. at the same 4025 Gibson Dr address and (937) 667-6713 phone number.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioner repair and installation",
+      "Furnace repair and installation",
+      "Heat pump service and installation",
+      "Ductless mini-split systems",
+      "Emergency HVAC repairs (all makes and models)",
+      "Preventative HVAC maintenance",
+      "Residential and office HVAC service",
+      "Plumbing and electrical services (multi-trade contractor)"
+    ],
+    "services_source": "https://www.edsheatingandcooling.com/",
+    "areas_served": [
+      "Tipp City",
+      "Dayton",
+      "Centerville",
+      "Miami County",
+      "Montgomery County"
+    ],
+    "areas_source": "https://www.edsheatingandcooling.com/contact/",
+    "related_links": [
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Ed's main office is at 4025 Gibson Dr in Tipp City"
+      },
+      {
+        "href": "/tipp-city-oh/furnace/",
+        "label": "Furnace repair in Tipp City, OH",
+        "why": "Furnace repair and installation are core listed services in Tipp City"
+      },
+      {
+        "href": "/tipp-city-oh/hvac-installation/",
+        "label": "HVAC installation in Tipp City, OH",
+        "why": "Ed's installs furnaces, air conditioners, heat pumps and mini-splits"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "Dayton is a primary service market with a dedicated Dayton office"
+      },
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "Compare Dayton-area furnace repair options"
+      },
+      {
+        "href": "/centerville-oh/hvac-installation/",
+        "label": "HVAC installation in Centerville, OH",
+        "why": "The Dayton office on Schatz Point Drive is in the 45459 Centerville area"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Active Ohio HVAC and plumbing licenses at 4025 Gibson Dr",
+        "body": "The OCILB roster downloaded on December 15, 2026 verifies HV.47383 (Jerome L Hirt II, Ed's HVAC Plumbing & Electric, through April 1, 2028) and PL.47100 (Michael J Bratton, Ed Boerman Heating and Cooling, Inc., through May 9, 2028) both at 4025 Gibson Dr, Tipp City."
+      },
+      {
+        "title": "Two Miami Valley locations",
+        "body": "The contact page lists both the Tipp City headquarters (4025 Gibson Dr., Tipp City, OH 45371) and a south Dayton/Centerville office (7905 Schatz Point Dr., Suite 100, Dayton, OH 45459), giving coverage on both the north and south sides of Dayton."
+      },
+      {
+        "title": "Works on all makes and models plus Bryant dealership",
+        "body": "The homepage states Ed's repairs HVAC equipment regardless of model, including mini-splits and heat pumps, and Bryant's dealer directory lists the 4025 Gibson Dr location."
+      },
+      {
+        "title": "Minor ZIP code typo in site footer",
+        "body": "The footer on the contact page prints Tipp City's ZIP as 453712, while the contact card heading above it and the OCILB state roster correctly list 45371."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Ed's Heating Cooling Plumbing Electric licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 15, 2026 lists active HVAC contractor license HV.47383 (Jerome L Hirt II, Ed's HVAC Plumbing & Electric, through April 1, 2028) and active plumbing license PL.47100 (Michael J Bratton, Ed Boerman Heating and Cooling, Inc., through May 9, 2028) at 4025 Gibson Dr, Tipp City."
+      },
+      {
+        "question": "Where is Ed's Heating Cooling Plumbing Electric located?",
+        "answer": "Its contact page lists two locations: 4025 Gibson Dr., Tipp City, OH 45371, and 7905 Schatz Point Dr., Suite 100, Dayton, OH 45459."
+      },
+      {
+        "question": "How long has Ed's Heating Cooling Plumbing Electric been in business?",
+        "answer": "According to edsheatingandcooling.com, the company has provided HVAC services in Dayton and Tipp City since 1986."
+      },
+      {
+        "question": "What HVAC systems does Ed's work on?",
+        "answer": "Its homepage lists air conditioners, furnaces, heat pumps and mini-split systems, and notes that it takes on repairs regardless of the model."
+      },
+      {
+        "question": "Does Ed's offer emergency HVAC repair?",
+        "answer": "Yes. The homepage states Ed's handles emergency fixes as well as preventative maintenance and new installations, and the contact page prints \"Call Anytime\" next to (937) 667-6713."
+      },
+      {
+        "question": "Does Ed's offer financing for new HVAC systems?",
+        "answer": "Yes. The homepage advertises special financing with up to 60 equal monthly payments on qualifying purchases."
+      },
+      {
+        "question": "What is Ed's Heating Cooling Plumbing Electric's phone number and email?",
+        "answer": "The published phone number for both Tipp City and Dayton offices is (937) 667-6713, and the customer care email is customercare@edsheatingandcooling.com."
+      },
+      {
+        "question": "Is HVACLists affiliated with Ed's Heating Cooling Plumbing Electric?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. Submitting the quote form on this page routes through HVACLists to match you with local HVAC contractors."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ed's Heating Cooling Plumbing Electric homepage (since 1986, HVAC services, mini-splits, financing, screening)",
+        "url": "https://www.edsheatingandcooling.com/"
+      },
+      {
+        "label": "Ed's Contact page (Tipp City & Dayton addresses, phone, email, Call Anytime)",
+        "url": "https://www.edsheatingandcooling.com/contact/"
+      },
+      {
+        "label": "Bryant dealer directory listing (4025 Gibson Dr, Tipp City, OH)",
+        "url": "https://www.bryant.com/en/us/dealers/oh/tipp-city/4025-gibson-dr-bry-79086-loc"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.47383 and PL.47100, downloaded Dec 15, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "checked": "2026-12-24"
+  },
+  {
+    "slug": "subzero-heating-air-conditioning-pleasant-hill-oh",
+    "name": "SubZero Heating and Air Conditioning",
+    "legal_name": "SubZero Heating and Air Conditioning, LLC",
+    "also_known_as": [
+      "SubZero HVAC",
+      "SubZero Heating & Air Conditioning",
+      "sub0hvac.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "SubZero Heating & AC, Pleasant Hill OH: License",
+    "meta_description": "SubZero Heating and Air Conditioning in Pleasant Hill, OH: active Ohio HVAC license HV.48228, Dayton registration, hours and maintenance plans.",
+    "headline": "SubZero Heating and Air Conditioning: Pleasant Hill residential and commercial HVAC with four maintenance plans",
+    "base_location": "Pleasant Hill, OH",
+    "summary": [
+      "SubZero Heating and Air Conditioning is a family-owned HVAC business at 605 E High St. in Pleasant Hill, Ohio. Its website says it has worked in Pleasant Hill and surrounding areas for over a decade, installing, repairing and maintaining heating and cooling systems for homes and businesses, with an emphasis on indoor air quality.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 29, 2026 lists active HVAC contractor license HV.48228, held by Jack A Barhorst for SubZero Heating and Air Conditioning, LLC, through April 4, 2028. The City of Dayton list active as of 6/4/2026 also shows heating contractor registration 010531 at the same address."
+    ],
+    "address": {
+      "street": "605 E High St.",
+      "locality": "Pleasant Hill",
+      "region": "OH",
+      "postal_code": "45359",
+      "source": "https://www.sub0hvac.com/contact-us"
+    },
+    "phone": {
+      "number": "(937) 632-4061",
+      "source": "https://www.sub0hvac.com/"
+    },
+    "website": "https://www.sub0hvac.com/",
+    "facts": [
+      {
+        "label": "Ownership",
+        "value": "Family-owned and operated business in Pleasant Hill, Ohio, with over a decade of local experience per its website.",
+        "source": "https://www.sub0hvac.com/about-subzero-heating-and-air-conditioning"
+      },
+      {
+        "label": "History",
+        "value": "BBB lists the business as started in 2013.",
+        "source": "https://www.bbb.org/us/oh/pleasant-hill/profile/air-conditioning-repair/subzero-heating-and-air-conditioning-llc-0322-49033"
+      },
+      {
+        "label": "Hours",
+        "value": "Monday through Friday, 8 AM to 4 PM, plus 24/7 emergency services.",
+        "source": "https://www.sub0hvac.com/contact-us"
+      },
+      {
+        "label": "Phone note",
+        "value": "The website and the City of Dayton list show (937) 632-4061. The Ohio OCILB roster lists (937) 269-8521.",
+        "source": "https://www.sub0hvac.com/"
+      },
+      {
+        "label": "Credentials claimed",
+        "value": "The About page says the company is fully insured and licensed.",
+        "source": "https://www.sub0hvac.com/about-subzero-heating-and-air-conditioning"
+      },
+      {
+        "label": "Maintenance plans",
+        "value": "Monthly HERO maintenance plans are listed from $11.99 for one single-zone ductless system to $49.99 for the Zero plan (posted prices as of December 29, 2026).",
+        "source": "https://www.sub0hvac.com/residential-hvac-maintenance-plans"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.48228",
+        "holder": "Jack A Barhorst, for SubZero Heating and Air Conditioning, LLC (605 E High St, Pleasant Hill)",
+        "status": "Active (OCILB roster, Dec 29, 2026)",
+        "expires": "2028-04-04",
+        "note": "Current term started April 5, 2025. The roster address matches the website; the roster phone, (937) 269-8521, differs from the website phone.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered heating contractor",
+        "number": "010531",
+        "holder": "Subzero Heating & Air Conditioning LLC, 605 East High St",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "note": "The city list shows phone (937) 632-4061 and prints the city line as Pleasant, OH 45359. The state roster and website identify the location as Pleasant Hill.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Residential diagnosis and repair of furnaces, air conditioners, heat pumps, air handlers, mini splits and ventilation systems",
+      "Residential HVAC installation and replacement",
+      "New construction HVAC installation",
+      "Residential HVAC maintenance plans",
+      "Commercial HVAC installation, repair, replacement and maintenance",
+      "Indoor air quality products, including air purifiers, humidifiers, dehumidifiers and UV lamps",
+      "24/7 emergency HVAC repairs"
+    ],
+    "services_source": "https://www.sub0hvac.com/services",
+    "areas_served": [
+      "Pleasant Hill",
+      "Casstown",
+      "West Milton"
+    ],
+    "areas_source": "https://www.sub0hvac.com/service-area",
+    "related_links": [
+      {
+        "href": "/troy-oh/furnace/",
+        "label": "Furnace repair in Troy, OH",
+        "why": "Troy is a nearby Miami County city; SubZero does not name it on its service-area page, so confirm coverage with the company"
+      },
+      {
+        "href": "/troy-oh/hvac-installation/",
+        "label": "HVAC installation in Troy, OH",
+        "why": "SubZero installs and replaces residential and commercial HVAC systems; confirm whether it serves this area"
+      },
+      {
+        "href": "/troy-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Troy, OH",
+        "why": "SubZero advertises 24/7 emergency services"
+      },
+      {
+        "href": "/tipp-city-oh/ac-repair/",
+        "label": "AC repair in Tipp City, OH",
+        "why": "Another nearby Miami County city page for comparing AC repair options"
+      }
+    ],
+    "notes": [
+      {
+        "title": "State license and Dayton registration",
+        "body": "The December 29, 2026 OCILB roster shows active HVAC license HV.48228 for Jack A Barhorst under SubZero Heating and Air Conditioning, LLC. The City of Dayton heating contractor list shows 010531 under Subzero Heating & Air Conditioning LLC. Both records use 605 E High Street."
+      },
+      {
+        "title": "Two phone numbers in public records",
+        "body": "The company website and City of Dayton list use (937) 632-4061. The state roster lists (937) 269-8521. This profile uses the number on the company's website."
+      },
+      {
+        "title": "Published maintenance plan details",
+        "body": "As posted on December 29, 2026: Essential is $19.99 per month with priority service, a $99 diagnostic and tune-ups twice a year; Comfort is $29.99 per month and includes a half-price diagnostic, a one-year repair warranty and twice-yearly filter changes; Zero is $49.99 per month with $0 diagnostic and $0 repair costs; Ductless is $11.99 per month for one single-zone system, plus $4 per month for each additional indoor unit. The page says coverage may require inspection for systems SubZero did not install."
+      },
+      {
+        "title": "Different companies share the name",
+        "body": "The Ohio roster has a separate SubZero Heating & Air Conditioning LLC record in Columbus (HV.45571). This profile covers only the Pleasant Hill company."
+      },
+      {
+        "title": "Equipment listed by the company",
+        "body": "The products page lists gas furnaces, oil furnaces, heat pumps, boilers, geothermal heat pumps, central air conditioners, ductless AC units and evaporative air coolers, along with air purifiers, humidifiers, dehumidifiers, ventilators and UV lamps."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is SubZero Heating and Air Conditioning licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 29, 2026 lists active HVAC contractor license HV.48228, held by Jack A Barhorst for SubZero Heating and Air Conditioning, LLC, through April 4, 2028."
+      },
+      {
+        "question": "Is SubZero registered with the City of Dayton?",
+        "answer": "Yes. The City of Dayton heating contractor list active as of 6/4/2026 shows registration 010531 for Subzero Heating & Air Conditioning LLC at 605 East High St."
+      },
+      {
+        "question": "Where is SubZero located?",
+        "answer": "Its contact page lists 605 E High St., Pleasant Hill, OH 45359, matching the state license roster."
+      },
+      {
+        "question": "What phone number does SubZero use?",
+        "answer": "Its website publishes (937) 632-4061. The Ohio OCILB roster lists (937) 269-8521."
+      },
+      {
+        "question": "What are SubZero's hours?",
+        "answer": "The contact page lists Monday through Friday, 8 AM to 4 PM, and 24/7 emergency services."
+      },
+      {
+        "question": "What areas does SubZero serve?",
+        "answer": "Its service-area page names Casstown and West Milton in addition to its Pleasant Hill base, and describes serving Western Ohio. It asks customers in other areas to call."
+      },
+      {
+        "question": "Does SubZero offer maintenance plans?",
+        "answer": "Yes. Its website lists Essential, Comfort, Zero and Ductless monthly plans, along with a limited first-time customer tune-up offer."
+      },
+      {
+        "question": "Does SubZero work on commercial buildings?",
+        "answer": "Yes. It lists commercial installation, diagnostics, repairs, replacements and maintenance for small businesses and larger commercial properties."
+      },
+      {
+        "question": "Does SubZero repair systems from different manufacturers?",
+        "answer": "Its residential repair page says it repairs furnaces, air conditioners, heat pumps, air handlers, mini splits and ventilation systems of all makes and models."
+      },
+      {
+        "question": "Is HVACLists affiliated with SubZero Heating and Air Conditioning?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through HVACLists to connect you with local HVAC companies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SubZero homepage",
+        "url": "https://www.sub0hvac.com/"
+      },
+      {
+        "label": "SubZero About page (family ownership, licensed and insured)",
+        "url": "https://www.sub0hvac.com/about-subzero-heating-and-air-conditioning"
+      },
+      {
+        "label": "SubZero contact page (address, hours, emergency service)",
+        "url": "https://www.sub0hvac.com/contact-us"
+      },
+      {
+        "label": "SubZero services page",
+        "url": "https://www.sub0hvac.com/services"
+      },
+      {
+        "label": "SubZero residential diagnosis and repair page",
+        "url": "https://www.sub0hvac.com/residential-diagnose-and-repair"
+      },
+      {
+        "label": "SubZero commercial HVAC page",
+        "url": "https://www.sub0hvac.com/commercial-hvac"
+      },
+      {
+        "label": "SubZero products page",
+        "url": "https://www.sub0hvac.com/products"
+      },
+      {
+        "label": "SubZero maintenance plans page",
+        "url": "https://www.sub0hvac.com/residential-hvac-maintenance-plans"
+      },
+      {
+        "label": "SubZero service area page",
+        "url": "https://www.sub0hvac.com/service-area"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.48228, downloaded Dec 29, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "City of Dayton registered heating contractors (010531, active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "BBB profile for SubZero Heating and Air Conditioning, LLC",
+        "url": "https://www.bbb.org/us/oh/pleasant-hill/profile/air-conditioning-repair/subzero-heating-and-air-conditioning-llc-0322-49033"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "design-heating-and-cooling-west-milton-oh",
+    "name": "Design Heating and Cooling",
+    "legal_name": "Design Heating and Cooling LLC",
+    "also_known_as": [
+      "Design Heating and Cooling LLC",
+      "designheatingandcooling.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Design Heating and Cooling, West Milton OH: License",
+    "meta_description": "Design Heating and Cooling LLC in West Milton, OH: active Ohio HVAC license HV.45451, address, phone, service area and 24/7 emergency repairs.",
+    "headline": "Design Heating and Cooling: West Milton family-owned HVAC since 2013, serving a wide area of western Ohio",
+    "base_location": "West Milton, OH",
+    "summary": [
+      "Design Heating and Cooling LLC is a family-owned heating, cooling and ventilation company at 1055 S Miami St in West Milton, Ohio. Its About page says Chad Hergenrather started the business in 2013 in Milton, Ohio. The company works with Tempstar and advertises 24/7 emergency heating and cooling repairs.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 29, 2026 lists active HVAC contractor license HV.45451, held by Chad A Hergenrather for Design Heating and Cooling LLC, through October 3, 2028. The phone number and owner match the company's website."
+    ],
+    "address": {
+      "street": "1055 S Miami St",
+      "locality": "West Milton",
+      "region": "OH",
+      "postal_code": "45383",
+      "source": "https://designheatingandcooling.com/"
+    },
+    "phone": {
+      "number": "(937) 760-0995",
+      "source": "https://designheatingandcooling.com/"
+    },
+    "website": "https://designheatingandcooling.com/",
+    "facts": [
+      {
+        "label": "History",
+        "value": "Chad Hergenrather started Design Heating and Cooling in 2013, according to the About page. BBB lists the business start date as March 1, 2013.",
+        "source": "https://designheatingandcooling.com/about-us/"
+      },
+      {
+        "label": "Brands",
+        "value": "The About page describes a co-op with Tempstar. The heating and cooling pages say the company installs Tempstar heating units and air conditioners.",
+        "source": "https://designheatingandcooling.com/about-us/"
+      },
+      {
+        "label": "Hours",
+        "value": "The website advertises 24/7 availability and 24/7 emergency heating and cooling repair. Separate office hours are not printed.",
+        "source": "https://designheatingandcooling.com/heating/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website and BBB list 1055 S Miami St, West Milton, OH 45383. The Ohio OCILB roster lists 202 S Main St, West Milton, OH 45383.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Credentials claimed",
+        "value": "The About page says its technicians are licensed in Ohio and describes over fifty combined years of HVAC experience on the homepage.",
+        "source": "https://designheatingandcooling.com/about-us/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found under this name on the City of Dayton registered heating or HVAC contractor lists active as of 6/4/2026 (the latest lists the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.45451",
+        "holder": "Chad A Hergenrather, for Design Heating and Cooling LLC (202 S Main St, West Milton)",
+        "status": "Active (OCILB roster, Dec 29, 2026)",
+        "expires": "2028-10-03",
+        "note": "Current term started October 4, 2025. The roster phone matches the website. The roster address differs from the address on the website and BBB.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Furnace and heat pump repair for residential and commercial customers",
+      "Heating system and heat pump installation",
+      "Annual heating system maintenance",
+      "Air conditioner repair, maintenance and installation",
+      "Kitchen, bathroom and ceiling exhaust fan installation",
+      "24/7 emergency heating and cooling repair"
+    ],
+    "services_source": "https://designheatingandcooling.com/",
+    "areas_served": [
+      "West Milton",
+      "Bellefontaine",
+      "Celina",
+      "Connersville",
+      "Dayton",
+      "Eaton",
+      "Greenville",
+      "Hamilton",
+      "Lebanon",
+      "London",
+      "Marysville",
+      "Miamisburg",
+      "Middletown",
+      "Oxford",
+      "Piqua",
+      "Richmond",
+      "Sidney",
+      "Springfield",
+      "Troy",
+      "Urbana",
+      "Wapakoneta",
+      "Xenia"
+    ],
+    "areas_source": "https://designheatingandcooling.com/",
+    "related_links": [
+      {
+        "href": "/troy-oh/furnace/",
+        "label": "Furnace repair in Troy, OH",
+        "why": "Troy is on the company's service-area list"
+      },
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "The website names Dayton and lists furnace repair and installation"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "The company repairs and maintains air conditioners and names Dayton as a service area"
+      },
+      {
+        "href": "/miamisburg-oh/hvac-installation/",
+        "label": "HVAC installation in Miamisburg, OH",
+        "why": "Miamisburg is on the service-area list, and the company installs Tempstar systems"
+      },
+      {
+        "href": "/xenia-oh/furnace/",
+        "label": "Furnace repair in Xenia, OH",
+        "why": "Xenia is on the company's service-area list"
+      },
+      {
+        "href": "/springfield-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Springfield, OH",
+        "why": "Springfield is on the service-area list, and the company advertises 24/7 emergency repairs"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License verified with the state and BBB",
+        "body": "The December 29, 2026 OCILB roster shows active HVAC license HV.45451 for Chad A Hergenrather under Design Heating and Cooling LLC. BBB also records HV.45451 for this business."
+      },
+      {
+        "title": "Website and state roster give different West Milton addresses",
+        "body": "The website and BBB use 1055 S Miami St, West Milton, OH 45383. The OCILB roster uses 202 S Main St, West Milton, OH 45383. All three share the phone (937) 760-0995; BBB also lists an additional phone number, (937) 409-8580. This profile uses the website address."
+      },
+      {
+        "title": "What happens during an installation",
+        "body": "The heating and cooling pages describe the same installation process: assess the current system, determine energy savings and air quality needs, size the equipment, present options for the customer's budget, install the system, and explain efficiency, sound, temperature control and monthly costs."
+      },
+      {
+        "title": "Warning signs the company lists",
+        "body": "For furnaces, the site mentions constant cycling, a yellow burner flame, excess moisture, rising utility bills, water around the unit and cold spots. For air conditioners, it mentions a house that will not stay cool, unusual noises, strange odors, pooling water and complete failure."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Design Heating and Cooling licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 29, 2026 lists active HVAC contractor license HV.45451, held by Chad A Hergenrather for Design Heating and Cooling LLC, through October 3, 2028."
+      },
+      {
+        "question": "Where is Design Heating and Cooling located?",
+        "answer": "Its website lists 1055 S Miami St, West Milton, OH 45383. The Ohio OCILB roster lists 202 S Main St, West Milton, OH 45383."
+      },
+      {
+        "question": "What is Design Heating and Cooling's phone number?",
+        "answer": "Its website and the state roster both list (937) 760-0995."
+      },
+      {
+        "question": "Who owns Design Heating and Cooling, and when did it start?",
+        "answer": "The About page says Chad Hergenrather started the family-owned business in 2013. BBB lists him as owner and gives March 1, 2013 as the start date."
+      },
+      {
+        "question": "Does Design Heating and Cooling offer emergency service?",
+        "answer": "Yes. Its heating and ventilation pages say it offers 24/7 emergency heating and cooling repair services in its service area."
+      },
+      {
+        "question": "Which cities does Design Heating and Cooling serve?",
+        "answer": "Its website lists 21 communities, including Dayton, Troy, Piqua, Springfield, Xenia, Miamisburg, Eaton and Greenville, as well as Connersville and Richmond."
+      },
+      {
+        "question": "What brand does Design Heating and Cooling install?",
+        "answer": "The company says it has a co-op with Tempstar and installs Tempstar heating units and air conditioners."
+      },
+      {
+        "question": "Does Design Heating and Cooling install exhaust fans?",
+        "answer": "Yes. Its ventilation page describes ceiling, kitchen and bathroom exhaust fans."
+      },
+      {
+        "question": "Does Design Heating and Cooling serve businesses?",
+        "answer": "Yes. Its heating and cooling pages say its service department works with residential and commercial customers."
+      },
+      {
+        "question": "Is HVACLists affiliated with Design Heating and Cooling?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through HVACLists to connect you with local HVAC companies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Design Heating and Cooling homepage (address, phone, service area)",
+        "url": "https://designheatingandcooling.com/"
+      },
+      {
+        "label": "Design Heating and Cooling About page (2013 start, owner, Tempstar)",
+        "url": "https://designheatingandcooling.com/about-us/"
+      },
+      {
+        "label": "Design Heating and Cooling heating page",
+        "url": "https://designheatingandcooling.com/heating/"
+      },
+      {
+        "label": "Design Heating and Cooling cooling page",
+        "url": "https://designheatingandcooling.com/cooling/"
+      },
+      {
+        "label": "Design Heating and Cooling ventilation page",
+        "url": "https://designheatingandcooling.com/vent/"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.45451, downloaded Dec 29, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "BBB profile for Design Heating and Cooling, LLC",
+        "url": "https://www.bbb.org/us/oh/west-milton/profile/heating-and-air-conditioning/design-heating-and-cooling-llc-0322-33152"
+      },
+      {
+        "label": "City of Dayton registered heating contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton registered HVAC contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "delong-air-springfield-oh",
+    "name": "DeLong Air Inc.",
+    "legal_name": "DeLong Air Inc.",
+    "also_known_as": [
+      "DeLong Air",
+      "Delong Air Inc",
+      "delongair.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "DeLong Air, Springfield OH: HVAC License & Services",
+    "meta_description": "DeLong Air Inc. in Springfield, OH: active Ohio HVAC license HV.51735, address, phone, office hours, and HVAC and electrical services in three counties.",
+    "headline": "DeLong Air: Springfield family-owned heating, cooling and electrical company for more than 35 years",
+    "base_location": "Springfield, OH",
+    "summary": [
+      "DeLong Air Inc. is a family-owned heating, cooling and electrical company at 25 Snyder St., Suite 200, in Springfield, Ohio. Its website says it has served homeowners in Clark, Greene and Champaign counties for more than 35 years and describes itself as a Tempstar Elite Dealer and Mitsubishi Electric ductless installer.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 29, 2026 lists active HVAC contractor license HV.51735, held by Patrick V Riley for DeLong Air Inc., through May 26, 2027. The company's website prints License # 51735, and its phone number matches the state roster."
+    ],
+    "address": {
+      "street": "25 Snyder St., Suite 200",
+      "locality": "Springfield",
+      "region": "OH",
+      "postal_code": "45504",
+      "source": "https://www.delongair.com/"
+    },
+    "phone": {
+      "number": "(937) 323-2300",
+      "source": "https://www.delongair.com/"
+    },
+    "website": "https://www.delongair.com/",
+    "facts": [
+      {
+        "label": "History",
+        "value": "The website says DeLong Air has been family-owned and operated for more than 35 years.",
+        "source": "https://www.delongair.com/"
+      },
+      {
+        "label": "Hours",
+        "value": "Office hours are Monday through Friday, 7:00 AM to 4:00 PM.",
+        "source": "https://www.delongair.com/"
+      },
+      {
+        "label": "Emergency service",
+        "value": "The homepage says emergency service is available after 4 PM and on weekends for loss of heat, loss of cooling or an electrical hazard. The contact page says emergency service after 5 PM and on weekends.",
+        "source": "https://www.delongair.com/contact"
+      },
+      {
+        "label": "Brands",
+        "value": "Tempstar Elite Dealer and Mitsubishi Electric ductless installer, per the company website.",
+        "source": "https://www.delongair.com/"
+      },
+      {
+        "label": "Estimates & financing",
+        "value": "The company offers free estimates for air conditioner replacement, furnace replacement and new system installations. It advertises 12-month financing with approved credit.",
+        "source": "https://www.delongair.com/service-areas"
+      },
+      {
+        "label": "Maintenance plan",
+        "value": "The Smart Homeowners Club gives members pre-season inspection of heating and cooling equipment, priority scheduling and discounts on labor and parts.",
+        "source": "https://www.delongair.com/"
+      },
+      {
+        "label": "Address note",
+        "value": "The website lists 25 Snyder St., Suite 200, Springfield, OH 45504. The Ohio OCILB roster lists 1650 Commerce Rd, Springfield, OH 45504.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found under this name on the City of Dayton registered heating or HVAC contractor lists active as of 6/4/2026 (the latest lists the city posts).",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.51735",
+        "holder": "Patrick V Riley, for DeLong Air Inc. (1650 Commerce Rd, Springfield)",
+        "status": "Active (OCILB roster, Dec 29, 2026)",
+        "expires": "2027-05-26",
+        "note": "Current term started May 26, 2026. The company's website prints License # 51735, matching this record. Separate OCILB license HV.21356 is listed under TD Air LLC with the same phone number; it is not listed under the DeLong Air name.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioner repair, installation and replacement",
+      "Gas furnace repair and installation",
+      "Heat pump services",
+      "Geothermal heating and cooling",
+      "Ductless mini-split systems",
+      "Smart thermostat installation",
+      "HVAC filters and accessories",
+      "Electrical services",
+      "Emergency HVAC repair",
+      "Smart Homeowners Club maintenance"
+    ],
+    "services_source": "https://www.delongair.com/",
+    "areas_served": [
+      "Springfield",
+      "Enon",
+      "Medway",
+      "New Carlisle",
+      "Donnelsville",
+      "North Hampton",
+      "South Charleston",
+      "South Vienna",
+      "Tremont City",
+      "Fairborn",
+      "Yellow Springs",
+      "Clifton",
+      "Cedarville",
+      "Wilberforce",
+      "Urbana",
+      "Westville",
+      "Christiansburg"
+    ],
+    "areas_source": "https://www.delongair.com/service-areas",
+    "related_links": [
+      {
+        "href": "/springfield-oh/furnace/",
+        "label": "Furnace repair in Springfield, OH",
+        "why": "DeLong Air is based in Springfield and repairs and installs gas furnaces"
+      },
+      {
+        "href": "/springfield-oh/ac-repair/",
+        "label": "AC repair in Springfield, OH",
+        "why": "The company repairs central air conditioners, heat pumps and ductless systems"
+      },
+      {
+        "href": "/springfield-oh/hvac-installation/",
+        "label": "HVAC installation in Springfield, OH",
+        "why": "DeLong Air offers free estimates for new system installations"
+      },
+      {
+        "href": "/springfield-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Springfield, OH",
+        "why": "The company offers emergency service after hours and on weekends"
+      },
+      {
+        "href": "/fairborn-oh/furnace/",
+        "label": "Furnace repair in Fairborn, OH",
+        "why": "Fairborn is named among the Greene County communities DeLong Air serves"
+      },
+      {
+        "href": "/fairborn-oh/ac-repair/",
+        "label": "AC repair in Fairborn, OH",
+        "why": "Fairborn is on the company's service-area list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "License number matches the company website",
+        "body": "The DeLong Air website prints License # 51735. The December 29, 2026 OCILB roster shows HV.51735 as active under DeLong Air Inc., held by Patrick V Riley. The website also offers electrical services; this profile only verifies the state HVAC license."
+      },
+      {
+        "title": "Address differs between the website and state roster",
+        "body": "The website gives 25 Snyder St., Suite 200, Springfield, OH 45504. The OCILB roster gives 1650 Commerce Rd, Springfield, OH 45504. This profile uses the website address. Both sources list (937) 323-2300."
+      },
+      {
+        "title": "When after-hours emergency service starts",
+        "body": "The homepage and service-area FAQ say emergency service is available after 4 PM and on weekends. The contact page says after 5 PM and on weekends. Call to confirm availability if you need service late in the afternoon."
+      },
+      {
+        "title": "Deciding between repair and replacement",
+        "body": "The company says it will compare repair and replacement costs, then give a free written estimate for a new air conditioner, particularly when a system is more than 12 to 15 years old, needs repeated repairs or uses R-22 refrigerant. It says every new system is sized with a load calculation."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is DeLong Air licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 29, 2026 lists active HVAC contractor license HV.51735, held by Patrick V Riley for DeLong Air Inc., through May 26, 2027. The company's website shows License # 51735."
+      },
+      {
+        "question": "Where is DeLong Air located?",
+        "answer": "Its website lists 25 Snyder St., Suite 200, Springfield, OH 45504. The Ohio OCILB roster lists 1650 Commerce Rd, Springfield, OH 45504."
+      },
+      {
+        "question": "What is DeLong Air's phone number?",
+        "answer": "The website and the state roster both list (937) 323-2300."
+      },
+      {
+        "question": "What are DeLong Air's office hours?",
+        "answer": "The website lists Monday through Friday, 7:00 AM to 4:00 PM."
+      },
+      {
+        "question": "Does DeLong Air offer emergency service?",
+        "answer": "Yes. The homepage says emergency service is available after 4 PM and on weekends; the contact page says after 5 PM and on weekends."
+      },
+      {
+        "question": "What areas does DeLong Air serve?",
+        "answer": "It lists seventeen communities across Clark, Greene and Champaign counties, including Springfield, New Carlisle, Enon, Fairborn, Yellow Springs and Urbana. The company says to call about any travel charges before scheduling."
+      },
+      {
+        "question": "Does DeLong Air do electrical work?",
+        "answer": "Yes. Its website lists electrical services and says they are available throughout its service area."
+      },
+      {
+        "question": "Does DeLong Air offer free estimates?",
+        "answer": "Yes. It offers free estimates for air conditioner replacement, furnace replacement and new system installations in every community it serves."
+      },
+      {
+        "question": "What is the DeLong Air Smart Homeowners Club?",
+        "answer": "It is the company's membership program. Members get pre-season inspections, priority scheduling and discounts on labor and parts."
+      },
+      {
+        "question": "Is HVACLists affiliated with DeLong Air?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through HVACLists to connect you with local HVAC companies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "DeLong Air homepage (address, phone, hours, license, services)",
+        "url": "https://www.delongair.com/"
+      },
+      {
+        "label": "DeLong Air service areas page",
+        "url": "https://www.delongair.com/service-areas"
+      },
+      {
+        "label": "DeLong Air contact page",
+        "url": "https://www.delongair.com/contact"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.51735, downloaded Dec 29, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "City of Dayton registered heating contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton registered HVAC contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/255/Registered-HVAC-Contractors-PDF"
+      }
+    ],
+    "checked": "2026-12-29"
   }
 ]
