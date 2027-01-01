@@ -18,7 +18,7 @@ export default function TermsPage() {
   return (
     <article className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
       <h1 className="font-heading tracking-tight">Terms of use</h1>
-      <p className="mt-4 text-sm text-muted-foreground">Effective {site.year}.</p>
+      <p className="mt-4 text-sm text-muted-foreground">Effective 2026.</p>
       <Disclosure className="mt-4" />
       <p className="mt-4 leading-7">
         {site.name} ({site.domain}) is a directory of HVAC companies. We are not an HVAC contractor, and we do not perform HVAC work.
