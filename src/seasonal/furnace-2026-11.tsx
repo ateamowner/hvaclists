@@ -1,4 +1,5 @@
-import type { City } from "@/config/site";
+import Link from "next/link";
+import { servicePath, type City } from "@/config/site";
 import type { Faq } from "@/lib/content";
 import type { CostGuideContent } from "./index";
 
@@ -36,6 +37,18 @@ const src = {
   transition: {
     label: "National Fuel, Ohio transition",
     href: "https://www.nationalfuel.com/corporate/ohio-transition/",
+  },
+  aesEfficiency: {
+    label: "AES Ohio, end of mandated energy efficiency programs",
+    href: "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
+  },
+  nfRebates: {
+    label: "National Fuel, about the rebate program",
+    href: "https://www.nationalfuel.com/utility/about-the-rebate-program/",
+  },
+  resolv: {
+    label: "Resolv, Ohio HVAC rebates in 2027 (sources reviewed Dec 8, 2026)",
+    href: "https://www.resolvrebates.com/blog/ohio-hvac-rebates-2027",
   },
 } as const;
 
@@ -125,6 +138,99 @@ export function Section({ city }: { city: City }) {
         credit, ask the company to explain it in writing. <Cite {...src.irs} />
       </p>
 
+      <div id="furnace-rebates-2027">
+        <h3 className="mt-6 font-heading text-lg font-semibold">
+          Furnace and heat pump rebates in {city.name} for 2027
+        </h3>
+        <p className="mt-2 text-base leading-7">
+          <strong>Short answer:</strong> For most {city.name} homeowners there
+          is no utility or federal rebate to subtract from a 2027 furnace or
+          heat pump quote. Budget for the full installed price, and ask about
+          income-based help if it applies.
+        </p>
+        <ul className="mt-2 list-disc space-y-2 pl-5 text-base leading-7">
+          <li>
+            <strong>Federal tax credit:</strong> The Energy Efficient Home
+            Improvement Credit (25C) does not apply to equipment placed in
+            service after December 31, 2025. <Cite {...src.irs} />
+          </li>
+          <li>
+            <strong>AES Ohio (electric):</strong> “In compliance with Ohio
+            House Bill 6, AES Ohio energy efficiency programs ended December
+            31, 2020.” <Cite {...src.aesEfficiency} />
+          </li>
+          {onCenterPointTariff(city) ? (
+            <li>
+              <strong>
+                National Fuel (Dayton-area gas since the October 1, 2026 sale
+                by CenterPoint):
+              </strong>{" "}
+              National Fuel&apos;s rebate page describes its WeatherWise
+              Savings Program for “residential customers in Western New York”
+              and lists no Ohio program.{" "}
+              <cite className="not-italic">
+                Sources:{" "}
+                <a
+                  href={src.nfRebates.href}
+                  className="underline underline-offset-2"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  {src.nfRebates.label}
+                </a>
+                {" · "}
+                <a
+                  href={src.transition.href}
+                  className="underline underline-offset-2"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  {src.transition.label}
+                </a>
+                {" · "}
+                <a
+                  href={src.sale.href}
+                  className="underline underline-offset-2"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  {src.sale.label}
+                </a>
+                .
+              </cite>
+            </li>
+          ) : null}
+          <li>
+            <strong>
+              Ohio&apos;s federally funded home energy rebates (Home Energy
+              Savings Program):
+            </strong>{" "}
+            not launched. As of a December 8, 2026 review of the Ohio
+            Department of Development page, the state was still awaiting U.S.
+            Department of Energy approval of its application, submitted
+            November 12, 2024. <Cite {...src.resolv} />
+          </li>
+          <li>
+            <strong>Income-based help:</strong> HEAP and the Winter Crisis
+            Program can help with heating bills and, for Winter Crisis,
+            emergencies. See{" "}
+            <Link
+              href={servicePath(city.slug, "emergency-hvac")}
+              className="underline underline-offset-2"
+            >
+              help paying for heat in Ohio on the {city.name} emergency HVAC
+              page
+            </Link>
+            .
+          </li>
+        </ul>
+        <p className="mt-3 text-base leading-7">
+          If a quote shows a “rebate” or “tax credit” line for a {city.name}{" "}
+          furnace installed in 2027, ask the contractor in writing which
+          program it is and who pays it.
+        </p>
+      </div>
+
       {onCenterPointTariff(city) ? (
         <>
           <h3 className="mt-6 font-heading text-lg font-semibold">
@@ -204,16 +310,22 @@ export function faqs(city: City, base: Faq[]): Faq[] {
       ? "The federal Energy Efficient Home Improvement Credit only covered improvements made through December 31, 2025 (IRS). A furnace installed in 2026 or later does not qualify. Gas utility rebates may exist. Since National Fuel took over CenterPoint's Ohio gas business on October 1, 2026, check National Fuel's current Ohio rebate terms before you buy."
       : "The federal Energy Efficient Home Improvement Credit only covered improvements made through December 31, 2025 (IRS). A furnace installed in 2026 or later does not qualify. Gas utility rebates may exist, so check your gas utility’s current rebate terms before you buy.",
   };
+  const rebates: Faq = {
+    question: `Are there furnace rebates in ${city.name} in 2027?`,
+    answer: onCenterPointTariff(city)
+      ? "For most homes, no. The federal 25C credit ended for equipment placed in service after 2025, AES Ohio's efficiency programs ended December 31, 2020, National Fuel's rebate program is for Western New York customers, and Ohio's federally funded rebate program had not launched as of December 2026. Income-qualified households can look at HEAP and the Winter Crisis Program."
+      : "For most homes, no. The federal 25C credit ended for equipment placed in service after 2025, AES Ohio's efficiency programs ended December 31, 2020, and Ohio's federally funded rebate program had not launched as of December 2026. Income-qualified households can look at HEAP and the Winter Crisis Program.",
+  };
   const out: Faq[] = [];
   let placed = false;
   for (const faq of base) {
     if (!placed && isCostQuestion(faq)) {
-      out.push(cost, credit);
+      out.push(cost, credit, rebates);
       placed = true;
     } else {
       out.push(faq);
     }
   }
-  if (!placed) out.push(cost, credit);
+  if (!placed) out.push(cost, credit, rebates);
   return out;
 }

@@ -63,6 +63,30 @@ const sources = [
     usedFor:
       "The pre-sale “Locations served” list used to decide which furnace pages show the National Fuel utility note. The tariff file still resolves.",
   },
+  {
+    name: "IRS, Energy Efficient Home Improvement Credit",
+    href: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+    usedFor:
+      "The federal 25C credit rule that it could be claimed for improvements made through December 31, 2025, cited on furnace pages.",
+  },
+  {
+    name: "AES Ohio, end of mandated energy efficiency programs",
+    href: "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
+    usedFor:
+      "That AES Ohio energy efficiency programs ended December 31, 2020, cited in the 2027 furnace rebates section on furnace pages.",
+  },
+  {
+    name: "National Fuel, about the rebate program",
+    href: "https://www.nationalfuel.com/utility/about-the-rebate-program/",
+    usedFor:
+      "That National Fuel's WeatherWise Savings Program rebates are for residential customers in Western New York, cited in the 2027 furnace rebates section.",
+  },
+  {
+    name: "Resolv, Ohio HVAC rebates in 2027 (sources reviewed Dec 8, 2026)",
+    href: "https://www.resolvrebates.com/blog/ohio-hvac-rebates-2027",
+    usedFor:
+      "That Ohio's federally funded Home Energy Savings Program had not launched as of December 8, 2026, cited in the 2027 furnace rebates section. The Ohio Department of Development program page returned 404 on January 1, 2027, so it is not linked.",
+  },
 ];
 
 export default function SourcesPage() {
