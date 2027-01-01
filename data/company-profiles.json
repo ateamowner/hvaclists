@@ -10040,5 +10040,705 @@
       }
     ],
     "checked": "2026-12-29"
+  },
+  {
+    "slug": "air-surge-heating-cooling-clarksville-oh",
+    "name": "Air Surge Heating & Cooling",
+    "legal_name": "Air Surge Heating & Cooling LLC",
+    "also_known_as": [
+      "AirSurge Heating & Cooling",
+      "Air Surge Heating & Cooling LLC",
+      "airsurge.net"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Air Surge Heating & Cooling, Clarksville OH: License",
+    "meta_description": "Air Surge Heating & Cooling of Clarksville, OH: Ohio HVAC license HV.22147, Dayton registration, phone, services and seven-county service area.",
+    "headline": "Air Surge Heating & Cooling: veteran-owned Clarksville company serving Warren County and the Cincinnati and Dayton areas",
+    "base_location": "Clarksville, OH",
+    "summary": [
+      "Air Surge Heating & Cooling LLC is a veteran-owned heating and cooling company based in Clarksville, Ohio. Its website says it serves homes and businesses in Lebanon and the greater Cincinnati and Dayton area, and its website business data gives 2014 as the founding year.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 31, 2026 lists active HVAC contractor license HV.22147, held by Matthew D York for this company through September 30, 2027. The same roster lists active plumbing contractor license PL.22147 under the same holder and company."
+    ],
+    "address": {
+      "street": "3782 Nicholson Rd",
+      "locality": "Clarksville",
+      "region": "OH",
+      "postal_code": "45113",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(513) 500-3267",
+      "source": "https://airsurge.net/"
+    },
+    "website": "https://airsurge.net/",
+    "facts": [
+      {
+        "label": "Ownership and history",
+        "value": "The company describes itself as veteran-owned and locally operated. The BBB listing gives March 1, 2014 as the business start date, consistent with the 2014 founding date in the website business data.",
+        "source": "https://airsurge.net/about-us/"
+      },
+      {
+        "label": "Address",
+        "value": "The address on the Ohio roster, 3782 Nicholson Rd, Clarksville, matches the business data on the company website and both City of Dayton registrations.",
+        "source": "https://airsurge.net/contact-us/"
+      },
+      {
+        "label": "Emergency service",
+        "value": "The website advertises same-day service and 24/7 emergency support for homes and businesses.",
+        "source": "https://airsurge.net/about-us/"
+      },
+      {
+        "label": "Estimates",
+        "value": "The contact page invites customers to ask for a free estimate.",
+        "source": "https://airsurge.net/contact-us/"
+      },
+      {
+        "label": "Equipment",
+        "value": "The website business data describes Air Surge as a York Certified Comfort Expert and Mitsubishi Diamond Contractor.",
+        "source": "https://airsurge.net/contact-us/"
+      },
+      {
+        "label": "Other phone numbers",
+        "value": "The City of Dayton heating list shows (513) 260-4108, and the city plumbing list shows (513) 680-8553. This profile uses (513) 500-3267, the number published on the company website.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.22147",
+        "holder": "Matthew D York, for Air Surge Heating & Cooling LLC (3782 Nicholson Rd, Clarksville)",
+        "status": "Active (OCILB roster, Dec 31, 2026)",
+        "expires": "2027-09-30",
+        "note": "Current term started October 1, 2026. The company website prints OH License #22147, matching this record.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "Ohio OCILB",
+        "credential": "Plumbing contractor license",
+        "number": "PL.22147",
+        "holder": "Matthew D York, for Air Surge Heating & Cooling LLC (3782 Nicholson Rd, Clarksville)",
+        "status": "Active (OCILB roster, Dec 31, 2026)",
+        "expires": "2027-09-30",
+        "note": "Current term started October 1, 2026. The company website focuses on heating, cooling and indoor air quality. Confirm plumbing availability with the company.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered heating contractor",
+        "number": "010854",
+        "holder": "AIR SURGE HEATING & COOLING LLC, 3782 Nicholson Rd., Clarksville",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "note": "The city list shows mobile phone (513) 260-4108.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "authority": "City of Dayton",
+        "credential": "Registered plumbing contractor",
+        "number": "010913",
+        "holder": "AIR SURGE HEATING & COOLING LLC, 3782 Nicholson Rd, Clarksville",
+        "status": "Active as of 6/4/2026 (latest city list)",
+        "note": "The city list shows home phone (513) 680-8553.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "services": [
+      "Air conditioner repair, installation, maintenance and emergency service",
+      "Furnace repair and installation",
+      "Heat pump service and installation",
+      "Boiler repair and installation",
+      "Ductless mini-splits",
+      "Air purification and filtration",
+      "Humidity control",
+      "Duct cleaning",
+      "Commercial HVAC repair, rooftop units and maintenance contracts",
+      "Seasonal tune-ups and preventive maintenance",
+      "24/7 emergency HVAC repair"
+    ],
+    "services_source": "https://airsurge.net/about-us/",
+    "areas_served": [
+      "Warren County",
+      "Clinton County",
+      "Greene County",
+      "Butler County",
+      "Montgomery County",
+      "Clermont County",
+      "Hamilton County"
+    ],
+    "areas_source": "https://airsurge.net/contact-us/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/furnace/",
+        "label": "Furnace repair in Springboro, OH",
+        "why": "Springboro is on the company service-area list"
+      },
+      {
+        "href": "/centerville-oh/ac-repair/",
+        "label": "AC repair in Centerville, OH",
+        "why": "Centerville is on the company service-area list, and the company repairs air conditioners"
+      },
+      {
+        "href": "/dayton-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Dayton, OH",
+        "why": "Dayton is on the company service-area list, and the company advertises 24/7 emergency HVAC repair"
+      },
+      {
+        "href": "/miamisburg-oh/hvac-installation/",
+        "label": "HVAC installation in Miamisburg, OH",
+        "why": "Miamisburg is on the service-area list, and the company installs heating and cooling systems"
+      },
+      {
+        "href": "/franklin-oh/furnace/",
+        "label": "Franklin, OH furnace service",
+        "why": "Franklin is on the company service-area list"
+      },
+      {
+        "href": "/bellbrook-oh/ac-repair/",
+        "label": "AC repair in Bellbrook, OH",
+        "why": "Bellbrook is on the company service-area list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Clarksville headquarters and Lebanon marketing",
+        "body": "The About page says the company is headquartered in Clarksville and serves Lebanon and surrounding communities. Its footer also says \"Serving Lebanon, OH.\" BBB lists AirSurge Heating & Cooling under Franklin, Ohio. The address in this profile is the Clarksville address shared by the website data, the state roster and the City of Dayton lists."
+      },
+      {
+        "title": "Phone numbers differ between the website and city records",
+        "body": "The company website publishes (513) 500-3267. The City of Dayton lists from June 4, 2026 show two different numbers for the same street address. The state roster does not list a phone number."
+      },
+      {
+        "title": "Residential and commercial work",
+        "body": "Air Surge lists both residential and commercial HVAC. Its commercial services include repair, rooftop units and maintenance contracts."
+      },
+      {
+        "title": "Kentucky license on the website",
+        "body": "The About page also prints Kentucky license HM06853. This profile checked only the Ohio licenses against the state roster."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Air Surge Heating & Cooling licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 31, 2026 lists active HVAC contractor license HV.22147 and active plumbing contractor license PL.22147, both held by Matthew D York for Air Surge Heating & Cooling LLC, through September 30, 2027."
+      },
+      {
+        "question": "Where is Air Surge Heating & Cooling located?",
+        "answer": "It is based at 3782 Nicholson Rd, Clarksville, OH 45113, according to the state roster and the company website data."
+      },
+      {
+        "question": "What is Air Surge Heating & Cooling's phone number?",
+        "answer": "The company website lists (513) 500-3267. The City of Dayton contractor lists show other numbers, (513) 260-4108 and (513) 680-8553."
+      },
+      {
+        "question": "Which counties does Air Surge serve?",
+        "answer": "Its contact page lists Warren, Clinton, Greene, Butler, Montgomery, Clermont and Hamilton counties."
+      },
+      {
+        "question": "Does Air Surge offer emergency service?",
+        "answer": "Yes. The company advertises 24/7 emergency HVAC repair and same-day service."
+      },
+      {
+        "question": "Does Air Surge repair boilers?",
+        "answer": "Yes. Its About page lists furnace repair, heat pump service, and boiler repair and installation."
+      },
+      {
+        "question": "Does Air Surge serve businesses?",
+        "answer": "Yes. It lists commercial repair, rooftop units and maintenance contracts."
+      },
+      {
+        "question": "When did Air Surge start?",
+        "answer": "The company website data and BBB both indicate 2014. BBB gives March 1, 2014."
+      },
+      {
+        "question": "Is HVACLists affiliated with Air Surge Heating & Cooling?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through HVACLists to connect you with local HVAC companies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Surge homepage (phone and service areas)",
+        "url": "https://airsurge.net/"
+      },
+      {
+        "label": "Air Surge About page (ownership, services and license number)",
+        "url": "https://airsurge.net/about-us/"
+      },
+      {
+        "label": "Air Surge contact page (counties served and emergencies)",
+        "url": "https://airsurge.net/contact-us/"
+      },
+      {
+        "label": "BBB profile for AirSurge Heating & Cooling, LLC",
+        "url": "https://www.bbb.org/us/oh/franklin/profile/residential-air-conditioning-contractors/airsurge-heating-cooling-llc-0322-39880"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.22147, PL.22147, downloaded Dec 31, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      },
+      {
+        "label": "City of Dayton registered heating contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "City of Dayton registered plumbing contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/256/Registered-Plumbing-Contractors-PDF"
+      }
+    ],
+    "checked": "2026-12-31"
+  },
+  {
+    "slug": "optimum-heating-and-air-dayton-oh",
+    "name": "Optimum Heating and Air",
+    "legal_name": "Optimum Heating and Air LLC",
+    "also_known_as": [
+      "Optimum Heating & Air",
+      "Optimum Heating & Air LLC",
+      "myoptimumhvac.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Optimum Heating and Air, Dayton OH: License & Services",
+    "meta_description": "Optimum Heating and Air in the Dayton area: Ohio HVAC license HV.51904, phone, furnace, AC and heat pump services, and Miami Valley service areas.",
+    "headline": "Optimum Heating and Air: family-owned heating, cooling and indoor air quality service across the Miami Valley",
+    "base_location": "Dayton, OH",
+    "summary": [
+      "Optimum Heating and Air LLC is a family-owned heating and cooling company that describes Dayton, Ohio as its home base. Its state license record lists an address in Tipp City. The company services gas, electric and oil furnaces, air conditioners, heat pumps and indoor air quality equipment.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 31, 2026 lists active HVAC contractor license HV.51904, held by Brenden M Ratliff for Optimum Heating and Air LLC, through September 21, 2027. The phone number on that record matches the company website."
+    ],
+    "address": {
+      "street": "227 Elas Ct",
+      "locality": "Tipp City",
+      "region": "OH",
+      "postal_code": "45371",
+      "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+    },
+    "phone": {
+      "number": "(937) 825-0326",
+      "source": "https://myoptimumhvac.com/"
+    },
+    "website": "https://myoptimumhvac.com/",
+    "facts": [
+      {
+        "label": "Location note",
+        "value": "The company website calls Dayton its home base and does not print a street address. The address shown here is the company address on the Ohio OCILB roster, in Tipp City.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Experience",
+        "value": "The website says the company has served the Dayton community for over 10 years. It does not give a founding year.",
+        "source": "https://myoptimumhvac.com/about"
+      },
+      {
+        "label": "Emergency service",
+        "value": "The website advertises emergency service 24/7, including nights, weekends and holidays.",
+        "source": "https://myoptimumhvac.com/services"
+      },
+      {
+        "label": "Estimates",
+        "value": "The website advertises free estimates and says pricing is transparent.",
+        "source": "https://myoptimumhvac.com/"
+      },
+      {
+        "label": "Maintenance plan",
+        "value": "The Optimum Shield plan includes two tune-ups a year, a carbon monoxide test and priority scheduling.",
+        "source": "https://myoptimumhvac.com/comfort-club"
+      },
+      {
+        "label": "Customers",
+        "value": "The services page says the company serves Dayton homes and businesses.",
+        "source": "https://myoptimumhvac.com/services"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found under this name on the City of Dayton registered heating contractor lists active as of 6/4/2026 (the latest lists the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.51904",
+        "holder": "Brenden M Ratliff, for Optimum Heating and Air LLC (227 Elas Ct, Tipp City)",
+        "status": "Active (OCILB roster, Dec 31, 2026)",
+        "expires": "2027-09-21",
+        "note": "Current term started September 21, 2026. The phone number on the state roster matches the company website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "Air conditioner repair, central AC installation and replacement",
+      "Ductless mini-split systems",
+      "Thermostat installation and repair",
+      "Gas, electric and oil furnace repair, installation and replacement",
+      "Furnace tune-ups, carbon monoxide testing and heating safety inspections",
+      "Heat pump installation, repair and maintenance",
+      "Dual-fuel heating system installation",
+      "Air duct cleaning and sealing",
+      "Air filtration, UV purification, humidifiers and dehumidifiers",
+      "HVAC maintenance plans",
+      "24/7 emergency HVAC service"
+    ],
+    "services_source": "https://myoptimumhvac.com/services",
+    "areas_served": [
+      "Dayton",
+      "Huber Heights",
+      "Tipp City",
+      "Beavercreek",
+      "Centerville",
+      "Kettering",
+      "Fairborn",
+      "Springfield",
+      "Miamisburg",
+      "Vandalia",
+      "West Carrollton",
+      "Xenia",
+      "Englewood",
+      "Clayton",
+      "Brookville",
+      "Troy",
+      "Piqua"
+    ],
+    "areas_source": "https://myoptimumhvac.com/areas",
+    "related_links": [
+      {
+        "href": "/dayton-oh/furnace/",
+        "label": "Furnace repair in Dayton, OH",
+        "why": "Dayton is the home base named on the company website"
+      },
+      {
+        "href": "/dayton-oh/ac-repair/",
+        "label": "AC repair in Dayton, OH",
+        "why": "The company repairs and installs air conditioners and names Dayton as its home base"
+      },
+      {
+        "href": "/tipp-city-oh/furnace/",
+        "label": "Furnace repair in Tipp City, OH",
+        "why": "The state license record is in Tipp City, and the company lists Tipp City as a service area"
+      },
+      {
+        "href": "/huber-heights-oh/emergency-hvac/",
+        "label": "Emergency HVAC in Huber Heights, OH",
+        "why": "Huber Heights is on the service-area list, and the company advertises 24/7 emergency service"
+      },
+      {
+        "href": "/beavercreek-oh/hvac-installation/",
+        "label": "HVAC installation in Beavercreek, OH",
+        "why": "Beavercreek is on the service-area list, and the company installs heating and cooling systems"
+      },
+      {
+        "href": "/springfield-oh/furnace/",
+        "label": "Furnace repair in Springfield, OH",
+        "why": "Springfield is on the company service-area list"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Dayton on the website, Tipp City on the license",
+        "body": "The Areas We Serve page describes Optimum as based in Dayton. The Ohio roster lists 227 Elas Ct in Tipp City, and BBB also lists the business under Tipp City. The company name and phone number match."
+      },
+      {
+        "title": "Equipment covered",
+        "body": "The services page lists gas and electric furnace installation and says the company services gas, electric and oil furnaces. For cooling, it lists central air conditioning, ductless mini-splits and thermostats. Heat pump work includes dual-fuel system installation."
+      },
+      {
+        "title": "What the maintenance plan covers",
+        "body": "The company describes Optimum Shield as including a safety check of major components, carbon monoxide testing, service visits twice a year and priority service. Ask the company for current terms before enrolling."
+      },
+      {
+        "title": "Booking outside the listed cities",
+        "body": "The company says it also serves other surrounding communities and asks customers to call to confirm service for their area."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Optimum Heating and Air licensed in Ohio?",
+        "answer": "Yes. The Ohio OCILB roster downloaded on December 31, 2026 lists active HVAC contractor license HV.51904, held by Brenden M Ratliff for Optimum Heating and Air LLC, through September 21, 2027."
+      },
+      {
+        "question": "Where is Optimum Heating and Air located?",
+        "answer": "Its website says it is based in Dayton, Ohio. The Ohio OCILB roster lists 227 Elas Ct, Tipp City, OH 45371."
+      },
+      {
+        "question": "What is Optimum Heating and Air's phone number?",
+        "answer": "The website and the state roster both list (937) 825-0326."
+      },
+      {
+        "question": "Does Optimum Heating and Air offer 24/7 service?",
+        "answer": "Yes. Its website advertises emergency HVAC service 24/7, including nights, weekends and holidays."
+      },
+      {
+        "question": "Does Optimum service oil furnaces?",
+        "answer": "Yes. Its services page says it services gas, electric and oil furnaces."
+      },
+      {
+        "question": "Does Optimum install mini-splits?",
+        "answer": "Yes. Ductless mini-split systems are listed with its cooling services."
+      },
+      {
+        "question": "Does Optimum offer free estimates?",
+        "answer": "Yes. The homepage and service-area page advertise free estimates."
+      },
+      {
+        "question": "Does Optimum clean air ducts?",
+        "answer": "Yes. Its indoor air quality services include air duct cleaning and sealing."
+      },
+      {
+        "question": "Is HVACLists affiliated with Optimum Heating and Air?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through HVACLists to connect you with local HVAC companies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Optimum Heating and Air homepage (phone and services)",
+        "url": "https://myoptimumhvac.com/"
+      },
+      {
+        "label": "Optimum Heating and Air About page",
+        "url": "https://myoptimumhvac.com/about"
+      },
+      {
+        "label": "Optimum Heating and Air services page",
+        "url": "https://myoptimumhvac.com/services"
+      },
+      {
+        "label": "Optimum Heating and Air service areas page",
+        "url": "https://myoptimumhvac.com/areas"
+      },
+      {
+        "label": "Optimum Heating and Air Optimum Shield page",
+        "url": "https://myoptimumhvac.com/comfort-club"
+      },
+      {
+        "label": "BBB profile for Optimum Heating & Air, LLC",
+        "url": "https://www.bbb.org/us/oh/tipp-city/profile/heating-and-air-conditioning/optimum-heating-air-llc-0322-1440100427"
+      },
+      {
+        "label": "City of Dayton registered heating contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.51904, downloaded Dec 31, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-31"
+  },
+  {
+    "slug": "sentry-heating-air-conditioning-cincinnati-oh",
+    "name": "Sentry Heating & Air Conditioning",
+    "legal_name": "Sentry Heating & Air Conditioning LLC",
+    "also_known_as": [
+      "Sentry Heating & Air Conditioning Services",
+      "Sentry Heating & Air Conditioning LLC",
+      "sentrygeothermal.com"
+    ],
+    "listing_names": [],
+    "schema_type": "HVACBusiness",
+    "title": "Sentry Heating & Air Conditioning, Ohio: License",
+    "meta_description": "Sentry Heating & Air Conditioning in Cincinnati, OH: Ohio HVAC license HV.47977, phone, geothermal, furnace, air conditioning and service area.",
+    "headline": "Sentry Heating & Air Conditioning: Cincinnati geothermal specialist that also services conventional heating and cooling",
+    "base_location": "Cincinnati, OH",
+    "summary": [
+      "Sentry Heating & Air Conditioning serves Cincinnati, Ohio and the surrounding area. Its website focuses on WaterFurnace geothermal heating and cooling for homes and businesses, and also covers conventional furnaces, air conditioners and heat pumps.",
+      "The Ohio Construction Industry Licensing Board roster downloaded on December 31, 2026 lists active HVAC contractor license HV.47977, held by David M Bowman for Sentry Heating & Air Conditioning LLC, through May 27, 2027."
+    ],
+    "address": {
+      "street": "9435 Waterstone Blvd., Suite 140",
+      "locality": "Cincinnati",
+      "region": "OH",
+      "postal_code": "45249",
+      "source": "https://sentrygeothermal.com/"
+    },
+    "phone": {
+      "number": "(513) 633-6332",
+      "source": "https://sentrygeothermal.com/"
+    },
+    "website": "https://sentrygeothermal.com/",
+    "facts": [
+      {
+        "label": "Address note",
+        "value": "The website lists the office at 9435 Waterstone Blvd., Suite 140, Cincinnati. The Ohio OCILB roster lists PO Box 751, Lebanon, OH 45036 in Warren County. This profile uses the office address on the website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Consultations",
+        "value": "The website offers a free, no-obligation consultation.",
+        "source": "https://sentrygeothermal.com/"
+      },
+      {
+        "label": "Scheduling",
+        "value": "The contact page says to call during business hours for faster service. The website does not list specific opening hours.",
+        "source": "https://sentrygeothermal.com/contact"
+      },
+      {
+        "label": "Equipment brands",
+        "value": "Sentry installs WaterFurnace geothermal products and says it services most major brands of geothermal and HVAC equipment.",
+        "source": "https://sentrygeothermal.com/"
+      },
+      {
+        "label": "City of Dayton",
+        "value": "Not found under this name on the City of Dayton registered heating contractor lists active as of 6/4/2026 (the latest lists the city posts). Ask about permits for jobs inside Dayton city limits.",
+        "source": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      }
+    ],
+    "licenses": [
+      {
+        "authority": "Ohio OCILB",
+        "credential": "HVAC contractor license",
+        "number": "HV.47977",
+        "holder": "David M Bowman, for Sentry Heating & Air Conditioning LLC (PO Box 751, Lebanon)",
+        "status": "Active (OCILB roster, Dec 31, 2026)",
+        "expires": "2027-05-27",
+        "note": "Current term started May 28, 2026. The state record does not list a phone number. BuildZoom connects the same company name and Lebanon mailing address to the phone number published on the company website.",
+        "source": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      }
+    ],
+    "services": [
+      "WaterFurnace geothermal heating and cooling for homes and businesses",
+      "Geothermal installation for new homes",
+      "Air conditioner repair and maintenance",
+      "Air conditioner installation and replacement",
+      "Furnace repair and maintenance",
+      "Furnace installation and replacement",
+      "Heat pump repair, maintenance, installation and replacement",
+      "Water heater replacement and installation"
+    ],
+    "services_source": "https://sentrygeothermal.com/",
+    "areas_served": [
+      "Cincinnati and surrounding area"
+    ],
+    "areas_source": "https://sentrygeothermal.com/",
+    "related_links": [
+      {
+        "href": "/springboro-oh/hvac-installation/",
+        "label": "HVAC installation in Springboro, OH",
+        "why": "Nearby Warren County city; the company names Cincinnati and the surrounding area, so confirm coverage before booking"
+      },
+      {
+        "href": "/springboro-oh/furnace/",
+        "label": "Furnace repair in Springboro, OH",
+        "why": "The company repairs and installs furnaces; confirm coverage with the company"
+      },
+      {
+        "href": "/springboro-oh/ac-repair/",
+        "label": "AC repair in Springboro, OH",
+        "why": "The company repairs and installs air conditioners; confirm coverage with the company"
+      },
+      {
+        "href": "/franklin-oh/furnace/",
+        "label": "Franklin, OH furnace service",
+        "why": "Nearby Warren County directory page for comparing HVAC companies"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Cincinnati office and Lebanon state record",
+        "body": "The state license is registered to a post office box in Lebanon, Warren County, while the office published on the website is in Cincinnati. The company name matches, and the BuildZoom directory entry for the Lebanon record shows the same phone number as the website."
+      },
+      {
+        "title": "Geothermal and conventional systems",
+        "body": "Sentry describes geothermal as using an earth loop to heat and cool homes and offices. For customers who keep conventional equipment, its heating page says it repairs, maintains, installs and replaces all brands of furnaces and heat pumps."
+      },
+      {
+        "title": "Choosing an air conditioner",
+        "body": "The air conditioning page says the company determines the proper system size based on the home, the customer's needs and the budget. It notes that an oversized or undersized system can cycle improperly."
+      },
+      {
+        "title": "Website condition",
+        "body": "When checked on December 31, 2026, several pages on the company website had missing words or unfilled template text. The address, phone number and service descriptions shown here were still readable."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Sentry Heating & Air Conditioning licensed in Ohio?",
+        "answer": "The Ohio OCILB roster downloaded on December 31, 2026 lists active HVAC contractor license HV.47977, held by David M Bowman for Sentry Heating & Air Conditioning LLC, through May 27, 2027."
+      },
+      {
+        "question": "Where is Sentry Heating & Air Conditioning located?",
+        "answer": "Its website lists 9435 Waterstone Blvd., Suite 140, Cincinnati, Ohio 45249. The state roster lists PO Box 751, Lebanon, OH 45036."
+      },
+      {
+        "question": "What is Sentry Heating & Air Conditioning's phone number?",
+        "answer": "The company website lists (513) 633-6332."
+      },
+      {
+        "question": "What areas does Sentry serve?",
+        "answer": "Its website says it serves Cincinnati and the surrounding area. It does not publish a list of other cities."
+      },
+      {
+        "question": "Does Sentry only install geothermal systems?",
+        "answer": "No. It also repairs, maintains and installs conventional air conditioners, furnaces and heat pumps, and its website lists water heater service."
+      },
+      {
+        "question": "What geothermal brand does Sentry install?",
+        "answer": "Sentry installs WaterFurnace geothermal systems and says it services most major brands of geothermal equipment."
+      },
+      {
+        "question": "Does Sentry work on commercial buildings?",
+        "answer": "Yes. Its website describes geothermal heating and cooling for homes and businesses."
+      },
+      {
+        "question": "Does Sentry offer a free consultation?",
+        "answer": "Yes. Its website offers a free, no-obligation consultation."
+      },
+      {
+        "question": "Is HVACLists affiliated with Sentry Heating & Air Conditioning?",
+        "answer": "No. This is an independent profile compiled from public records and the company's own website. The quote form on this page routes through HVACLists to connect you with local HVAC companies."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sentry homepage (office address, phone and service area)",
+        "url": "https://sentrygeothermal.com/"
+      },
+      {
+        "label": "Sentry contact page",
+        "url": "https://sentrygeothermal.com/contact"
+      },
+      {
+        "label": "Sentry geothermal service page",
+        "url": "https://sentrygeothermal.com/services/geothermal-company"
+      },
+      {
+        "label": "Sentry conventional heating page",
+        "url": "https://sentrygeothermal.com/services/conventional-heating"
+      },
+      {
+        "label": "Sentry conventional air conditioning page",
+        "url": "https://sentrygeothermal.com/services/conventional-air-conditioning"
+      },
+      {
+        "label": "Sentry water heater page",
+        "url": "https://sentrygeothermal.com/services/water-heaters"
+      },
+      {
+        "label": "BuildZoom directory entry for Sentry Heating & Air Conditioning LLC (links Lebanon address to website phone)",
+        "url": "https://www.buildzoom.com/contractor/sentry-heating-air-conditioning-llc"
+      },
+      {
+        "label": "City of Dayton registered heating contractors (active as of 6/4/2026)",
+        "url": "https://www.daytonohio.gov/DocumentCenter/View/254/Registered-Heating-Contractors-PDF"
+      },
+      {
+        "label": "Ohio OCILB active contractor roster (HV.47977, downloaded Dec 31, 2026)",
+        "url": "https://elicense4.com.ohio.gov/Lookup/LicenseLookup.aspx"
+      },
+      {
+        "label": "Ohio OCILB HVAC and plumbing contractor roster download",
+        "url": "https://elicense4.com.ohio.gov/Lookup/GenerateRoster.aspx"
+      }
+    ],
+    "checked": "2026-12-31"
   }
 ]
